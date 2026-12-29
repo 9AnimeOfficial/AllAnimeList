@@ -2,11 +2,12 @@
  "ok": true,
  "total": 546,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-29 06:44:08",
+ "updated_at": "2026-12-29 10:54:39",
  "data": [
   {
    "id": 3931,
    "unique_id": "PsyrenS01_3931",
+   "db": 5,
    "mal_id": "63098",
    "ani_id": "204011",
    "slug": "psyren-season-01-hindi-multi-audio",
@@ -339,11 +340,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3858,
    "unique_id": "BlueBS02_3858",
+   "db": 5,
    "mal_id": "61323",
    "ani_id": "189123",
    "slug": "blue-box-season-2-hindi-multi-audio",
@@ -906,11 +908,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3930,
    "unique_id": "EvenTIMASTNGS01_3930",
+   "db": 5,
    "mal_id": "62753",
    "ani_id": "200455",
    "slug": "even-though-im-a-super-timid-noble-girl-season-01-hindi-multi-audio",
@@ -1281,11 +1284,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4039,
    "unique_id": "LoveUBTCNSS01_4039",
+   "db": 5,
    "mal_id": "62936",
    "ani_id": "202269",
    "slug": "love-unseen-beneath-the-clear-night-sky-season-01-hindi-dual-audio",
@@ -1576,11 +1580,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3898,
    "unique_id": "AWLBAS02_3898",
+   "db": 5,
    "mal_id": "63140",
    "ani_id": "204389",
    "slug": "a-wild-last-boss-appeared-season-2-hindi-multi-audio",
@@ -2097,11 +2102,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3847,
    "unique_id": "TheSKOTMKS01_3847",
+   "db": 5,
    "mal_id": "64326",
    "ani_id": "212799",
    "slug": "the-seven-knights-of-the-marronnier-kingdom-season-1-hindi-multi-audio",
@@ -2544,11 +2550,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3932,
    "unique_id": "FireflyWS01_3932",
+   "db": 5,
    "mal_id": "63293",
    "ani_id": "205909",
    "slug": "firefly-wedding-season-01-hindi-multi-audio",
@@ -2973,11 +2980,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3923,
    "unique_id": "TheADS03_3923",
+   "db": 5,
    "mal_id": "61987",
    "ani_id": "195516",
    "slug": "the-apothecary-diaries-season-3-hindi-multi-audio",
@@ -3448,11 +3456,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3989,
    "unique_id": "DevilsCS01_3989",
+   "db": 5,
    "mal_id": "63045",
    "ani_id": "203275",
    "slug": "devils-crest-season-01-hindi-multi-audio",
@@ -3877,11 +3886,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3939,
    "unique_id": "TheISSRTWS02_3939",
+   "db": 5,
    "mal_id": "64254",
    "ani_id": "212503",
    "slug": "the-iceblade-sorcerer-shall-rule-the-world-season-02-hindi-multi-audio",
@@ -4306,11 +4316,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3837,
    "unique_id": "TheROIS02_3837",
+   "db": 5,
    "mal_id": "64534",
    "ani_id": "213805",
    "slug": "the-ramparts-of-ice-season-2-hindi-multi-audio",
@@ -4919,11 +4930,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3997,
    "unique_id": "DragonBSBS01_3997",
+   "db": 5,
    "mal_id": "63367",
    "ani_id": "206814",
    "slug": "dragon-ball-super-beerus-season-01-hindi-multi-audio",
@@ -5326,11 +5338,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3940,
    "unique_id": "TheDIADS02_3940",
+   "db": 5,
    "mal_id": "52480",
    "ani_id": "152677",
    "slug": "the-detective-is-already-dead-season-2-hindi-multi-audio",
@@ -5755,11 +5768,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3869,
    "unique_id": "TheLOCGMEASLOLS01_3869",
+   "db": 4,
    "mal_id": "63431",
    "ani_id": "207329",
    "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-season-01-hindi-multi-audio",
@@ -6322,11 +6336,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4074,
    "unique_id": "SteinsGS01_4074",
+   "db": 5,
    "mal_id": "9253",
    "ani_id": "9253",
    "slug": "steinsgate-season-01-english-dual-audio",
@@ -7237,11 +7252,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4073,
    "unique_id": "ShikimoriSNJACS01_4073",
+   "db": 2,
    "mal_id": "45613",
    "ani_id": "127911",
    "slug": "shikimoris-not-just-a-cutie-season-01-english-dual-audio",
@@ -7684,11 +7700,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4075,
    "unique_id": "DomesticGS01_4075",
+   "db": 3,
    "mal_id": "37982",
    "ani_id": "103139",
    "slug": "domestic-girlfriend-season-01-english-dual-audio",
@@ -8131,11 +8148,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4072,
    "unique_id": "UzakiCWTHOS01_4072",
+   "db": 2,
    "mal_id": "41226",
    "ani_id": "115113",
    "slug": "uzaki-chan-wants-to-hang-out-season-01-02-english-dual-audio",
@@ -9297,11 +9315,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3949,
    "unique_id": "NarutoSS18_3949",
+   "db": 2,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-18-hindi-multi-audio",
@@ -10278,11 +10297,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4068,
    "unique_id": "NarutoSS19_4068",
+   "db": 5,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-19-hindi-multi-audio",
@@ -11245,11 +11265,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4065,
    "unique_id": "BenAFS01_4065",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "ben-10-alien-force-2008-season-1-3-hindi-dual-audio",
@@ -13378,11 +13399,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3850,
    "unique_id": "RanmaS03_3850",
+   "db": 3,
    "mal_id": "63801",
    "ani_id": "209872",
    "slug": "ranma-%c2%bd-2024-season-3-hindi-multi-audio",
@@ -13945,11 +13967,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3806,
    "unique_id": "AsARAILUMASTRITWS03_3806",
+   "db": 2,
    "mal_id": "60601",
    "ani_id": "185756",
    "slug": "as-a-reincarnated-aristocrat-season-03-hindi-multi-audio",
@@ -14392,11 +14415,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3603,
    "unique_id": "TheEHKKHTGTSS01_3603",
+   "db": 5,
    "mal_id": "59741",
    "ani_id": "180136",
    "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system-season-1-hindi-multi-audio",
@@ -15465,11 +15489,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3269,
    "unique_id": "ClassroomOTES04_3269",
+   "db": 5,
    "mal_id": "59708",
    "ani_id": "180745",
    "slug": "classroom-of-the-elite-season-4-hindi-multi-audio",
@@ -16376,11 +16401,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3802,
    "unique_id": "OvergearedS01_3802",
+   "db": 1,
    "mal_id": "64340",
    "ani_id": "212888",
    "slug": "overgeared-season-01-hindi-multi-audio",
@@ -16943,11 +16969,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4054,
    "unique_id": "BenS01_4054",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "ben-10-2005-season-1-3-hindi-dual-audio",
@@ -18754,11 +18781,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2902,
    "unique_id": "JoJoSBAS06_2902",
+   "db": 5,
    "mal_id": "61469",
    "ani_id": "190327",
    "slug": "jojos-bizarre-adventure-season-6-hindi-multi-audio",
@@ -19201,11 +19229,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3763,
    "unique_id": "TheFLBWZSS01_3763",
+   "db": 5,
    "mal_id": "62078",
    "ani_id": "196218",
    "slug": "the-frontier-lord-begins-with-zero-subjects-season-1-hindi-dual-audio",
@@ -19648,11 +19677,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3774,
    "unique_id": "TheDOGS01_3774",
+   "db": 3,
    "mal_id": "62981",
    "ani_id": "202508",
    "slug": "the-drops-of-god-season-1-hindi-multi-audio",
@@ -20527,11 +20557,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3654,
    "unique_id": "MushokuTJRS03_3654",
+   "db": 3,
    "mal_id": "59193",
    "ani_id": "178789",
    "slug": "mushoku-tensei-jobless-reincarnation-season-3-hindi-multi-audio",
@@ -21186,11 +21217,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 4032,
    "unique_id": "FoolNS01_4032",
+   "db": 1,
    "mal_id": "64459",
    "ani_id": "213457",
    "slug": "fool-night-season-01-hindi-multi-audio",
@@ -21753,11 +21785,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1134,
    "unique_id": "BleachTYBWS17_1134",
+   "db": 2,
    "mal_id": "41467",
    "ani_id": "116674",
    "slug": "bleach-thousand-year-blood-war-hindi-multi-audio",
@@ -23980,11 +24013,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3876,
    "unique_id": "JoJoSBAS04_3876",
+   "db": 3,
    "mal_id": "37991",
    "ani_id": "102883",
    "slug": "jojos-bizarre-adventure-season-4-hindi-multi-audio",
@@ -25399,11 +25433,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3670,
    "unique_id": "GrandBDS03_3670",
+   "db": 2,
    "mal_id": "62542",
    "ani_id": "199111",
    "slug": "grand-blue-dreaming-season-3-hindi-dual-audio",
@@ -25846,11 +25881,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3099,
    "unique_id": "ReZSLIAWS04_3099",
+   "db": 2,
    "mal_id": "61316",
    "ani_id": "189046",
    "slug": "re-zero-starting-life-in-another-world-season-4-hindi-multi-audio",
@@ -26735,11 +26771,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3644,
    "unique_id": "BLACKTS01_3644",
+   "db": 1,
    "mal_id": "61169",
    "ani_id": "187538",
    "slug": "black-torch-season-1-hindi-multi-audio",
@@ -27302,11 +27339,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3966,
    "unique_id": "AttackOTS04_3966",
+   "db": 2,
    "mal_id": "40028",
    "ani_id": "110277",
    "slug": "attack-on-titan-season-04-hindi-multi-audio-muse-dub",
@@ -28697,11 +28735,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3044,
    "unique_id": "ThatTIGRAASS04_3044",
+   "db": 1,
    "mal_id": "59970",
    "ani_id": "182205",
    "slug": "that-time-i-got-reincarnated-as-a-slime-season-04-hindi-multi-audio",
@@ -29816,11 +29855,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3982,
    "unique_id": "BassXMS01_3982",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "bass-x-machina-season-01-hindi-dual-audio",
@@ -30047,11 +30087,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3610,
    "unique_id": "JaadugarAWIMS01_3610",
+   "db": 3,
    "mal_id": "61483",
    "ani_id": "190569",
    "slug": "jaadugar-a-witch-in-mongolia-season-01-hindi-multi-audio",
@@ -30494,11 +30535,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3890,
    "unique_id": "AttackOTS03_3890",
+   "db": 2,
    "mal_id": "35760",
    "ani_id": "99147",
    "slug": "attack-on-titan-season-03-hindi-multi-audio-muse-dub",
@@ -31521,11 +31563,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3910,
    "unique_id": "NarutoSS17_3910",
+   "db": 5,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-17-hindi-multi-audio",
@@ -32042,11 +32085,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3946,
    "unique_id": "MyHMS_3946",
+   "db": 2,
    "mal_id": "61440",
    "ani_id": "190054",
    "slug": "my-happy-marriage-special-hindi-multi-audio",
@@ -32195,11 +32239,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3565,
    "unique_id": "TheESS02_3565",
+   "db": 4,
    "mal_id": "60059",
    "ani_id": "182616",
    "slug": "the-elusive-samurai-season-2-hindi-dual-audio",
@@ -32762,11 +32807,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3505,
    "unique_id": "TombRKS01_3505",
+   "db": 1,
    "mal_id": "63316",
    "ani_id": "184356",
    "slug": "tomb-raider-king-season-1-hindi-multi-audio",
@@ -33329,11 +33375,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2487,
    "unique_id": "NarutoSS16_2487",
+   "db": 3,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-16-hindi-multi-audio",
@@ -33812,11 +33859,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3077,
    "unique_id": "LiarGS01_3077",
+   "db": 4,
    "mal_id": "62331",
    "ani_id": "197754",
    "slug": "liar-game-season-1-hindi-multi-audio",
@@ -34763,11 +34811,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3534,
    "unique_id": "HanaoriSSWTFITNLS01_3534",
+   "db": 3,
    "mal_id": "62535",
    "ani_id": "199066",
    "slug": "hanaori-san-still-wants-to-fight-in-the-next-life-season-01-hindi-multi-audio",
@@ -35210,11 +35259,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2569,
    "unique_id": "BleachS01_2569",
+   "db": 5,
    "mal_id": "269",
    "ani_id": "269",
    "slug": "bleach-all-season-hindi-multi-audio",
@@ -39152,11 +39202,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3438,
    "unique_id": "ChainsmokerCS01_3438",
+   "db": 2,
    "mal_id": "63403",
    "ani_id": "207141",
    "slug": "chainsmoker-cat-season-1-hindi-multi-audio",
@@ -39599,11 +39650,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3682,
    "unique_id": "JoJoSBAS03_3682",
+   "db": 1,
    "mal_id": "31933",
    "ani_id": "21450",
    "slug": "jojos-bizarre-adventure-season-3-hindi-multi-audio",
@@ -41018,11 +41070,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3511,
    "unique_id": "TrappedIADSS02_3511",
+   "db": 2,
    "mal_id": "54000",
    "ani_id": "159309",
    "slug": "trapped-in-a-dating-sim-season-2-hindi-multi-audio",
@@ -41465,11 +41518,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3881,
    "unique_id": "RankingOKTTCOCS01_3881",
+   "db": 5,
    "mal_id": "52657",
    "ani_id": "153452",
    "slug": "ranking-of-kings-the-treasure-chest-of-courage-season-01-hindi-multi-audio",
@@ -41840,11 +41894,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3501,
    "unique_id": "IBALAMYLLSS01_3501",
+   "db": 4,
    "mal_id": "62617",
    "ani_id": "199748",
    "slug": "i-became-a-legend-after-my-10-year-long-last-stand-season-1-hindi-dual-audio",
@@ -42287,11 +42342,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2977,
    "unique_id": "DaemonsOTSRS01_2977",
+   "db": 2,
    "mal_id": "62001",
    "ani_id": "195600",
    "slug": "daemons-of-the-shadow-realm-season-1-hindi-multi-audio",
@@ -43446,11 +43502,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3490,
    "unique_id": "HanaKS02_3490",
+   "db": 1,
    "mal_id": "63780",
    "ani_id": "209669",
    "slug": "hana-kimi-season-2-hindi-multi-audio",
@@ -43929,11 +43986,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3425,
    "unique_id": "CaptainTS02_3425",
+   "db": 2,
    "mal_id": "54803",
    "ani_id": "163024",
    "slug": "captain-tsubasa-2018-season-1-hindi-dual-audio-2",
@@ -45348,11 +45406,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3844,
    "unique_id": "FirstDS01_3844",
+   "db": 2,
    "mal_id": "42284",
    "ani_id": "120320",
    "slug": "first-dragon-season-1-hindi-dual-audio",
@@ -45939,11 +45998,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2964,
    "unique_id": "TheROIS01_2964",
+   "db": 4,
    "mal_id": "60852",
    "ani_id": "186497",
    "slug": "the-ramparts-of-ice-season-1-hindi-multi-audio",
@@ -46458,11 +46518,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3414,
    "unique_id": "ThunderS01_3414",
+   "db": 4,
    "mal_id": "63418",
    "ani_id": "207254",
    "slug": "thunder-3-season-1-hindi-multi-audio",
@@ -46905,11 +46966,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3409,
    "unique_id": "ClevatessS02_3409",
+   "db": 4,
    "mal_id": "62513",
    "ani_id": "198946",
    "slug": "clevatess-season-2-hindi-multi-audio",
@@ -47518,11 +47580,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:42:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3341,
    "unique_id": "FullmetalABS01_3341",
+   "db": 4,
    "mal_id": "5114",
    "ani_id": "5114",
    "slug": "fullmetal-alchemist-brotherhood-season-1-hindi-multi-audio-crunchyroll-dub",
@@ -50477,11 +50540,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3827,
    "unique_id": "LegoOPS01_3827",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "lego-one-piece-season-01-hindi-multi-audio",
@@ -50564,11 +50628,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3393,
    "unique_id": "SparksOTS01_3393",
+   "db": 5,
    "mal_id": "62856",
    "ani_id": "103303",
    "slug": "sparks-of-tomorrow-season-1-hindi-multi-audio",
@@ -51177,11 +51242,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3757,
    "unique_id": "KaijuNNSWAW_3757",
+   "db": 3,
    "mal_id": "63138",
    "ani_id": "204431",
    "slug": "kaiju-no-8-narumis-week-at-work-hindi-multi-audio",
@@ -51336,11 +51402,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3418,
    "unique_id": "SmokingBTSWYS01_3418",
+   "db": 1,
    "mal_id": "62076",
    "ani_id": "196187",
    "slug": "smoking-behind-the-supermarket-with-you-season-1-hindi-multi-audio",
@@ -51903,11 +51970,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3786,
    "unique_id": "KonoSubaGSBOTWWS03_3786",
+   "db": 3,
    "mal_id": "49458",
    "ani_id": "136804",
    "slug": "konosuba-gods-blessing-on-this-wonderful-world-season-3-hindi-multi-audio",
@@ -52424,11 +52492,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3798,
    "unique_id": "RankingOKS01_3798",
+   "db": 3,
    "mal_id": "40834",
    "ani_id": "113717",
    "slug": "ranking-of-kings-season-01-hindi-multi-audio",
@@ -53267,11 +53336,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3777,
    "unique_id": "KonoSubaAEOTWWS01_3777",
+   "db": 4,
    "mal_id": "51958",
    "ani_id": "150075",
    "slug": "konosuba-an-explosion-on-this-wonderful-world-season-1-hindi-multi-audio",
@@ -53714,11 +53784,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3651,
    "unique_id": "WelcomeTDSIKS03_3651",
+   "db": 4,
    "mal_id": "49784",
    "ani_id": "139092",
    "slug": "welcome-to-demon-school-iruma-kun-season-3-hindi-multi-audio",
@@ -54485,11 +54556,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3770,
    "unique_id": "LegendOES01_3770",
+   "db": 3,
    "mal_id": "40735",
    "ani_id": "116182",
    "slug": "legend-of-exorcism-season-1-hindi-dual-audio",
@@ -54968,11 +55040,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3767,
    "unique_id": "StrangerTTFS02_3767",
+   "db": 2,
    "mal_id": "",
    "ani_id": "",
    "slug": "stranger-things-tales-from-85-season-2-hindi-multi-audio",
@@ -55271,11 +55344,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3746,
    "unique_id": "TheFOS01_3746",
+   "db": 1,
    "mal_id": "55733",
    "ani_id": "141857",
    "slug": "the-first-order-season-1-hindi-dual-audio",
@@ -55862,11 +55936,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3737,
    "unique_id": "KonoSubaGSBOTWWS02_3737",
+   "db": 3,
    "mal_id": "32937",
    "ani_id": "21699",
    "slug": "konosuba-gods-blessing-on-this-wonderful-world-season-2-hindi-multi-audio",
@@ -56337,11 +56412,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3734,
    "unique_id": "LordOMS_3734",
+   "db": 1,
    "mal_id": "62276",
    "ani_id": "199448",
    "slug": "lord-of-mysteries-specials-hindi-multi-audio",
@@ -56490,11 +56566,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3686,
    "unique_id": "CinderellaCS03_3686",
+   "db": 3,
    "mal_id": "51203",
    "ani_id": "141878",
    "slug": "cinderella-chef-season-3-hindi-dual-audio",
@@ -56937,11 +57014,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3619,
    "unique_id": "KonoSubaGSBOTWWS01_3619",
+   "db": 2,
    "mal_id": "30831",
    "ani_id": "21202",
    "slug": "konosuba-gods-blessing-on-this-wonderful-world-season-1-hindi-multi-audio",
@@ -57412,11 +57490,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3678,
    "unique_id": "TokyoGRS03_3678",
+   "db": 4,
    "mal_id": "36511",
    "ani_id": "100240",
    "slug": "tokyo-ghoulre-season-03-hindi-multi-audio-cr-dub",
@@ -58291,11 +58370,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3625,
    "unique_id": "MobPS03_3625",
+   "db": 4,
    "mal_id": "50172",
    "ani_id": "140439",
    "slug": "mob-psycho-100-season-3-hindi-multi-audio",
@@ -58738,11 +58818,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3256,
    "unique_id": "TamonSBSS01_3256",
+   "db": 1,
    "mal_id": "59047",
    "ani_id": "178005",
    "slug": "tamons-b-side-season-1-hindi-multi-audio",
@@ -59221,11 +59302,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3253,
    "unique_id": "YowayowaSS01_3253",
+   "db": 4,
    "mal_id": "60444",
    "ani_id": "185211",
    "slug": "yowayowa-sensei-season-1-hindi-dual-audio",
@@ -59668,11 +59750,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3616,
    "unique_id": "CinderellaCS02_3616",
+   "db": 5,
    "mal_id": "49847",
    "ani_id": "139348",
    "slug": "cinderella-chef-season-2-hindi-dual-audio",
@@ -60115,11 +60198,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3606,
    "unique_id": "OshiNKS03_3606",
+   "db": 2,
    "mal_id": "60058",
    "ani_id": "182587",
    "slug": "oshi-no-ko-season-03-hindi-multi-audio",
@@ -60636,11 +60720,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3596,
    "unique_id": "CinderellaCS01_3596",
+   "db": 2,
    "mal_id": "37618",
    "ani_id": "101973",
    "slug": "cinderella-chef-season-1-hindi-dual-audio",
@@ -61083,11 +61168,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3592,
    "unique_id": "TokyoGAS02_3592",
+   "db": 1,
    "mal_id": "27899",
    "ani_id": "20850",
    "slug": "tokyo-ghoul-a-season-02-hindi-multi-audio-crunchyroll-dub",
@@ -61650,11 +61736,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2830,
    "unique_id": "ScumOTBS01_2830",
+   "db": 3,
    "mal_id": "61217",
    "ani_id": "187989",
    "slug": "scum-of-the-brave-season-1-hindi-dual-audio",
@@ -62529,11 +62616,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3560,
    "unique_id": "AMSJS01_3560",
+   "db": 3,
    "mal_id": "41219",
    "ani_id": "115844",
    "slug": "a-mortals-journey-season-1-hindi-dual-audio",
@@ -63300,11 +63388,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3555,
    "unique_id": "ArifuretaFCTWSSS03_3555",
+   "db": 4,
    "mal_id": "52995",
    "ani_id": "154473",
    "slug": "arifureta-from-commonplace-to-worlds-strongest-season-3-hindi-multi-audio",
@@ -63891,11 +63980,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3552,
    "unique_id": "TheCSOVS01_3552",
+   "db": 1,
    "mal_id": "48580",
    "ani_id": "131646",
    "slug": "the-case-study-of-vanitas-season-01-hindi-multi-audio",
@@ -64770,11 +64860,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3549,
    "unique_id": "LogHS02_3549",
+   "db": 3,
    "mal_id": "23321",
    "ani_id": "20671",
    "slug": "log-horizon-season-02-hindi-multi-audio",
@@ -65685,11 +65776,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3546,
    "unique_id": "LogHS01_3546",
+   "db": 4,
    "mal_id": "17265",
    "ani_id": "17265",
    "slug": "log-horizon-season-01-hindi-multi-audio",
@@ -66600,11 +66692,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3543,
    "unique_id": "BakiHS02_3543",
+   "db": 3,
    "mal_id": "51318",
    "ani_id": "146646",
    "slug": "baki-hanma-season-2-hindi-multi-audio",
@@ -67587,11 +67680,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3539,
    "unique_id": "BakiHS01_3539",
+   "db": 5,
    "mal_id": "42940",
    "ani_id": "124195",
    "slug": "baki-hanma-season-1-hindi-multi-audio",
@@ -68034,11 +68128,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3529,
    "unique_id": "BatmanCCS02_3529",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "batman-caped-crusader-season-2-hindi-dual-audio",
@@ -68409,11 +68504,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3528,
    "unique_id": "BatmanCCS01_3528",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "batman-caped-crusader-season-1-hindi-dual-audio",
@@ -68784,11 +68880,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3522,
    "unique_id": "OshiNKS02_3522",
+   "db": 2,
    "mal_id": "55791",
    "ani_id": "166531",
    "slug": "oshi-no-ko-season-02-hindi-multi-audio",
@@ -69397,11 +69494,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2852,
    "unique_id": "FullmetalABS01_2852",
+   "db": 3,
    "mal_id": "5114",
    "ani_id": "5114",
    "slug": "fullmetal-alchemist-brotherhood-season-1-hindi-multi-audio",
@@ -72472,11 +72570,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3124,
    "unique_id": "KarnaTGS01_3124",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "karna-the-guardian-season-1-hindi-multi-audio",
@@ -72955,11 +73054,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3497,
    "unique_id": "SwordOTDHKGS01_3497",
+   "db": 2,
    "mal_id": "49778",
    "ani_id": "143598",
    "slug": "sword-of-the-demon-hunter-kijin-gentosho-season-1-hindi-multi-audio",
@@ -73834,11 +73934,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3109,
    "unique_id": "WistoriaWASS02_3109",
+   "db": 4,
    "mal_id": "59983",
    "ani_id": "182300",
    "slug": "wistoria-wand-and-sword-season-2-hindi-multi-audio",
@@ -74401,11 +74502,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3494,
    "unique_id": "TokyoGS01_3494",
+   "db": 5,
    "mal_id": "22319",
    "ani_id": "20605",
    "slug": "tokyo-ghoul-season-01-hindi-multi-audio-2",
@@ -74968,11 +75070,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3082,
    "unique_id": "MarriageToxinS01_3082",
+   "db": 2,
    "mal_id": "62601",
    "ani_id": "199547",
    "slug": "marriagetoxin-season-1-hindi-multi-audio",
@@ -75451,11 +75554,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3083,
    "unique_id": "ErenTSS01_3083",
+   "db": 3,
    "mal_id": "53732",
    "ani_id": "158036",
    "slug": "eren-the-southpaw-season-1-hindi-multi-audio",
@@ -75934,11 +76038,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3305,
    "unique_id": "FarmingLIAWS02_3305",
+   "db": 2,
    "mal_id": "62146",
    "ani_id": "197824",
    "slug": "farming-life-in-another-world-season-2-hindi-multi-audio",
@@ -76381,11 +76486,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3308,
    "unique_id": "FarmingLIAWS01_3308",
+   "db": 3,
    "mal_id": "51462",
    "ani_id": "146850",
    "slug": "farming-life-in-another-world-season-1-hindi-multi-audio",
@@ -76828,11 +76934,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3006,
    "unique_id": "AgentsOTFSDOSS01_3006",
+   "db": 1,
    "mal_id": "61443",
    "ani_id": "190143",
    "slug": "agents-of-the-four-seasons-dance-of-spring-season-1-hindi-multi-audio",
@@ -77347,11 +77454,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2968,
    "unique_id": "SnowballES01_2968",
+   "db": 4,
    "mal_id": "62068",
    "ani_id": "196144",
    "slug": "snowball-earth-season-1-hindi-multi-audio",
@@ -77830,11 +77938,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2195,
    "unique_id": "MyHAS08_2195",
+   "db": 5,
    "mal_id": "60098",
    "ani_id": "182896",
    "slug": "my-hero-academia-season-8-final-season-hindi-multi-audio",
@@ -78397,11 +78506,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3441,
    "unique_id": "HeavenOSBS01_3441",
+   "db": 3,
    "mal_id": "40730",
    "ani_id": "113260",
    "slug": "heaven-officials-blessing-season-1-hindi-dual-audio",
@@ -78844,11 +78954,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2269,
    "unique_id": "HaikyuS04_2269",
+   "db": 3,
    "mal_id": "38883",
    "ani_id": "106625",
    "slug": "haikyu-season-4-hindi-multi-audio",
@@ -79603,11 +79714,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3434,
    "unique_id": "HaikyuOS_3434",
+   "db": 5,
    "mal_id": "40262",
    "ani_id": "111790",
    "slug": "haikyu-ova-special-episodes-hindi-multi-audio",
@@ -79690,11 +79802,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3186,
    "unique_id": "ArifuretaFCTWSSS02_3186",
+   "db": 3,
    "mal_id": "40507",
    "ani_id": "112323",
    "slug": "arifureta-from-commonplace-to-worlds-strongest-season-2-hindi-multi-audio",
@@ -80245,11 +80358,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3026,
    "unique_id": "WitchHAS01_3026",
+   "db": 1,
    "mal_id": "51553",
    "ani_id": "147105",
    "slug": "witch-hat-atelier-season-1-hindi-multi-audio",
@@ -80858,11 +80972,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3019,
    "unique_id": "RebornAAVMINWTDS03_3019",
+   "db": 5,
    "mal_id": "62512",
    "ani_id": "198939",
    "slug": "reborn-as-a-vending-machine-season-03-hindi-multi-audio",
@@ -81305,11 +81420,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3102,
    "unique_id": "TheWPATBKS01_3102",
+   "db": 5,
    "mal_id": "60028",
    "ani_id": "182483",
    "slug": "the-warrior-princess-and-the-barbaric-king-season-1-hindi-multi-audio",
@@ -81752,11 +81868,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3022,
    "unique_id": "TheBATES02_3022",
+   "db": 4,
    "mal_id": "61831",
    "ani_id": "194317",
    "slug": "the-beginning-after-the-end-season-2-hindi-multi-audio",
@@ -82199,11 +82316,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3428,
    "unique_id": "KurokoSBS01_3428",
+   "db": 5,
    "mal_id": "11771",
    "ani_id": "11771",
    "slug": "kurokos-basketball-season-1-hindi-dual-audio",
@@ -83146,11 +83264,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2597,
    "unique_id": "MyHAVS02_2597",
+   "db": 4,
    "mal_id": "61942",
    "ani_id": "195322",
    "slug": "my-hero-academia-vigilantes-season-2-hindi-multi-audio",
@@ -83629,11 +83748,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3046,
    "unique_id": "TheANDSMRS02_3046",
+   "db": 2,
    "mal_id": "56876",
    "ani_id": "170019",
    "slug": "the-angel-next-door-spoils-me-rotten-season-2-hindi-dual-audio",
@@ -84196,11 +84316,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3040,
    "unique_id": "AnOLOMFWCHAVS01_3040",
+   "db": 1,
    "mal_id": "61687",
    "ani_id": "192808",
    "slug": "an-observation-log-of-my-fiancee-season-1-hindi-multi-audio",
@@ -84643,11 +84764,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2878,
    "unique_id": "CaptainTS01_2878",
+   "db": 2,
    "mal_id": "36934",
    "ani_id": "100745",
    "slug": "captain-tsubasa-2018-season-1-hindi-dual-audio",
@@ -86530,11 +86652,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3401,
    "unique_id": "AML_3401",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "a-magnificent-life-2025-hindi-dual-audio",
@@ -86591,11 +86714,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3381,
    "unique_id": "GantzS02_3381",
+   "db": 3,
    "mal_id": "395",
    "ani_id": "395",
    "slug": "gantz-season-2-hindi-multi-audio",
@@ -87074,11 +87198,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3374,
    "unique_id": "BlueBS01_3374",
+   "db": 1,
    "mal_id": "57181",
    "ani_id": "170942",
    "slug": "blue-box-season-1-hindi-multi-audio",
@@ -88239,11 +88364,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3369,
    "unique_id": "TheAMBS02_3369",
+   "db": 3,
    "mal_id": "52955",
    "ani_id": "154364",
    "slug": "the-ancient-magus-bride-season-2-hindi-multi-audio",
@@ -89118,11 +89244,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3368,
    "unique_id": "TheAMBS01_3368",
+   "db": 4,
    "mal_id": "35062",
    "ani_id": "98436",
    "slug": "the-ancient-magus-bride-season-1-hindi-multi-audio",
@@ -89997,11 +90124,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1275,
    "unique_id": "DrSS04_1275",
+   "db": 4,
    "mal_id": "57592",
    "ani_id": "172019",
    "slug": "dr-stone-seasons-4-hindi-multi-audio",
@@ -91642,11 +91770,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3334,
    "unique_id": "TheROTSHS04_3334",
+   "db": 5,
    "mal_id": "57907",
    "ani_id": "173780",
    "slug": "the-rising-of-the-shield-hero-season-04-hindi-multi-audio",
@@ -92089,11 +92218,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:09"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3221,
    "unique_id": "TheLOVMS04_3221",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-legend-of-vox-machina-season-4-hindi-dual-audio",
@@ -92536,11 +92666,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:09"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2981,
    "unique_id": "NipponSTTNOTCSS01_2981",
+   "db": 2,
    "mal_id": "63375",
    "ani_id": "206914",
    "slug": "nippon-sangoku-the-three-nations-of-the-crimson-sun-season-1-hindi-multi-audio",
@@ -92983,11 +93114,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:09"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2736,
    "unique_id": "BAKIDTISS01_2736",
+   "db": 4,
    "mal_id": "58573",
    "ani_id": "176509",
    "slug": "baki-dou-the-invincible-samurai-season-1-hindi-multi-audio",
@@ -93898,11 +94030,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:09"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3321,
    "unique_id": "WatariKSIATCS01_3321",
+   "db": 3,
    "mal_id": "56693",
    "ani_id": "169420",
    "slug": "watari-kuns-is-about-to-collapse-season-1-hindi-multi-audio",
@@ -94849,11 +94982,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3314,
    "unique_id": "TheLOVMS03_3314",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-legend-of-vox-machina-season-3-hindi-dual-audio",
@@ -95296,11 +95430,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3255,
    "unique_id": "SkeletonKIAWS01_3255",
+   "db": 1,
    "mal_id": "48760",
    "ani_id": "132474",
    "slug": "skeleton-knight-in-another-world-season-1-hindi-multi-audio",
@@ -95863,11 +95998,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3329,
    "unique_id": "TrigunSS01_3329",
+   "db": 3,
    "mal_id": "52093",
    "ani_id": "151040",
    "slug": "trigun-stampede-season-1-hindi-multi-audio",
@@ -96310,11 +96446,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3325,
    "unique_id": "TheROTSHS03_3325",
+   "db": 2,
    "mal_id": "40357",
    "ani_id": "111322",
    "slug": "the-rising-of-the-shield-hero-season-03-hindi-multi-audio",
@@ -96757,11 +96894,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3147,
    "unique_id": "GrandBDS02_3147",
+   "db": 3,
    "mal_id": "59986",
    "ani_id": "182309",
    "slug": "grand-blue-dreaming-season-2-hindi-dual-audio",
@@ -97204,11 +97342,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3313,
    "unique_id": "TheLOVMS02_3313",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-legend-of-vox-machina-season-2-hindi-dual-audio",
@@ -97651,11 +97790,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3312,
    "unique_id": "TheLOVMS01_3312",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-legend-of-vox-machina-season-1-hindi-dual-audio",
@@ -98098,11 +98238,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3282,
    "unique_id": "OshiNKS01_3282",
+   "db": 1,
    "mal_id": "52034",
    "ani_id": "150672",
    "slug": "oshi-no-ko-season-01-hindi-multi-audio",
@@ -98619,11 +98760,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:10"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3266,
    "unique_id": "ArifuretaFCTWSSS01_3266",
+   "db": 2,
    "mal_id": "36882",
    "ani_id": "100668",
    "slug": "arifureta-from-commonplace-to-worlds-strongest-season-1-hindi-multi-audio",
@@ -99102,11 +99244,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3152,
    "unique_id": "DorohedoroS02_3152",
+   "db": 4,
    "mal_id": "57779",
    "ani_id": "173172",
    "slug": "dorohedoro-season-2-hindi-multi-audio",
@@ -99513,11 +99656,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2954,
    "unique_id": "OnePEAS22_2954",
+   "db": 5,
    "mal_id": "21",
    "ani_id": "21",
    "slug": "one-piece-season-22-hindi-multi-audio",
@@ -101904,11 +102048,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3211,
    "unique_id": "GantzS01_3211",
+   "db": 4,
    "mal_id": "384",
    "ani_id": "384",
    "slug": "gantz-season-1-hindi-multi-audio",
@@ -102387,11 +102532,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3181,
    "unique_id": "MobPS02_3181",
+   "db": 2,
    "mal_id": "37510",
    "ani_id": "101338",
    "slug": "mob-psycho-100-season-2-hindi-dual-audio",
@@ -102906,11 +103052,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2757,
    "unique_id": "EasygoingTDBTOLS01_2757",
+   "db": 3,
    "mal_id": "61549",
    "ani_id": "191205",
    "slug": "easygoing-territory-defense-by-the-optimistic-lord-season-1-hindi-dual-audio",
@@ -103353,11 +103500,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:11"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2599,
    "unique_id": "JujutsuKS03_2599",
+   "db": 3,
    "mal_id": "57658",
    "ani_id": "172463",
    "slug": "jujutsu-kaisen-season-3-hindi-multi-audio",
@@ -103920,11 +104068,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3137,
    "unique_id": "HellSPS02_3137",
+   "db": 2,
    "mal_id": "55825",
    "ani_id": "166613",
    "slug": "hells-paradise-season-2-dual-audio",
@@ -104127,11 +104276,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3155,
    "unique_id": "FullmetalAS01_3155",
+   "db": 4,
    "mal_id": "121",
    "ani_id": "121",
    "slug": "fullmetal-alchemist-2003-season-1-hindi-dual-audio",
@@ -105978,11 +106128,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3034,
    "unique_id": "DorohedoroS01_3034",
+   "db": 5,
    "mal_id": "38668",
    "ani_id": "105228",
    "slug": "dorohedoro-season-1-hindi-multi-audio",
@@ -106461,11 +106612,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3140,
    "unique_id": "DevilMCS02_3140",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "devil-may-cry-season-2-hindi-dual-audio",
@@ -106844,11 +106996,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2913,
    "unique_id": "ReleaseTWS01_2913",
+   "db": 5,
    "mal_id": "62927",
    "ani_id": "137662",
    "slug": "release-that-witch-season-1-hindi-multi-audio",
@@ -107217,11 +107370,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3075,
    "unique_id": "FairyTS08_3075",
+   "db": 3,
    "mal_id": "22043",
    "ani_id": "20626",
    "slug": "fairy-tail-season-8-hindi-multi-audio",
@@ -107664,11 +107818,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3127,
    "unique_id": "LoveTS01_3127",
+   "db": 1,
    "mal_id": "32262",
    "ani_id": "21517",
    "slug": "love-tyrant-season-1-english-dual-audio",
@@ -107871,11 +108026,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3116,
    "unique_id": "CellsAWCBS01_3116",
+   "db": 5,
    "mal_id": "41694",
    "ani_id": "117533",
    "slug": "cells-at-work-code-black-season-1-hindi-dual-audio",
@@ -108354,11 +108510,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3117,
    "unique_id": "CellsAWS02_3117",
+   "db": 5,
    "mal_id": "39586",
    "ani_id": "108631",
    "slug": "cells-at-work-season-2-hindi-dual-audio",
@@ -108657,11 +108814,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2961,
    "unique_id": "GrandBDS01_2961",
+   "db": 1,
    "mal_id": "37105",
    "ani_id": "100922",
    "slug": "grand-blue-dreaming-season-1-hindi-dual-audio",
@@ -109104,11 +109262,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:12"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2652,
    "unique_id": "FrierenBJSES02_2652",
+   "db": 1,
    "mal_id": "59978",
    "ani_id": "182255",
    "slug": "frieren-beyond-journeys-end-season-2-hindi-multi-audio",
@@ -109579,11 +109738,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:13"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3093,
    "unique_id": "TokyoGJS_3093",
+   "db": 5,
    "mal_id": "30458",
    "ani_id": "21132",
    "slug": "tokyo-ghoul-jack-special-episode-hindi-dual-audio",
@@ -109630,11 +109790,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:13"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3090,
    "unique_id": "WelcomeTDSIKS02_3090",
+   "db": 1,
    "mal_id": "41402",
    "ani_id": "116338",
    "slug": "welcome-to-demon-school-iruma-kun-season-2-hindi-dual-audio",
@@ -110401,11 +110562,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:13"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2618,
    "unique_id": "FairyTS07_2618",
+   "db": 2,
    "mal_id": "22043",
    "ani_id": "20626",
    "slug": "fairy-tail-season-7-hindi-multi-audio",
@@ -113656,11 +113818,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:13"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3062,
    "unique_id": "StrangerTTFS01_3062",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "stranger-things-tales-from-85-season-1-hindi-multi-audio",
@@ -114031,11 +114194,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:13"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2638,
    "unique_id": "AMTACFDHS01_2638",
+   "db": 3,
    "mal_id": "62432",
    "ani_id": "198374",
    "slug": "a-misanthrope-teaches-a-class-for-demi-humans-season-1-hindi-multi-audio",
@@ -114514,11 +114678,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 3035,
    "unique_id": "TokyoGPS_3035",
+   "db": 3,
    "mal_id": "31297",
    "ani_id": "21326",
    "slug": "tokyo-ghoul-pinto-dual-audio",
@@ -114565,11 +114730,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2792,
    "unique_id": "BOFURIIDTWTGHSILMOMDS02_2792",
+   "db": 2,
    "mal_id": "41514",
    "ani_id": "116867",
    "slug": "bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-season-2-hindi-multi-audio",
@@ -115012,11 +115178,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2931,
    "unique_id": "InvincibleS04_2931",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "invincible-season-4-hindi-dual-audio",
@@ -115315,11 +115482,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2600,
    "unique_id": "ThereWACGITHSPSITCTHS01_2600",
+   "db": 1,
    "mal_id": "61983",
    "ani_id": "195515",
    "slug": "there-was-a-cute-girl-in-the-heros-party-so-i-tried-confessing-to-her-season-1-hindi-multi-audio",
@@ -115798,11 +115966,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2988,
    "unique_id": "AttackOTS02_2988",
+   "db": 3,
    "mal_id": "25777",
    "ani_id": "20958",
    "slug": "attack-on-titan-season-02-hindi-multi-audio-muse-dub",
@@ -116365,11 +116534,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2601,
    "unique_id": "KunonTSCSS01_2601",
+   "db": 2,
    "mal_id": "60810",
    "ani_id": "186333",
    "slug": "kunon-the-sorcerer-can-see-season-1-hindi-multi-audio",
@@ -116848,11 +117018,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2639,
    "unique_id": "TrigunSS02_2639",
+   "db": 4,
    "mal_id": "54863",
    "ani_id": "163144",
    "slug": "trigun-stargaze-season-2-hindi-multi-audio",
@@ -117415,11 +117586,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:14"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2596,
    "unique_id": "RollOADS01_2596",
+   "db": 1,
    "mal_id": "61587",
    "ani_id": "191718",
    "slug": "roll-over-and-die-season-1-hindi-multi-audio",
@@ -117862,11 +118034,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2512,
    "unique_id": "SentencedTBAHS01_2512",
+   "db": 5,
    "mal_id": "56009",
    "ani_id": "167152",
    "slug": "sentenced-to-be-a-hero-season-1-hindi-multi-audio",
@@ -118429,11 +118602,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2998,
    "unique_id": "DandelionS01_2998",
+   "db": 3,
    "mal_id": "63572",
    "ani_id": "208352",
    "slug": "dandelion-season-1-hindi-multi-audio",
@@ -118696,11 +118870,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2598,
    "unique_id": "AnASDGAAS01_2598",
+   "db": 2,
    "mal_id": "61637",
    "ani_id": "192261",
    "slug": "an-adventurers-daily-grind-at-age-29-season-1-hindi-multi-audio",
@@ -119143,11 +119318,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2706,
    "unique_id": "TokyoGRS03_2706",
+   "db": 2,
    "mal_id": "36511",
    "ani_id": "100240",
    "slug": "tokyo-ghoulre-season-03-hindi-multi-audio",
@@ -120022,11 +120198,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2563,
    "unique_id": "YouAIAPOS01_2563",
+   "db": 3,
    "mal_id": "60371",
    "ani_id": "184951",
    "slug": "you-and-i-are-polar-opposites-season-1-hindi-multi-audio",
@@ -120589,11 +120766,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:15"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2192,
    "unique_id": "TojimaWTBAKRS01_2192",
+   "db": 1,
    "mal_id": "61159",
    "ani_id": "187464",
    "slug": "tojima-wants-to-be-a-kamen-rider-season-1-hindi-multi-audio",
@@ -121432,11 +121610,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:16"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2938,
    "unique_id": "DetectiveCS04_2938",
+   "db": 5,
    "mal_id": "235",
    "ani_id": "235",
    "slug": "detective-conan-season-4-hindi-dual-audio",
@@ -121843,11 +122022,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:16"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2873,
    "unique_id": "AttackOTS01_2873",
+   "db": 4,
    "mal_id": "16498",
    "ani_id": "16498",
    "slug": "attack-on-titan-season-01-hindi-multi-audio-muse-dub",
@@ -123258,11 +123438,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:16"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2917,
    "unique_id": "TheROTSHS02_2917",
+   "db": 5,
    "mal_id": "40356",
    "ani_id": "111321",
    "slug": "the-rising-of-the-shield-hero-season-02-hindi-multi-audio",
@@ -123741,11 +123922,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:16"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2910,
    "unique_id": "TheROTSHS01_2910",
+   "db": 3,
    "mal_id": "35790",
    "ani_id": "99263",
    "slug": "the-rising-of-the-shield-hero-season-01-hindi-multi-audio",
@@ -124656,11 +124838,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:16"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1576,
    "unique_id": "FireFS03_1576",
+   "db": 5,
    "mal_id": "51818",
    "ani_id": "149118",
    "slug": "fire-force-season-3-hindi-multi-audio",
@@ -125845,11 +126028,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2974,
    "unique_id": "TheBGTSS02_2974",
+   "db": 3,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-bad-guys-the-series-season-2-hindi-dual-audio",
@@ -126220,11 +126404,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2971,
    "unique_id": "HaikyuS04_2971",
+   "db": 2,
    "mal_id": "38883",
    "ani_id": "106625",
    "slug": "haikyu-season-4-hindi-multi-audio-jio-dub",
@@ -127135,11 +127320,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2753,
    "unique_id": "JackOATPONS01_2753",
+   "db": 2,
    "mal_id": "61128",
    "ani_id": "187264",
    "slug": "jack-of-all-trades-party-of-none-season-1-hindi-multi-audio",
@@ -127702,11 +127888,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2559,
    "unique_id": "TheDLOTIKS05_2559",
+   "db": 2,
    "mal_id": "60560",
    "ani_id": "185857",
    "slug": "the-daily-life-of-the-immortal-king-season-5-hindi-multi-audio",
@@ -128269,11 +128456,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2944,
    "unique_id": "TheDLOTIKS04_2944",
+   "db": 4,
    "mal_id": "53450",
    "ani_id": "156110",
    "slug": "the-daily-life-of-the-immortal-king-season-4-hindi-multi-audio",
@@ -128836,11 +129024,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2546,
    "unique_id": "DarkMTBAS01_2546",
+   "db": 1,
    "mal_id": "59853",
    "ani_id": "181443",
    "slug": "dark-moon-the-blood-altar-season-1-hindi-multi-audio",
@@ -129313,11 +129502,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2905,
    "unique_id": "ClassroomOTES03_2905",
+   "db": 5,
    "mal_id": "51180",
    "ani_id": "146066",
    "slug": "classroom-of-the-elite-season-3-hindi-multi-audio",
@@ -129926,11 +130116,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2926,
    "unique_id": "InvincibleS03_2926",
+   "db": 3,
    "mal_id": "",
    "ani_id": "",
    "slug": "invincible-season-3-hindi-dual-audio",
@@ -130229,11 +130420,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2924,
    "unique_id": "InvincibleS02_2924",
+   "db": 2,
    "mal_id": "",
    "ani_id": "",
    "slug": "invincible-season-2-hindi-multi-audio",
@@ -130532,11 +130724,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2921,
    "unique_id": "InvincibleS01_2921",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "invincible-season-1-hindi-multi-audio",
@@ -130835,11 +131028,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:17"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2576,
    "unique_id": "DetectiveCS03_2576",
+   "db": 3,
    "mal_id": "235",
    "ani_id": "235",
    "slug": "detective-conan-season-3-hindi-dual-audio",
@@ -131966,11 +132160,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2897,
    "unique_id": "DonTTWMMNS02_2897",
+   "db": 5,
    "mal_id": "50197",
    "ani_id": "140596",
    "slug": "dont-toy-with-me-miss-nagatoro-season-2-dual-audio",
@@ -132173,11 +132368,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2896,
    "unique_id": "DonTTWMMNS01_2896",
+   "db": 3,
    "mal_id": "42361",
    "ani_id": "120697",
    "slug": "dont-toy-with-me-miss-nagatoro-season-1-dual-audio",
@@ -132380,11 +132576,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2883,
    "unique_id": "OnePSLA02_2883",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "one-piece-2023-season-2-live-action-hindi-multi-audio",
@@ -132683,11 +132880,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2882,
    "unique_id": "OnePSLA01_2882",
+   "db": 3,
    "mal_id": "",
    "ani_id": "",
    "slug": "one-piece-2023-season-1-live-action-hindi-multi-audio",
@@ -132986,11 +133184,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2523,
    "unique_id": "HanaKS01_2523",
+   "db": 4,
    "mal_id": "58861",
    "ani_id": "177580",
    "slug": "hana-kimi-season-1-hindi-multi-audio",
@@ -133553,11 +133752,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2866,
    "unique_id": "NoragamiAS02_2866",
+   "db": 3,
    "mal_id": "30503",
    "ani_id": "21128",
    "slug": "noragami-aragoto-season-2-dual-audio",
@@ -133776,11 +133976,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2865,
    "unique_id": "NoragamiS01_2865",
+   "db": 2,
    "mal_id": "20507",
    "ani_id": "20447",
    "slug": "noragami-season-1-dual-audio",
@@ -133983,11 +134184,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2825,
    "unique_id": "GintamaS02_2825",
+   "db": 5,
    "mal_id": "9969",
    "ani_id": "9969",
    "slug": "gintama-season-2-hindi-dual-audio",
@@ -134106,11 +134308,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2822,
    "unique_id": "GintamaS01_2822",
+   "db": 5,
    "mal_id": "918",
    "ani_id": "918",
    "slug": "gintama-season-1-hindi-dual-audio",
@@ -135849,11 +136052,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2435,
    "unique_id": "OnePMS03_2435",
+   "db": 4,
    "mal_id": "52807",
    "ani_id": "153800",
    "slug": "one-punch-man-season-3-hindi-multi-audio",
@@ -136416,11 +136620,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2842,
    "unique_id": "TheQQS02_2842",
+   "db": 1,
    "mal_id": "39783",
    "ani_id": "109261",
    "slug": "the-quintessential-quintuplets-season-2-dual-audio",
@@ -136623,11 +136828,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2839,
    "unique_id": "TheQQS01_2839",
+   "db": 4,
    "mal_id": "38101",
    "ani_id": "103572",
    "slug": "the-quintessential-quintuplets-season-1-dual-audio",
@@ -136830,11 +137036,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2838,
    "unique_id": "TheFFBWDS01_2838",
+   "db": 2,
    "mal_id": "59845",
    "ani_id": "181444",
    "slug": "the-fragrant-flower-blooms-with-dignity-season-1-dual-audio",
@@ -137053,11 +137260,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:18"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2833,
    "unique_id": "86ESSP01P1_2833",
+   "db": 5,
    "mal_id": "41457",
    "ani_id": "116589",
    "slug": "86-eighty-six-season-1-dual-audio",
@@ -138004,11 +138212,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2818,
    "unique_id": "TONIKAWAOTMFYHSDO_2818",
+   "db": 4,
    "mal_id": "55651",
    "ani_id": "166104",
    "slug": "tonikawa-over-the-moon-for-you-high-school-days-dual-audio",
@@ -138083,11 +138292,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2812,
    "unique_id": "TonikawaOTMFYS02_2812",
+   "db": 5,
    "mal_id": "50307",
    "ani_id": "141208",
    "slug": "tonikawa-over-the-moon-for-you-season-2-dual-audio",
@@ -138290,11 +138500,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2809,
    "unique_id": "TonikawaOTMFYS01_2809",
+   "db": 5,
    "mal_id": "41389",
    "ani_id": "116267",
    "slug": "tonikawa-over-the-moon-for-you-season-1-dual-audio",
@@ -138529,11 +138740,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2808,
    "unique_id": "FailureFIBTSAAEWLLSS01_2808",
+   "db": 3,
    "mal_id": "57892",
    "ani_id": "173694",
    "slug": "failure-frame-season-1-dual-audio",
@@ -138736,11 +138948,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2377,
    "unique_id": "AGSAIIS01_2377",
+   "db": 2,
    "mal_id": "61174",
    "ani_id": "187663",
    "slug": "a-gatherers-adventure-in-isekai-season-1-hindi-multi-audio",
@@ -139183,11 +139396,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2778,
    "unique_id": "ToBHXS01_2778",
+   "db": 4,
    "mal_id": "53447",
    "ani_id": "156092",
    "slug": "to-be-hero-x-season-1-hindi-multi-audio",
@@ -140062,11 +140276,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2783,
    "unique_id": "MagiTKOMS02_2783",
+   "db": 2,
    "mal_id": "18115",
    "ani_id": "18115",
    "slug": "magi-the-kingdom-of-magic-season-2-dual-audio",
@@ -140477,11 +140692,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2784,
    "unique_id": "MagiTLOMS01_2784",
+   "db": 1,
    "mal_id": "14513",
    "ani_id": "14513",
    "slug": "magi-the-labyrinth-of-magic-season-1-dual-audio",
@@ -140892,11 +141108,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2785,
    "unique_id": "HellSPS01_2785",
+   "db": 1,
    "mal_id": "46569",
    "ani_id": "128893",
    "slug": "hells-paradise-season-1-dual-audio",
@@ -141115,11 +141332,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2773,
    "unique_id": "TheEISS02_2773",
+   "db": 1,
    "mal_id": "54595",
    "ani_id": "161964",
    "slug": "the-eminence-in-shadow-season-2-dual-audio",
@@ -141322,11 +141540,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2772,
    "unique_id": "TheEISS01_2772",
+   "db": 4,
    "mal_id": "48316",
    "ani_id": "130298",
    "slug": "the-eminence-in-shadow-season-1-dual-audio",
@@ -141657,11 +141876,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2766,
    "unique_id": "KomiCTCS02_2766",
+   "db": 4,
    "mal_id": "50631",
    "ani_id": "142984",
    "slug": "komi-cant-communicate-season-2-dual-audio",
@@ -141864,11 +142084,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2761,
    "unique_id": "KomiCTCS01_2761",
+   "db": 5,
    "mal_id": "48926",
    "ani_id": "133965",
    "slug": "komi-cant-communicate-season-1-dual-audio",
@@ -142071,11 +142292,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2760,
    "unique_id": "CodeGLOTRS02_2760",
+   "db": 3,
    "mal_id": "2904",
    "ani_id": "2904",
    "slug": "code-geass-lelouch-of-the-rebellion-season-2-dual-audio",
@@ -142486,11 +142708,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2429,
    "unique_id": "BOFURIIDTWTGHSILMOMDS01_2429",
+   "db": 5,
    "mal_id": "38790",
    "ani_id": "106479",
    "slug": "bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-season-1-hindi-multi-audio",
@@ -142933,11 +143156,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2745,
    "unique_id": "CyberpunkES01_2745",
+   "db": 2,
    "mal_id": "42310",
    "ani_id": "120377",
    "slug": "cyberpunk-edgerunners-season-1-dual-audio",
@@ -143108,11 +143332,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2746,
    "unique_id": "AkameGKS01_2746",
+   "db": 1,
    "mal_id": "22199",
    "ani_id": "20613",
    "slug": "akame-ga-kill-season-1-dual-audio",
@@ -143507,11 +143732,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2744,
    "unique_id": "TsukiGKS01_2744",
+   "db": 1,
    "mal_id": "34822",
    "ani_id": "98202",
    "slug": "tsuki-ga-kirei-season-1-dual-audio",
@@ -143714,11 +143940,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2713,
    "unique_id": "TheDIMHS02_2713",
+   "db": 2,
    "mal_id": "55690",
    "ani_id": "166216",
    "slug": "the-dangers-in-my-heart-season-2-dual-audio",
@@ -143953,11 +144180,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2712,
    "unique_id": "TheDIMHS01_2712",
+   "db": 4,
    "mal_id": "52578",
    "ani_id": "153152",
    "slug": "the-dangers-in-my-heart-season-1-dual-audio",
@@ -144160,11 +144388,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:19"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2622,
    "unique_id": "TokyoGAS02_2622",
+   "db": 5,
    "mal_id": "27899",
    "ani_id": "20850",
    "slug": "tokyo-ghoul-season-02-hindi-multi-audio",
@@ -144607,11 +144836,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2698,
    "unique_id": "KowloonGRS01_2698",
+   "db": 4,
    "mal_id": "60083",
    "ani_id": "182814",
    "slug": "kowloon-generic-romance-season-1-dual-audio",
@@ -144830,11 +145060,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2694,
    "unique_id": "TerrorIRS01_2694",
+   "db": 5,
    "mal_id": "23283",
    "ani_id": "20661",
    "slug": "terror-in-resonance-season-1-hindi-multi-audio",
@@ -145241,11 +145472,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2672,
    "unique_id": "IMSOAMLS02_2672",
+   "db": 5,
    "mal_id": "44881",
    "ani_id": "127366",
    "slug": "im-standing-on-a-million-lives-season-2-hindi-dual-audio",
@@ -145680,11 +145912,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2671,
    "unique_id": "IMSOAMLS01_2671",
+   "db": 3,
    "mal_id": "41380",
    "ani_id": "116242",
    "slug": "im-standing-on-a-million-lives-season-1-hindi-dual-audio",
@@ -146127,11 +146360,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2659,
    "unique_id": "MissKFTMDDS01_2659",
+   "db": 2,
    "mal_id": "49385",
    "ani_id": "136428",
    "slug": "miss-kuroitsu-from-the-monster-development-department-season-1-hindi-multi-audio",
@@ -146574,11 +146808,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2656,
    "unique_id": "YuriOIS01_2656",
+   "db": 1,
    "mal_id": "32995",
    "ani_id": "21709",
    "slug": "yuri-on-ice-season-1-hindi-multi-audio",
@@ -147021,11 +147256,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2649,
    "unique_id": "TheGOHSS01_2649",
+   "db": 5,
    "mal_id": "41353",
    "ani_id": "116006",
    "slug": "the-god-of-high-school-season-1-hindi-dual-audio",
@@ -147660,11 +147896,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2259,
    "unique_id": "WithYOLWMITS01_2259",
+   "db": 1,
    "mal_id": "60765",
    "ani_id": "186161",
    "slug": "with-you-our-love-will-make-it-through-season-1-hindi-multi-audio",
@@ -148083,11 +148320,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:20"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2291,
    "unique_id": "CampfireCIAWWMASS02_2291",
+   "db": 3,
    "mal_id": "57025",
    "ani_id": "170577",
    "slug": "campfire-cooking-in-another-world-season-2-hindi-multi-audio",
@@ -148518,11 +148756,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:21"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2483,
    "unique_id": "TokyoGS01_2483",
+   "db": 3,
    "mal_id": "22319",
    "ani_id": "20605",
    "slug": "tokyo-ghoul-season-01-hindi-multi-audio",
@@ -148965,11 +149204,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:21"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2490,
    "unique_id": "FairyTS06_2490",
+   "db": 1,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-6-hindi-multi-audio",
@@ -149880,11 +150120,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:21"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2573,
    "unique_id": "MFGS01_2573",
+   "db": 5,
    "mal_id": "50695",
    "ani_id": "143327",
    "slug": "mf-ghost-season-1-hindi-multi-audio",
@@ -150327,11 +150568,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:21"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2588,
    "unique_id": "OverlordS04_2588",
+   "db": 5,
    "mal_id": "48895",
    "ani_id": "133844",
    "slug": "overlord-season-4-hindi-dual-audio-zeecafe-dub",
@@ -150810,11 +151052,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:21"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2584,
    "unique_id": "ZomBLOTDS01_2584",
+   "db": 4,
    "mal_id": "54112",
    "ani_id": "159831",
    "slug": "zom-100-bucket-list-of-the-dead-season-01-hindi-dual-audio",
@@ -151257,11 +151500,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:22"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2173,
    "unique_id": "LetSPS01_2173",
+   "db": 1,
    "mal_id": "61773",
    "ani_id": "193968",
    "slug": "lets-play-season-1-hindi-multi-audio",
@@ -151656,11 +151900,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:22"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1821,
    "unique_id": "GachiakutaS01_1821",
+   "db": 2,
    "mal_id": "59062",
    "ani_id": "178025",
    "slug": "gachiakuta-season-1-hindi-multi-audio",
@@ -152523,11 +152768,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:22"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2198,
    "unique_id": "MechanicalMS01_2198",
+   "db": 2,
    "mal_id": "59484",
    "ani_id": "179992",
    "slug": "mechanical-marie-season-1-hindi-multi-audio",
@@ -152934,11 +153180,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:22"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2336,
    "unique_id": "DetectiveCS02_2336",
+   "db": 5,
    "mal_id": "235",
    "ani_id": "235",
    "slug": "detective-conan-season-2-hindi-dual-audio",
@@ -153921,11 +154168,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:22"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2157,
    "unique_id": "AWLBAS01_2157",
+   "db": 4,
    "mal_id": "59644",
    "ani_id": "180523",
    "slug": "a-wild-last-boss-appeared-season-1-hindi-multi-audio",
@@ -154320,11 +154568,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:23"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2263,
    "unique_id": "NarutoSS15_2263",
+   "db": 2,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-15-hindi-multi-audio",
@@ -155307,11 +155556,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:23"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2401,
    "unique_id": "FairyTS05_2401",
+   "db": 2,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-5-hindi-multi-audio",
@@ -156222,11 +156472,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:23"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2476,
    "unique_id": "YourLIAS01_2476",
+   "db": 4,
    "mal_id": "23273",
    "ani_id": "20665",
    "slug": "your-lie-in-april-season-1-hindi-multi-audio",
@@ -157029,11 +157280,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:23"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2463,
    "unique_id": "BuddyDS01_2463",
+   "db": 2,
    "mal_id": "53411",
    "ani_id": "155907",
    "slug": "buddy-daddies-season-1-hindi-multi-audio",
@@ -157476,11 +157728,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:24"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2340,
    "unique_id": "TheMNS01_2340",
+   "db": 2,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-mighty-nein-season-1-hindi-dual-audio",
@@ -157779,11 +158032,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:24"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2116,
    "unique_id": "MySAAAOETHSS01_2116",
+   "db": 4,
    "mal_id": "61026",
    "ani_id": "186794",
    "slug": "my-status-as-an-assassin-obviously-exceeds-the-heros-season-1-hindi-multi-audio",
@@ -158154,11 +158408,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:24"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1961,
    "unique_id": "DeathNS01_1961",
+   "db": 2,
    "mal_id": "1535",
    "ani_id": "1535",
    "slug": "death-note-season-01-hindi-multi-audio",
@@ -159261,11 +159516,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:24"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2099,
    "unique_id": "RanmaS02_2099",
+   "db": 5,
    "mal_id": "60564",
    "ani_id": "185731",
    "slug": "ranma-%c2%bd-2024-season-2-hindi-multi-audio",
@@ -159636,11 +159892,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:24"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2091,
    "unique_id": "MayIAFOFTS01_2091",
+   "db": 5,
    "mal_id": "59846",
    "ani_id": "181447",
    "slug": "may-i-ask-for-one-final-thing-season-1-hindi-multi-audio",
@@ -160035,11 +160292,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:25"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2452,
    "unique_id": "IfMFPIMITTBIWDS01_2452",
+   "db": 1,
    "mal_id": "37890",
    "ani_id": "104391",
    "slug": "if-my-favorite-pop-idol-made-it-to-the-budokan-i-would-die-season-1-hindi-multi-audio",
@@ -160482,11 +160740,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:25"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 304,
    "unique_id": "OnePWCAS20_304",
+   "db": 5,
    "mal_id": "21",
    "ani_id": "21",
    "slug": "one-piece-wano-country-arc-season-20-hindi-multi-audio",
@@ -163557,11 +163816,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2432,
    "unique_id": "CellsAWS01_2432",
+   "db": 1,
    "mal_id": "37141",
    "ani_id": "100977",
    "slug": "cells-at-work-season-1-hindi-dual-audio",
@@ -164076,11 +164336,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2105,
    "unique_id": "LetTGSRS02_2105",
+   "db": 3,
    "mal_id": "60619",
    "ani_id": "185801",
    "slug": "let-this-grieving-soul-retire-season-02-hindi-dual-audio",
@@ -164415,11 +164676,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2421,
    "unique_id": "MyCFFS01_2421",
+   "db": 2,
    "mal_id": "53621",
    "ani_id": "157295",
    "slug": "my-clueless-first-friend-season-1-hindi-multi-audio",
@@ -164898,11 +165160,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2381,
    "unique_id": "SuicideSIS01_2381",
+   "db": 4,
    "mal_id": "55848",
    "ani_id": "166710",
    "slug": "suicide-squad-isekai-season-1-hindi-multi-audio",
@@ -165273,11 +165536,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2405,
    "unique_id": "RadiantS02_2405",
+   "db": 2,
    "mal_id": "39355",
    "ani_id": "108040",
    "slug": "radiant-season-2-hindi-multi-audio",
@@ -166044,11 +166308,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2370,
    "unique_id": "OnePMS02_2370",
+   "db": 1,
    "mal_id": "34134",
    "ani_id": "97668",
    "slug": "one-punch-man-season-2-hindi-multi-audio",
@@ -166491,11 +166756,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2350,
    "unique_id": "HunterXHS06_2350",
+   "db": 4,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-6-hindi-multi-audio",
@@ -166938,11 +167204,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:26"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2044,
    "unique_id": "RebornTMTBFHKTESS01_2044",
+   "db": 2,
    "mal_id": "50481",
    "ani_id": "142193",
    "slug": "reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire",
@@ -167289,11 +167556,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:27"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2392,
    "unique_id": "TheWTBAJTPUTS01_2392",
+   "db": 3,
    "mal_id": "53590",
    "ani_id": "156891",
    "slug": "the-weakest-tamer-began-a-journey-to-pick-up-trash-season-1-hindi-multi-audio",
@@ -167736,11 +168004,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:27"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2389,
    "unique_id": "RadiantS01_2389",
+   "db": 4,
    "mal_id": "37202",
    "ani_id": "101024",
    "slug": "radiant-season-1-hindi-multi-audio",
@@ -168507,11 +168776,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:27"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2344,
    "unique_id": "FoodWSNSS05_2344",
+   "db": 1,
    "mal_id": "40902",
    "ani_id": "114043",
    "slug": "food-wars-shokugeki-no-soma-season-5-hindi-multi-audio",
@@ -168990,11 +169260,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:27"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2071,
    "unique_id": "HunterXHS05_2071",
+   "db": 4,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-5-hindi-multi-audio",
@@ -170613,11 +170884,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2347,
    "unique_id": "ReLIFES01_2347",
+   "db": 3,
    "mal_id": "30015",
    "ani_id": "21049",
    "slug": "relife-season-1-hindi-multi-audio",
@@ -171240,11 +171512,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2317,
    "unique_id": "FoodWSNSS04_2317",
+   "db": 5,
    "mal_id": "39940",
    "ani_id": "109963",
    "slug": "food-wars-shokugeki-no-soma-season-4-hindi-multi-audio",
@@ -171687,11 +171960,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2226,
    "unique_id": "HazbinHS02_2226",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "hazbin-hotel-season-2-hindi-dual-audio",
@@ -171918,11 +172192,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2283,
    "unique_id": "RagnaCS01_2283",
+   "db": 3,
    "mal_id": "51297",
    "ani_id": "146493",
    "slug": "ragna-crimson-season-1-hindi-multi-audio",
@@ -172509,11 +172784,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2217,
    "unique_id": "FoodWSNSS03_2217",
+   "db": 4,
    "mal_id": "35788",
    "ani_id": "99255",
    "slug": "food-wars-shokugeki-no-soma-season-3-hindi-multi-audio",
@@ -173136,11 +173412,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:28"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2305,
    "unique_id": "TheBGBIS01_2305",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-bad-guys-breaking-in-season-1-hindi-dual-audio",
@@ -173475,11 +173752,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2301,
    "unique_id": "MyHAVS01_2301",
+   "db": 4,
    "mal_id": "60593",
    "ani_id": "185736",
    "slug": "my-hero-academia-vigilantes-season-1-hindi-multi-audio",
@@ -173802,11 +174080,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2298,
    "unique_id": "BatFS01_2298",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "bat-fam-season-1-hindi-dual-audio",
@@ -174057,11 +174336,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2294,
    "unique_id": "TheROTSEIAWS01_2294",
+   "db": 5,
    "mal_id": "50932",
    "ani_id": "144553",
    "slug": "the-reincarnation-of-the-strongest-exorcist-in-another-world-season-1-hindi-multi-audio",
@@ -174384,11 +174664,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2288,
    "unique_id": "TheISSRTWS01_2288",
+   "db": 2,
    "mal_id": "51711",
    "ani_id": "148116",
    "slug": "the-iceblade-sorcerer-shall-rule-the-world-season-1-hindi-multi-audio",
@@ -174687,11 +174968,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2278,
    "unique_id": "TatsukiFS01_2278",
+   "db": 1,
    "mal_id": "62405",
    "ani_id": "198188",
    "slug": "tatsuki-fujimoto-17-26-season-1-hindi-multi-audio",
@@ -174894,11 +175176,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1706,
    "unique_id": "YaibaSLS01_1706",
+   "db": 4,
    "mal_id": "58812",
    "ani_id": "177476",
    "slug": "yaiba-samurai-legend-season-1-hindi-dual-audio",
@@ -175521,11 +175804,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:29"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2214,
    "unique_id": "DetectiveCS01_2214",
+   "db": 3,
    "mal_id": "235",
    "ani_id": "235",
    "slug": "detective-conan-season-1-hindi-dual-audio",
@@ -176208,11 +176492,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2180,
    "unique_id": "NarutoSS14_2180",
+   "db": 2,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-14-hindi-multi-audio",
@@ -176823,11 +177108,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2247,
    "unique_id": "MasamuneKSRS01_2247",
+   "db": 3,
    "mal_id": "33487",
    "ani_id": "21857",
    "slug": "masamune-kuns-revenge-season-1-english-japanese",
@@ -177150,11 +177436,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2243,
    "unique_id": "ReMS01_2243",
+   "db": 5,
    "mal_id": "56690",
    "ani_id": "169417",
    "slug": "remonster-season-1-hindi-multi-audio",
@@ -177453,11 +177740,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2244,
    "unique_id": "MasamuneKSRRS02_2244",
+   "db": 4,
    "mal_id": "51498",
    "ani_id": "146953",
    "slug": "masamune-kuns-revenge-r-season-2-hindi-multi-audio",
@@ -177756,11 +178044,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2237,
    "unique_id": "CodeGLOTRS01_2237",
+   "db": 4,
    "mal_id": "1575",
    "ani_id": "1575",
    "slug": "code-geass-lelouch-of-the-rebellion-season-1-hindi-multi-audio",
@@ -178371,11 +178660,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2234,
    "unique_id": "TheSHDS01_2234",
+   "db": 3,
    "mal_id": "58913",
    "ani_id": "177689",
    "slug": "the-summer-hikaru-died-season-1-hindi-multi-audio",
@@ -178674,11 +178964,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:30"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1946,
    "unique_id": "IWRATPSICTMTPMMAS02_1946",
+   "db": 2,
    "mal_id": "59095",
    "ani_id": "178090",
    "slug": "i-was-reincarnated-as-the-7th-prince-season-02",
@@ -179025,11 +179316,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1739,
    "unique_id": "TsukimichiMFS02_1739",
+   "db": 4,
    "mal_id": "49889",
    "ani_id": "139518",
    "slug": "tsukimichi-moonlit-fantasy-season-2-hindi-multi-audio",
@@ -179640,11 +179932,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2225,
    "unique_id": "HazbinHS01_2225",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "hazbin-hotel-season-1-hindi-dual-audio",
@@ -179847,11 +180140,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2168,
    "unique_id": "FoodWSNSS02_2168",
+   "db": 2,
    "mal_id": "32282",
    "ani_id": "21518",
    "slug": "food-wars-shokugeki-no-soma-season-2-hindi-multi-audio",
@@ -180174,11 +180468,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2210,
    "unique_id": "MobileSGTWFMS01_2210",
+   "db": 1,
    "mal_id": "49828",
    "ani_id": "139274",
    "slug": "mobile-suit-gundam-the-witch-from-mercury-season-1-hindi-multi-audio",
@@ -180789,11 +181084,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2202,
    "unique_id": "ValkyriaCSNVS01_2202",
+   "db": 1,
    "mal_id": "5507",
    "ani_id": "5507",
    "slug": "valkyria-chronicles-season-1-hindi-dual-audio",
@@ -181428,11 +181724,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:31"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2137,
    "unique_id": "NarutoSS13_2137",
+   "db": 3,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-13-hindi-multi-audio",
@@ -181923,11 +182220,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2088,
    "unique_id": "FoodWSNSS01_2088",
+   "db": 2,
    "mal_id": "28171",
    "ani_id": "20923",
    "slug": "food-wars-shokugeki-no-soma-season-1-hindi-multi-audio",
@@ -182514,11 +182812,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2162,
    "unique_id": "ClassroomOTES02_2162",
+   "db": 5,
    "mal_id": "51096",
    "ani_id": "145545",
    "slug": "classroom-of-the-elite-season-2-hindi-multi-audio",
@@ -182841,11 +183140,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2153,
    "unique_id": "HeroinesRTSS01_2153",
+   "db": 5,
    "mal_id": "49692",
    "ani_id": "138459",
    "slug": "heroines-run-the-show-season-1-hindi-multi-audio",
@@ -183144,11 +183444,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2150,
    "unique_id": "SplinterCDS01_2150",
+   "db": 3,
    "mal_id": "",
    "ani_id": "",
    "slug": "splinter-cell-deathwatch-season-1-hindi-english-dual-audio",
@@ -183351,11 +183652,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2079,
    "unique_id": "TakopiSOSS01_2079",
+   "db": 4,
    "mal_id": "60489",
    "ani_id": "185407",
    "slug": "takopis-original-sin-season-1-hindi-dual-audio",
@@ -183510,11 +183812,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1891,
    "unique_id": "ACOCS02_1891",
+   "db": 5,
    "mal_id": "59402",
    "ani_id": "179828",
    "slug": "a-couple-of-cuckoos-season-2-hindi-multi-audio",
@@ -183885,11 +184188,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2143,
    "unique_id": "HandymanSIAWS01_2143",
+   "db": 2,
    "mal_id": "50854",
    "ani_id": "144092",
    "slug": "handyman-saitou-in-another-world-season-1-hindi-multi-audio",
@@ -184188,11 +184492,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2144,
    "unique_id": "BlackRSDFS01_2144",
+   "db": 3,
    "mal_id": "49831",
    "ani_id": "139303",
    "slug": "black-rock-shooter-dawn-fall-season-1-hindi-multi-audio",
@@ -184491,11 +184796,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:32"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1343,
    "unique_id": "ToiletBHKS02_1343",
+   "db": 4,
    "mal_id": "53924",
    "ani_id": "170892",
    "slug": "toilet-bound-hanako-kun-season-2-hindi-multi-audio",
@@ -185082,11 +185388,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1875,
    "unique_id": "MyDUDS02_1875",
+   "db": 2,
    "mal_id": "53065",
    "ani_id": "154768",
    "slug": "my-dress-up-darling-season-02-hindi-multi-audio",
@@ -185433,11 +185740,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1863,
    "unique_id": "NewSS01_1863",
+   "db": 4,
    "mal_id": "53397",
    "ani_id": "155838",
    "slug": "new-saga-season-01-hindi-multi-audio",
@@ -185784,11 +186092,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1860,
    "unique_id": "RebornAAVMINWTDS02_1860",
+   "db": 5,
    "mal_id": "56700",
    "ani_id": "169440",
    "slug": "reborn-as-a-vending-machine-season-02-hindi-multi-audio",
@@ -186123,11 +186432,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2127,
    "unique_id": "GirlsFS01_2127",
+   "db": 1,
    "mal_id": "46604",
    "ani_id": "128828",
    "slug": "girls-frontline-season-1-hindi-multi-audio",
@@ -186426,11 +186736,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1856,
    "unique_id": "RentAGS04_1856",
+   "db": 3,
    "mal_id": "59277",
    "ani_id": "179344",
    "slug": "rent-a-girlfriend-season-4-hindi-multi-audio",
@@ -186765,11 +187076,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2122,
    "unique_id": "ShinchanSOTWS02_2122",
+   "db": 1,
    "mal_id": "34314",
    "ani_id": "98093",
    "slug": "shinchan-spin-off-season-2-toy-wars-hindi-multi-audio",
@@ -187092,11 +187404,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2119,
    "unique_id": "ShinchanSOAVSS01_2119",
+   "db": 4,
    "mal_id": "33661",
    "ani_id": "98092",
    "slug": "shinchan-spin-off-season-1-alien-vs-shinnosuke-hindi-multi-audio",
@@ -187419,11 +187732,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:33"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1836,
    "unique_id": "LordOMS01_1836",
+   "db": 3,
    "mal_id": "49818",
    "ani_id": "137667",
    "slug": "lord-of-mysteries-season-01-hindi-dual-audio",
@@ -187794,11 +188108,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2083,
    "unique_id": "ILMARPTHMFSRTDDS01_2083",
+   "db": 3,
    "mal_id": "59730",
    "ani_id": "180812",
    "slug": "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths-season-1-hindi-multi-audio",
@@ -188673,11 +188988,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1839,
    "unique_id": "KaijuNS02_1839",
+   "db": 2,
    "mal_id": "59177",
    "ani_id": "178754",
    "slug": "kaiju-no-8-season-2-hindi-multi-audio",
@@ -189108,11 +189424,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1988,
    "unique_id": "NarutoSS12_1988",
+   "db": 1,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-12-hindi-multi-audio",
@@ -190707,11 +191024,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2076,
    "unique_id": "ShootGTTFS01_2076",
+   "db": 3,
    "mal_id": "50379",
    "ani_id": "141775",
    "slug": "shoot-goal-to-the-future-season-1-hindi-multi-audio",
@@ -191034,11 +191352,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2066,
    "unique_id": "AfterSDCS01_2066",
+   "db": 3,
    "mal_id": "38276",
    "ani_id": "104115",
    "slug": "after-school-dice-club-season-1-hindi-multi-audio",
@@ -191337,11 +191656,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:34"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1995,
    "unique_id": "HunterXHS04_1995",
+   "db": 2,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-4-hindi-multi-audio",
@@ -191760,11 +192080,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:35"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2060,
    "unique_id": "OverlordS03_2060",
+   "db": 2,
    "mal_id": "37675",
    "ani_id": "101474",
    "slug": "overlord-season-3-hindi-multi-audio-zeecafe-dub",
@@ -192087,11 +192408,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:35"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1282,
    "unique_id": "SakamotoDS01_1282",
+   "db": 1,
    "mal_id": "58939",
    "ani_id": "177709",
    "slug": "sakamoto-days-season-1-hindi-multi-audio",
@@ -193122,11 +193444,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:35"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1880,
    "unique_id": "DekinNMTEMS01_1880",
+   "db": 3,
    "mal_id": "60315",
    "ani_id": "184574",
    "slug": "dekin-no-mogura-the-earthbound-mole-season-1-hindi-dual-audio",
@@ -193425,11 +193748,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:35"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2047,
    "unique_id": "RoboticsNS01_2047",
+   "db": 1,
    "mal_id": "13599",
    "ani_id": "13599",
    "slug": "robotics-notes-season-1-hindi-multi-audio",
@@ -193968,11 +194292,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:35"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2040,
    "unique_id": "DemonLRS01_2040",
+   "db": 1,
    "mal_id": "38297",
    "ani_id": "104252",
    "slug": "demon-lord-retry-season-1-hindi-multi-audio",
@@ -194271,11 +194596,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1814,
    "unique_id": "DANDDS02_1814",
+   "db": 4,
    "mal_id": "60543",
    "ani_id": "185660",
    "slug": "dan-da-dan-season-2-hindi-multi-audio",
@@ -194802,11 +195128,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1810,
    "unique_id": "WelcomeTTOSRS01_1810",
+   "db": 5,
    "mal_id": "60523",
    "ani_id": "185544",
    "slug": "welcome-to-the-outcasts-restaurant-season-1-hindi",
@@ -195153,11 +195480,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1796,
    "unique_id": "ClevatessS01_1796",
+   "db": 3,
    "mal_id": "59205",
    "ani_id": "178869",
    "slug": "clevatess-season-1-hindi-multi-audio",
@@ -195492,11 +195820,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1978,
    "unique_id": "ReignOTSSS01_1978",
+   "db": 5,
    "mal_id": "50582",
    "ani_id": "142598",
    "slug": "reign-of-the-seven-spellblades-season-01-hindi-multi-audio",
@@ -195867,11 +196196,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1984,
    "unique_id": "OverlordS02_1984",
+   "db": 1,
    "mal_id": "35073",
    "ani_id": "98437",
    "slug": "overlord-season-2-hindi-multi-audio-zeecafe-dub",
@@ -196206,11 +196536,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2020,
    "unique_id": "GhostITSAPC_2020",
+   "db": 4,
    "mal_id": "29325",
    "ani_id": "21056",
    "slug": "ghost-in-the-shell-arise-pyrophoric-cult-2015-hindi-multi-audio",
@@ -196269,11 +196600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2011,
    "unique_id": "WolfKS02_2011",
+   "db": 2,
    "mal_id": "",
    "ani_id": "",
    "slug": "wolf-king-season-2-hindi-dual-audio",
@@ -196476,11 +196808,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 2010,
    "unique_id": "WolfKS01_2010",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "wolf-king-season-1-hindi-dual-audio",
@@ -196683,11 +197016,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1771,
    "unique_id": "EvenGTWACIMATSS01_1771",
+   "db": 4,
    "mal_id": "59144",
    "ani_id": "178548",
    "slug": "even-given-the-worthless-appraiser-class-im-actually-the-strongest-season-1-hindi",
@@ -197034,11 +197368,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:36"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1930,
    "unique_id": "FairyTS04_1930",
+   "db": 3,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-04-hindi-multi-audio",
@@ -197925,11 +198260,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:37"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1972,
    "unique_id": "VinlandSS02_1972",
+   "db": 4,
    "mal_id": "49387",
    "ani_id": "136430",
    "slug": "vinland-saga-season-02-hindi-multi-audio",
@@ -198516,11 +198852,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:37"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1971,
    "unique_id": "VinlandSS01_1971",
+   "db": 1,
    "mal_id": "37521",
    "ani_id": "101348",
    "slug": "vinland-saga-season-01-hindi-multi-audio",
@@ -199107,11 +199444,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:37"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1933,
    "unique_id": "NarutoSS11_1933",
+   "db": 5,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-11-hindi-multi-audio",
@@ -200178,11 +200516,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:37"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1967,
    "unique_id": "OverlordS01_1967",
+   "db": 4,
    "mal_id": "29803",
    "ani_id": "20832",
    "slug": "overlord-season-1-hindi-multi-audio-zeecafe-dub",
@@ -200661,11 +201000,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:37"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1977,
    "unique_id": "KamikatsuWFGIAGWS01_1977",
+   "db": 4,
    "mal_id": "51693",
    "ani_id": "148048",
    "slug": "kamikatsu-working-for-god-in-a-godless-world-season-01-hindi-multi-audio",
@@ -200964,11 +201304,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1954,
    "unique_id": "MyOHKSS01_1954",
+   "db": 3,
    "mal_id": "51219",
    "ani_id": "146234",
    "slug": "my-one-hit-kill-sister-season-01-hindi-dual-audio",
@@ -201267,11 +201608,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1955,
    "unique_id": "AkudamaDS01_1955",
+   "db": 5,
    "mal_id": "41433",
    "ani_id": "116566",
    "slug": "akudama-drive-season-01-hindi-multi-audio",
@@ -201570,11 +201912,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1942,
    "unique_id": "BakiS02_1942",
+   "db": 5,
    "mal_id": "39555",
    "ani_id": "108522",
    "slug": "baki-season-02-hindi-multi-audio",
@@ -201897,11 +202240,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1927,
    "unique_id": "BakiS01_1927",
+   "db": 2,
    "mal_id": "34443",
    "ani_id": "97888",
    "slug": "baki-season-01-hindi-multi-audio",
@@ -202536,11 +202880,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1845,
    "unique_id": "FairyTS03_1845",
+   "db": 4,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-03-hindi-multi-audio",
@@ -203895,11 +204240,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1114,
    "unique_id": "SummerTRS01_1114",
+   "db": 1,
    "mal_id": "47194",
    "ani_id": "129201",
    "slug": "summer-time-rendering-season-1-hindi-japanese-dual-audio",
@@ -204810,11 +205156,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:38"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1691,
    "unique_id": "MyHAS07_1691",
+   "db": 3,
    "mal_id": "54789",
    "ani_id": "163139",
    "slug": "my-hero-academia-season-7-hindi-multi-audio",
@@ -205581,11 +205928,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1907,
    "unique_id": "TheDLOTIKS03_1907",
+   "db": 1,
    "mal_id": "50404",
    "ani_id": "141852",
    "slug": "the-daily-life-of-the-immortal-king-season-3-hindi-multi-audio",
@@ -205884,11 +206232,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1903,
    "unique_id": "IWRATPSICTMTPMMAS01_1903",
+   "db": 4,
    "mal_id": "53516",
    "ani_id": "156415",
    "slug": "i-was-reincarnated-as-the-7th-prince-season-01-hindi-multi-audio",
@@ -206451,11 +206800,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1695,
    "unique_id": "IVBKSFYAMOMLS02_1695",
+   "db": 2,
    "mal_id": "50738",
    "ani_id": "143337",
    "slug": "ive-been-killing-slimes-for-300-years-and-maxed-out-my-level-season-2-hindi",
@@ -207042,11 +207392,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1338,
    "unique_id": "TheADS02_1338",
+   "db": 1,
    "mal_id": "58514",
    "ani_id": "176301",
    "slug": "the-apothecary-diaries-season-2-hindi-multi-audio",
@@ -207921,11 +208272,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1601,
    "unique_id": "TeogoniaS01_1601",
+   "db": 4,
    "mal_id": "58614",
    "ani_id": "176702",
    "slug": "teogonia-season-1-hindi-multi-audio",
@@ -208224,11 +208576,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1868,
    "unique_id": "TheDLOTIKS02_1868",
+   "db": 1,
    "mal_id": "44069",
    "ani_id": "126357",
    "slug": "the-daily-life-of-the-immortal-king-season-2-hindi-multi-audio",
@@ -208527,11 +208880,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1867,
    "unique_id": "TheDLOTIKS01_1867",
+   "db": 3,
    "mal_id": "41094",
    "ani_id": "114121",
    "slug": "the-daily-life-of-the-immortal-king-season-1-hindi-multi-audio",
@@ -208902,11 +209256,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1853,
    "unique_id": "RebornAAVMINWTDS01_1853",
+   "db": 2,
    "mal_id": "52619",
    "ani_id": "153360",
    "slug": "reborn-as-a-vending-machine-hindi-multi-audio",
@@ -209205,11 +209560,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:39"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1850,
    "unique_id": "MyDUDS01_1850",
+   "db": 1,
    "mal_id": "48736",
    "ani_id": "132405",
    "slug": "my-dress-up-darling-season-01-hindi-multi-audio",
@@ -209652,11 +210008,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1751,
    "unique_id": "FairyTS02_1751",
+   "db": 3,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-02-hindi-multi-audio",
@@ -210815,11 +211172,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1742,
    "unique_id": "IVBKSFYAMOMLS01_1742",
+   "db": 5,
    "mal_id": "40586",
    "ani_id": "112608",
    "slug": "ive-been-killing-slimes-for-300-years-and-maxed-out-my-level-season-1-hindi-dual-audio",
@@ -211406,11 +211764,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1582,
    "unique_id": "BlackBEWAS05_1582",
+   "db": 3,
    "mal_id": "59228",
    "ani_id": "179054",
    "slug": "black-butler-season-5-hindi-multi-audio",
@@ -211733,11 +212092,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1581,
    "unique_id": "TheGGSGTGS01_1581",
+   "db": 2,
    "mal_id": "59935",
    "ani_id": "182060",
    "slug": "the-gorilla-gods-go-to-girl-season-1-hindi-multi-audio",
@@ -212036,11 +212396,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1564,
    "unique_id": "WINDBS02_1564",
+   "db": 1,
    "mal_id": "59160",
    "ani_id": "178680",
    "slug": "wind-breaker-season-02-hindi-multi-audio",
@@ -212339,11 +212700,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:40"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1590,
    "unique_id": "TheSFCS01_1590",
+   "db": 3,
    "mal_id": "58131",
    "ani_id": "174802",
    "slug": "the-shiunji-family-children-season-1-hindi-multi-audio",
@@ -212642,11 +213004,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1800,
    "unique_id": "OverlordS04_1800",
+   "db": 2,
    "mal_id": "48895",
    "ani_id": "133844",
    "slug": "overlord-season-4-hindi-dual-audio",
@@ -212969,11 +213332,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1556,
    "unique_id": "OnceUAWSDS01_1556",
+   "db": 4,
    "mal_id": "59169",
    "ani_id": "178701",
    "slug": "once-upon-a-witchs-death-season-1-hindi-multi-audio",
@@ -213272,11 +213636,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1555,
    "unique_id": "CatchMATBS01_1555",
+   "db": 5,
    "mal_id": "60293",
    "ani_id": "184279",
    "slug": "catch-me-at-the-ballpark-season-1-dual-audio",
@@ -213575,11 +213940,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1786,
    "unique_id": "MashleMAMS02_1786",
+   "db": 2,
    "mal_id": "55813",
    "ani_id": "166610",
    "slug": "mashle-magic-and-muscles-season-2-hindi-multi-audio",
@@ -213878,11 +214244,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1780,
    "unique_id": "MashleMAMS01_1780",
+   "db": 1,
    "mal_id": "52211",
    "ani_id": "151801",
    "slug": "mashle-magic-and-muscles-season-1-hindi-multi-audio",
@@ -214181,11 +214548,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1777,
    "unique_id": "LookismS01_1777",
+   "db": 5,
    "mal_id": "53149",
    "ani_id": "158539",
    "slug": "lookism-season-1-hindi-dual-audio",
@@ -214388,11 +214756,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:41"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1767,
    "unique_id": "MyHAS06_1767",
+   "db": 3,
    "mal_id": "49918",
    "ani_id": "139630",
    "slug": "my-hero-academia-season-6-hindi-multi-audio",
@@ -215339,11 +215708,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:42"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1575,
    "unique_id": "ByeBES02_1575",
+   "db": 2,
    "mal_id": "59819",
    "ani_id": "181078",
    "slug": "bye-bye-earth-season-02-hindi-multi-audio",
@@ -215594,11 +215964,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:42"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1516,
    "unique_id": "MobileSGGS01_1516",
+   "db": 2,
    "mal_id": "60449",
    "ani_id": "185213",
    "slug": "mobile-suit-gundam-gquuuuuux-season-1-hindi-multi-audio",
@@ -215897,11 +216268,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:42"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1618,
    "unique_id": "JoJoSBAS02_1618",
+   "db": 4,
    "mal_id": "20899",
    "ani_id": "20474",
    "slug": "jojos-bizarre-adventure-season-2-hindi-multi-audio",
@@ -217064,11 +217436,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:42"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1509,
    "unique_id": "IPES01_1509",
+   "db": 1,
    "mal_id": "57058",
    "ani_id": "170695",
    "slug": "i-parry-everything-season-1-hindi-multi-audio",
@@ -217367,11 +217740,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1748,
    "unique_id": "MyHAS05_1748",
+   "db": 4,
    "mal_id": "41587",
    "ani_id": "117193",
    "slug": "my-hero-academia-season-5-hindi-multi-audio",
@@ -218354,11 +218728,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1734,
    "unique_id": "HaikyuS03_1734",
+   "db": 3,
    "mal_id": "32935",
    "ani_id": "21698",
    "slug": "haikyu-season-3-hindi-multi-audio-bluray",
@@ -218729,11 +219104,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1731,
    "unique_id": "DrSS03_1731",
+   "db": 3,
    "mal_id": "48549",
    "ani_id": "131518",
    "slug": "dr-stone-season-3-hindi-multi-audio",
@@ -219536,11 +219912,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1491,
    "unique_id": "TheUAMS01_1491",
+   "db": 4,
    "mal_id": "60140",
    "ani_id": "183133",
    "slug": "the-unaware-atelier-meister-season-1-hindi-multi-audio",
@@ -219839,11 +220216,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1724,
    "unique_id": "GhostITSSACS02_1724",
+   "db": 4,
    "mal_id": "801",
    "ani_id": "801",
    "slug": "ghost-in-the-shell-stand-alone-complex-season-2-hindi-multi-audio",
@@ -220478,11 +220856,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1721,
    "unique_id": "SK8TIS01_1721",
+   "db": 3,
    "mal_id": "42923",
    "ani_id": "124153",
    "slug": "sk8-the-infinity-season-1-hindi-multi-audio",
@@ -220781,11 +221160,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1714,
    "unique_id": "DrSS_1714",
+   "db": 2,
    "mal_id": "50612",
    "ani_id": "142876",
    "slug": "dr-stone-special-episode-ryusui-2022-multi-audio",
@@ -220832,11 +221212,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:43"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1710,
    "unique_id": "MyHAS04_1710",
+   "db": 1,
    "mal_id": "38408",
    "ani_id": "104276",
    "slug": "my-hero-academia-season-4-hindi-multi-audio",
@@ -221819,11 +222200,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1698,
    "unique_id": "GhostITSSACS01_1698",
+   "db": 1,
    "mal_id": "467",
    "ani_id": "467",
    "slug": "ghost-in-the-shell-stand-alone-complex-season-1-hindi-multi-audio",
@@ -222458,11 +222840,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1163,
    "unique_id": "DoraemonS21_1163",
+   "db": 5,
    "mal_id": "8687",
    "ani_id": "8687",
    "slug": "doraemon-season-21-hindi-multi-audio",
@@ -223241,11 +223624,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1643,
    "unique_id": "GoblinSS01_1643",
+   "db": 5,
    "mal_id": "37349",
    "ani_id": "101165",
    "slug": "goblin-slayer-season-1-hindi-multi-audio",
@@ -223832,11 +224216,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1688,
    "unique_id": "TheMIHRIMS01_1688",
+   "db": 1,
    "mal_id": "51837",
    "ani_id": "149326",
    "slug": "the-maid-i-hired-recently-is-mysterious-season-1-hindi-multi-audio",
@@ -224375,11 +224760,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1680,
    "unique_id": "MyUSMMOEALS01_1680",
+   "db": 1,
    "mal_id": "51764",
    "ani_id": "148465",
    "slug": "my-unique-skill-makes-me-op-even-at-level-1-hindi-multi-audio",
@@ -224678,11 +225064,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1626,
    "unique_id": "ClassroomOTES01_1626",
+   "db": 3,
    "mal_id": "35507",
    "ani_id": "98659",
    "slug": "classroom-of-the-elite-season-1-hindi-dual-audio",
@@ -225125,11 +225512,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:44"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1673,
    "unique_id": "MyHAS03_1673",
+   "db": 1,
    "mal_id": "36456",
    "ani_id": "100166",
    "slug": "my-hero-academia-season-3-hindi-multi-audio",
@@ -226040,11 +226428,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1668,
    "unique_id": "ParadoxLTAS01_1668",
+   "db": 4,
    "mal_id": "51956",
    "ani_id": "150077",
    "slug": "paradox-live-the-animation-season-01-hindi-multi-audio",
@@ -226343,11 +226732,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1663,
    "unique_id": "MyHAS02_1663",
+   "db": 2,
    "mal_id": "33486",
    "ani_id": "21856",
    "slug": "my-hero-academia-season-2-hindi-multi-audio",
@@ -227258,11 +227648,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1662,
    "unique_id": "MyHAS01_1662",
+   "db": 1,
    "mal_id": "31964",
    "ani_id": "21459",
    "slug": "my-hero-academia-season-1-hindi-multi-audio",
@@ -227741,11 +228132,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1655,
    "unique_id": "MurderDS01_1655",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "murder-drones-season-1-hindi-english",
@@ -227948,11 +228340,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1622,
    "unique_id": "MobPS01_1622",
+   "db": 2,
    "mal_id": "32182",
    "ani_id": "21507",
    "slug": "mob-psycho-100-season-1-hindi-dual-audio",
@@ -228251,11 +228644,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1615,
    "unique_id": "KaguyaSLIWS01_1615",
+   "db": 1,
    "mal_id": "37999",
    "ani_id": "101921",
    "slug": "kaguya-sama-love-is-war-season-1-hindi-multi-audio",
@@ -228698,11 +229092,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1331,
    "unique_id": "SoloLS02_1331",
+   "db": 3,
    "mal_id": "58567",
    "ani_id": "176496",
    "slug": "solo-leveling-season-2-hindi-multi-audio",
@@ -229181,11 +229576,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:45"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1524,
    "unique_id": "JoJoSBAS01_1524",
+   "db": 2,
    "mal_id": "14719",
    "ani_id": "14719",
    "slug": "jojos-bizarre-adventure-season-1-hindi-multi-audio",
@@ -229820,11 +230216,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1611,
    "unique_id": "OverlordS03_1611",
+   "db": 4,
    "mal_id": "37675",
    "ani_id": "101474",
    "slug": "overlord-season-3-hindi-dual-audio",
@@ -230147,11 +230544,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1594,
    "unique_id": "ReZSLIAWS01_1594",
+   "db": 5,
    "mal_id": "31240",
    "ani_id": "21355",
    "slug": "re-zero-starting-life-in-another-world-season-1-hindi-dual-audio",
@@ -230774,11 +231172,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1595,
    "unique_id": "OnePMS01_1595",
+   "db": 5,
    "mal_id": "30276",
    "ani_id": "21087",
    "slug": "one-punch-man-season-1-hindi-multi-audio-bluray",
@@ -231221,11 +231620,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1254,
    "unique_id": "MyHMS02_1254",
+   "db": 2,
    "mal_id": "56701",
    "ani_id": "169441",
    "slug": "my-happy-marriage-season-2-hindi-multi-audio",
@@ -231548,11 +231948,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1568,
    "unique_id": "OverlordS02_1568",
+   "db": 2,
    "mal_id": "35073",
    "ani_id": "98437",
    "slug": "overlord-season-2-hindi-multi-audio",
@@ -231875,11 +232276,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 199,
    "unique_id": "TRILLIONGS01_199",
+   "db": 2,
    "mal_id": "56662",
    "ani_id": "169315",
    "slug": "trillion-game-season-1-hindi-multi-audio",
@@ -232514,11 +232916,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1377,
    "unique_id": "AmekuMDDDS01_1377",
+   "db": 2,
    "mal_id": "58600",
    "ani_id": "176642",
    "slug": "ameku-md-doctor-detective-season-01-hindi-multi-audio",
@@ -232817,11 +233220,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:46"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1045,
    "unique_id": "ReZSLIAWS03_1045",
+   "db": 4,
    "mal_id": "54857",
    "ani_id": "163134",
    "slug": "re-zero-starting-life-in-another-world-season-3-multi-audio-hindi",
@@ -233216,11 +233620,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1551,
    "unique_id": "AttackOTO_1551",
+   "db": 3,
    "mal_id": "18397",
    "ani_id": "18397",
    "slug": "attack-on-titan-oad-hindi-multi-audio",
@@ -233423,11 +233828,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 193,
    "unique_id": "ShangriLFS02_193",
+   "db": 2,
    "mal_id": "58572",
    "ani_id": "176508",
    "slug": "shangri-la-frontier-season-2-hindi-multi-audio",
@@ -234438,11 +234844,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1342,
    "unique_id": "TheRRBAAIAWS01_1342",
+   "db": 4,
    "mal_id": "59514",
    "ani_id": "180052",
    "slug": "the-red-ranger-becomes-an-adventurer-in-another-world-s1-hindi-multi-audio",
@@ -234741,11 +235148,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1545,
    "unique_id": "LetTGSRS01_1545",
+   "db": 1,
    "mal_id": "58172",
    "ani_id": "175019",
    "slug": "let-this-grieving-soul-retire-season-01-hindi-multi-audio",
@@ -235068,11 +235476,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1541,
    "unique_id": "OverlordS01_1541",
+   "db": 4,
    "mal_id": "29803",
    "ani_id": "20832",
    "slug": "overlord-season-1-hindi-jap",
@@ -235395,11 +235804,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 213,
    "unique_id": "TyingTKWAASS01_213",
+   "db": 3,
    "mal_id": "55071",
    "ani_id": "164172",
    "slug": "tying-the-knot-with-an-amagami-sister-season-1-multi-audio-episodes-download",
@@ -235986,11 +236396,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1529,
    "unique_id": "AsARAILUMASTRITWS02_1529",
+   "db": 3,
    "mal_id": "59131",
    "ani_id": "178434",
    "slug": "as-a-reincarnated-aristocrat-season-02-hindi-multi-audio",
@@ -236433,11 +236844,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:47"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1328,
    "unique_id": "IMGMTAGIHIMCS01_1328",
+   "db": 5,
    "mal_id": "59135",
    "ani_id": "178462",
    "slug": "im-getting-married-to-a-girl-i-hate-in-my-class-season-1-hindi-multi-audio",
@@ -237024,11 +237436,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:48"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1457,
    "unique_id": "AttackOTS04_1457",
+   "db": 5,
    "mal_id": "40028",
    "ani_id": "110277",
    "slug": "attack-on-titan-season-04-hindi-multi-audio",
@@ -237759,11 +238172,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:48"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1460,
    "unique_id": "HunterXHS03_1460",
+   "db": 2,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-3-hindi-multi-audio",
@@ -238830,11 +239244,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:48"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 208,
    "unique_id": "RurouniKS02_208",
+   "db": 2,
    "mal_id": "57554",
    "ani_id": "171637",
    "slug": "rurouni-kenshin-season-2-hindi-multi-audio",
@@ -239433,11 +239848,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:48"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1323,
    "unique_id": "PossiblyTGAOATS01_1323",
+   "db": 3,
    "mal_id": "58822",
    "ani_id": "177506",
    "slug": "possibly-the-greatest-alchemist-of-all-time-hindi-multi-audio",
@@ -240024,11 +240440,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:48"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1495,
    "unique_id": "DevilMCS01_1495",
+   "db": 2,
    "mal_id": "",
    "ani_id": "",
    "slug": "devil-may-cry-season-1-hindi-english",
@@ -240231,11 +240648,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1264,
    "unique_id": "MagicMHTMMIAWS01_1264",
+   "db": 4,
    "mal_id": "59265",
    "ani_id": "179297",
    "slug": "magic-maker-how-to-make-magic-in-another-world-season-1-hindi-multi-audio",
@@ -240822,11 +241240,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 214,
    "unique_id": "FairyTYQS01_214",
+   "db": 4,
    "mal_id": "49785",
    "ani_id": "139095",
    "slug": "fairy-tail-100-years-quest-season-01-hindi-multi-audio",
@@ -241437,11 +241856,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1483,
    "unique_id": "TheMGATELUTBAS01_1483",
+   "db": 5,
    "mal_id": "57217",
    "ani_id": "170938",
    "slug": "the-magical-girl-and-the-evil-lieutenant-used-to-be-archenemies-season-01-hindi-multi-audio",
@@ -241740,11 +242160,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1243,
    "unique_id": "ZENSHUS01_1243",
+   "db": 5,
    "mal_id": "58502",
    "ani_id": "176273",
    "slug": "zenshu-season-1-hindi-multi-audio",
@@ -242187,11 +242608,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 189,
    "unique_id": "DragonBDS01_189",
+   "db": 1,
    "mal_id": "56894",
    "ani_id": "170083",
    "slug": "dragon-ball-daima-season-1-hindi-multi-audio",
@@ -242682,11 +243104,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1432,
    "unique_id": "HunterXHS02_1432",
+   "db": 1,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-2-hindi-multi-audio",
@@ -243177,11 +243600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:49"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1452,
    "unique_id": "FireFS02_1452",
+   "db": 1,
    "mal_id": "40956",
    "ani_id": "114236",
    "slug": "fire-force-season-2-hindi-multi-audio",
@@ -244344,11 +244768,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1451,
    "unique_id": "FireFS01_1451",
+   "db": 2,
    "mal_id": "38671",
    "ani_id": "105310",
    "slug": "fire-force-season-1-hindi-multi-audio",
@@ -245511,11 +245936,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1079,
    "unique_id": "OnePS01_1079",
+   "db": 3,
    "mal_id": "21",
    "ani_id": "21",
    "slug": "one-piece-season-1-hindi-multi-audio",
@@ -246990,11 +247416,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1440,
    "unique_id": "TheGOHSS01_1440",
+   "db": 5,
    "mal_id": "41353",
    "ani_id": "116006",
    "slug": "the-god-of-high-school-season-1-hindi-multi-audio",
@@ -247317,11 +247744,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:50"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 353,
    "unique_id": "DarlingITFS01_353",
+   "db": 1,
    "mal_id": "35849",
    "ani_id": "99423",
    "slug": "darling-in-the-franxx-hindi-multi-audio",
@@ -248196,11 +248624,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1361,
    "unique_id": "HunterXHS01_1361",
+   "db": 3,
    "mal_id": "11061",
    "ani_id": "11061",
    "slug": "hunter-x-hunter-season-1-hindi-multi-audio",
@@ -249459,11 +249888,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1398,
    "unique_id": "AttackOTS03_1398",
+   "db": 4,
    "mal_id": "35760",
    "ani_id": "99147",
    "slug": "attack-on-titan-season-03-hindi-multi-audio",
@@ -250002,11 +250432,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1406,
    "unique_id": "AsARAILUMASTRITWS01_1406",
+   "db": 3,
    "mal_id": "55265",
    "ani_id": "164702",
    "slug": "as-a-reincarnated-aristocrat-season-01-hindi-multi-audio",
@@ -250449,11 +250880,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 359,
    "unique_id": "TrappedIADSS01_359",
+   "db": 1,
    "mal_id": "50461",
    "ani_id": "142074",
    "slug": "trapped-in-a-dating-sim-in-hindi-dubbed",
@@ -250896,11 +251328,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 352,
    "unique_id": "WhyREUATDSMS01_352",
+   "db": 4,
    "mal_id": "52308",
    "ani_id": "151847",
    "slug": "why-raeliana-ended-up-at-the-dukes-mansion-hindi-multi-audio",
@@ -251487,11 +251920,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:51"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1370,
    "unique_id": "AoAS01_1370",
+   "db": 3,
    "mal_id": "49052",
    "ani_id": "134732",
    "slug": "ao-ashi-season-01-hindi-dual-audio",
@@ -252078,11 +252512,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1367,
    "unique_id": "AttackOTS02_1367",
+   "db": 1,
    "mal_id": "25777",
    "ani_id": "20958",
    "slug": "attack-on-titan-season-02-hindi-multi-audio",
@@ -252381,11 +252816,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1171,
    "unique_id": "FairyTS01_1171",
+   "db": 3,
    "mal_id": "6702",
    "ani_id": "6702",
    "slug": "fairy-tail-season-01-hindi-dubbed-multi-audio",
@@ -254700,11 +255136,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1351,
    "unique_id": "ReZSLIAWS02_1351",
+   "db": 3,
    "mal_id": "39587",
    "ani_id": "108632",
    "slug": "re-zero-starting-life-in-another-world-season-2-hindi-multi-audio",
@@ -255315,11 +255752,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 216,
    "unique_id": "TowerOGS02_216",
+   "db": 1,
    "mal_id": "52635",
    "ani_id": "153406",
    "slug": "tower-of-god-season-02-hindi-multi-audio",
@@ -256266,11 +256704,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:52"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 205,
    "unique_id": "BlueLS02_205",
+   "db": 4,
    "mal_id": "54865",
    "ani_id": "163146",
    "slug": "blue-lock-season-2-hindi-multi-audio",
@@ -256953,11 +257392,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1304,
    "unique_id": "CastlevaniaNS02_1304",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "castlevania-nocturne-season-2-hindi-english",
@@ -257160,11 +257600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1303,
    "unique_id": "CastlevaniaNS01_1303",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "castlevania-nocturne-season-1-hindi-english",
@@ -257367,11 +257808,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1296,
    "unique_id": "BerserkOGS01_1296",
+   "db": 2,
    "mal_id": "53439",
    "ani_id": "156039",
    "slug": "berserk-of-gluttony-season-1-hindi-multi-audio",
@@ -257958,11 +258400,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 212,
    "unique_id": "ILBAVWGDIHS01_212",
+   "db": 5,
    "mal_id": "56228",
    "ani_id": "168139",
    "slug": "ill-become-a-villainess-who-goes-down-in-history-season-1-multi-audio-episodes-download",
@@ -258285,11 +258728,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 204,
    "unique_id": "YouAMSS01_204",
+   "db": 3,
    "mal_id": "57611",
    "ani_id": "172190",
    "slug": "you-are-ms-servant-season-1-hindi-tamil-telugu-english-japanese-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -258588,11 +259032,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 207,
    "unique_id": "365DTTWS01_207",
+   "db": 5,
    "mal_id": "55887",
    "ani_id": "165790",
    "slug": "365-days-to-the-wedding-season-1-hindi-tamil-telugu-japanese",
@@ -258891,11 +259336,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 209,
    "unique_id": "GoodBDLS01_209",
+   "db": 4,
    "mal_id": "58445",
    "ani_id": "176053",
    "slug": "good-bye-dragon-life-season-1-audio-episodes-download",
@@ -259194,11 +259640,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1271,
    "unique_id": "BanishedFTHSPS02_1271",
+   "db": 1,
    "mal_id": "53488",
    "ani_id": "156131",
    "slug": "banished-from-the-heros-party-season-2-hindi-multi-audio",
@@ -259785,11 +260232,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 191,
    "unique_id": "DANDDS01_191",
+   "db": 4,
    "mal_id": "57334",
    "ani_id": "171018",
    "slug": "dan-da-dan-season-1-hindi-multi-audio",
@@ -260232,11 +260680,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:53"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 218,
    "unique_id": "DemonLRRS02_218",
+   "db": 2,
    "mal_id": "56400",
    "ani_id": "168500",
    "slug": "demon-lord-retry-r-season-2-multi-audio-episodes-download",
@@ -260535,11 +260984,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1181,
    "unique_id": "AttackOTS01_1181",
+   "db": 4,
    "mal_id": "16498",
    "ani_id": "16498",
    "slug": "attack-on-titan-season-01-hindi-multi-audio-bluray",
@@ -261150,11 +261600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1107,
    "unique_id": "TheWSFAGRIAWAAAS01_1107",
+   "db": 3,
    "mal_id": "47790",
    "ani_id": "129898",
    "slug": "the-worlds-finest-assassin-s1-hindi-multi-audio",
@@ -261453,11 +261904,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 196,
    "unique_id": "RanmaS01_196",
+   "db": 1,
    "mal_id": "59145",
    "ani_id": "178533",
    "slug": "ranma-2024-season-1-hindi-eng-jap-multi-audio",
@@ -261900,11 +262352,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1055,
    "unique_id": "WelcomeTDSIKS01_1055",
+   "db": 4,
    "mal_id": "39196",
    "ani_id": "107693",
    "slug": "welcome-to-demon-school-iruma-kun-season-1-hindi-multi-audio",
@@ -262467,11 +262920,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1122,
    "unique_id": "DeadMDPS01_1122",
+   "db": 2,
    "mal_id": "53613",
    "ani_id": "157198",
    "slug": "dead-mount-death-play-season-1-hindi-multi-audio",
@@ -263058,11 +263512,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 201,
    "unique_id": "NinaTSBS01_201",
+   "db": 2,
    "mal_id": "57362",
    "ani_id": "171038",
    "slug": "nina-the-starry-bride-season-1-hindi-tamil-telugu-english-japanese-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -263361,11 +263816,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:54"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 963,
    "unique_id": "TokyoRS01_963",
+   "db": 3,
    "mal_id": "42249",
    "ani_id": "120120",
    "slug": "tokyo-revengers-season-01-hindi-japanese-dual-audio-episodes-download",
@@ -264240,11 +264696,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1096,
    "unique_id": "MyHMS01_1096",
+   "db": 1,
    "mal_id": "51552",
    "ani_id": "147103",
    "slug": "my-happy-marriage-season-1-hindi-eng-jap-multi-audio",
@@ -264567,11 +265024,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 1074,
    "unique_id": "JentryCVTUS01_1074",
+   "db": 4,
    "mal_id": "",
    "ani_id": "",
    "slug": "jentry-chau-vs-the-underworld-season-1-hindi-tamil-telugu-english-multi-audio",
@@ -264894,11 +265352,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 198,
    "unique_id": "ThatTIGRAASS03_198",
+   "db": 1,
    "mal_id": "53580",
    "ani_id": "156822",
    "slug": "that-time-i-got-reincarnated-as-a-slime-season-03-hindi-multi-audio",
@@ -265773,11 +266232,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 255,
    "unique_id": "TrueBS01_255",
+   "db": 3,
    "mal_id": "57192",
    "ani_id": "152184",
    "slug": "true-beauty-season-01-hindi-tamil-telugu-english-korean-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -266100,11 +266560,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 192,
    "unique_id": "TheWR_192",
+   "db": 5,
    "mal_id": "",
    "ani_id": "",
    "slug": "the-wild-robot-2024-movie-web-dl-in-hindi-english-dual-audio-for-free-from-animedubhindi-com",
@@ -266139,11 +266600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:55"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 202,
    "unique_id": "SwordAOS02_202",
+   "db": 4,
    "mal_id": "21881",
    "ani_id": "20594",
    "slug": "sword-art-online-season-2-hindi-multi-audio",
@@ -267018,11 +267480,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 203,
    "unique_id": "MushokuTJRS02_203",
+   "db": 1,
    "mal_id": "51179",
    "ani_id": "146065",
    "slug": "mushoku-tensei-jobless-reincarnation-season-02-hindi-multi-audio",
@@ -267933,11 +268396,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 210,
    "unique_id": "NarutoSS09_210",
+   "db": 3,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-09-multi-audio-episodes-download",
@@ -268704,11 +269168,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 215,
    "unique_id": "WistoriaWASS01_215",
+   "db": 1,
    "mal_id": "58059",
    "ani_id": "174576",
    "slug": "wistoria-wand-and-sword-season-01-hindi-multi-audio",
@@ -269151,11 +269616,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 217,
    "unique_id": "DragonB_217",
+   "db": 5,
    "mal_id": "223",
    "ani_id": "223",
    "slug": "dragon-ball-1986-1989-multi-audio-episodes-download",
@@ -269802,11 +270268,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 219,
    "unique_id": "MakeineTMLHS01_219",
+   "db": 3,
    "mal_id": "57524",
    "ani_id": "171457",
    "slug": "makeine-too-many-losing-heroines-season-1-hindi-multi-audio",
@@ -270249,11 +270716,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 220,
    "unique_id": "WhyDNRMITWS01_220",
+   "db": 5,
    "mal_id": "56062",
    "ani_id": "167419",
    "slug": "why-does-nobody-remember-me-in-this-world-season-1-multi-audio",
@@ -270696,11 +271164,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 221,
    "unique_id": "TheESS01_221",
+   "db": 4,
    "mal_id": "54724",
    "ani_id": "162896",
    "slug": "the-elusive-samurai-season-1-hindi-dual-audio",
@@ -271143,11 +271612,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:56"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 223,
    "unique_id": "AlyaSHHFIRS01_223",
+   "db": 1,
    "mal_id": "54744",
    "ani_id": "162804",
    "slug": "alya-sometimes-hides-her-feelings-in-russian-season-1-hindi-multi-audio",
@@ -271590,11 +272060,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 224,
    "unique_id": "HaikyuS02_224",
+   "db": 3,
    "mal_id": "28891",
    "ani_id": "20992",
    "slug": "haikyu-season-02-hindi-multi-audio",
@@ -272805,11 +273276,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 225,
    "unique_id": "NoLAIAWS01_225",
+   "db": 2,
    "mal_id": "52367",
    "ani_id": "152137",
    "slug": "no-longer-allowed-in-another-world-season-01-hindi-multi-audio",
@@ -273396,11 +273868,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 226,
    "unique_id": "RurouniKS01_226",
+   "db": 2,
    "mal_id": "50613",
    "ani_id": "142877",
    "slug": "rurouni-kenshin-2023-season-1-hindi-dubbed-episodes-download-for-free-from-animedubhindi-com",
@@ -274275,11 +274748,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 229,
    "unique_id": "DaysWMSS01_229",
+   "db": 3,
    "mal_id": "52481",
    "ani_id": "152681",
    "slug": "days-with-my-stepsister-season-1-hindi-dubbed-episodes-download-free-from-animedubhindi-com",
@@ -274722,11 +275196,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 230,
    "unique_id": "NarutoSS08_230",
+   "db": 1,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-08-official-hindi-tamil-malayalam-eng-jap-multi-audio-episodes-download",
@@ -275601,11 +276076,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 231,
    "unique_id": "SwordAOS01_231",
+   "db": 2,
    "mal_id": "11757",
    "ani_id": "11757",
    "slug": "sword-art-online-season-1-hindi-multi-audio",
@@ -276516,11 +276992,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 232,
    "unique_id": "ByeBES01_232",
+   "db": 4,
    "mal_id": "53626",
    "ani_id": "157371",
    "slug": "bye-bye-earth-season-1-hindi-tamil-telugu-eng-jap-multi-audio-episodes-download-free-from-animedubhindi-com",
@@ -276891,11 +277368,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:57"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 233,
    "unique_id": "ACOCS01_233",
+   "db": 4,
    "mal_id": "48675",
    "ani_id": "132052",
    "slug": "a-couple-of-cuckoos-season-1-hindi-multi-audio",
@@ -277770,11 +278248,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 234,
    "unique_id": "TheSMITDLSAWAHS01_234",
+   "db": 5,
    "mal_id": "57876",
    "ani_id": "173584",
    "slug": "the-strongest-magician-in-the-demon-lords-army-was-a-human-hindi-multi-audio",
@@ -278361,11 +278840,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 235,
    "unique_id": "MyTSS01_235",
+   "db": 4,
    "mal_id": "53379",
    "ani_id": "155730",
    "slug": "my-tiny-senpai-season-1-hindi-multi-audio",
@@ -278808,11 +279288,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 236,
    "unique_id": "TheANDSMRS01_236",
+   "db": 1,
    "mal_id": "50739",
    "ani_id": "143338",
    "slug": "the-angel-next-door-spoils-me-rotten-season-1-hindi-dual-audio",
@@ -279255,11 +279736,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 237,
    "unique_id": "SwordAOAGGOS01_237",
+   "db": 2,
    "mal_id": "36475",
    "ani_id": "100183",
    "slug": "sword-art-online-alternative-gun-gale-online-season-1-hindi-english-japanese-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -279558,11 +280040,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 238,
    "unique_id": "VTuberLHIWVAFTTOMSS01_238",
+   "db": 5,
    "mal_id": "54284",
    "ani_id": "160488",
    "slug": "vtuber-legend-how-i-went-viral-after-forgetting-to-turn-off-my-stream-hindi-dubbed-episodes-download-free-from-animedubhindi-com",
@@ -279837,11 +280320,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:58"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 240,
    "unique_id": "PokemonSMS20_240",
+   "db": 5,
    "mal_id": "34034",
    "ani_id": "97634",
    "slug": "pokemon-season-20-sun-moon-hindi-tamil-telugu-english-multi-audio-episodes-download-free-from-animedubhindi-com",
@@ -280764,11 +281248,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 241,
    "unique_id": "TwilightOTGS01_241",
+   "db": 1,
    "mal_id": "",
    "ani_id": "",
    "slug": "twilight-of-the-gods-season-1-hindi-english-dual-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -280971,11 +281456,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 242,
    "unique_id": "DemonSKNYS02_242",
+   "db": 1,
    "mal_id": "47778",
    "ani_id": "142329",
    "slug": "demon-slayer-kimetsu-no-yaiba-season-02-hindi-multi-audio",
@@ -281634,11 +282120,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 243,
    "unique_id": "DemonSKNYS03_243",
+   "db": 5,
    "mal_id": "51019",
    "ani_id": "145139",
    "slug": "demon-slayer-kimetsu-no-yaiba-season-03-hindi-multi-audio",
@@ -282045,11 +282532,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 244,
    "unique_id": "BanishedFTHSPS01_244",
+   "db": 4,
    "mal_id": "44037",
    "ani_id": "126213",
    "slug": "banished-from-the-heros-party-season-01-hindi-multi-audio",
@@ -282528,11 +283016,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:43:59"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 245,
    "unique_id": "BlueLS01_245",
+   "db": 3,
    "mal_id": "49596",
    "ani_id": "137822",
    "slug": "blue-lock-season-01-hindi-multi-audio",
@@ -283119,11 +283608,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 246,
    "unique_id": "HorimiyaS01_246",
+   "db": 1,
    "mal_id": "42897",
    "ani_id": "124080",
    "slug": "horimiya-season-1-hindi-english-japanese-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -283446,11 +283936,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 247,
    "unique_id": "HorimiyaTMPS02_247",
+   "db": 2,
    "mal_id": "54856",
    "ani_id": "163132",
    "slug": "horimiya-the-missing-pieces-season-2-hindi-english-japanese-multi-audio-episodes-download-free-from-animedubhindi-com",
@@ -283773,11 +284264,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 249,
    "unique_id": "NarutoSS07_249",
+   "db": 2,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-07-official-hindi-tamil-malayalam-eng-jap-multi-audio-episodes-download-for-free-from-animedubhindi-com",
@@ -284076,11 +284568,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 250,
    "unique_id": "ShinchanS17_250",
+   "db": 5,
    "mal_id": "966",
    "ani_id": "966",
    "slug": "shinchan-season-17-hindi-tamil-telugu-mal-ben-jap-multi-audio",
@@ -284211,11 +284704,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 251,
    "unique_id": "CrayonSC_251",
+   "db": 5,
    "mal_id": "966",
    "ani_id": "966",
    "slug": "crayon-shin-chan-hindi-dubbed-episodes-download",
@@ -284490,11 +284984,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 253,
    "unique_id": "AssassinationCS02_253",
+   "db": 1,
    "mal_id": "30654",
    "ani_id": "21170",
    "slug": "assassination-classroom-season-2-multi-audio-episodes-download-in-hindi-english-and-japanese-for-free-from-animedubhindi-com",
@@ -285105,11 +285600,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:00"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 254,
    "unique_id": "AssassinationCS01_254",
+   "db": 2,
    "mal_id": "24833",
    "ani_id": "20755",
    "slug": "assassination-classroom-season-1-multi-audio-episodes-download-in-hindi-tamil-telugu-eng-and-jap-for-free-from-animedubhindi-com",
@@ -285648,11 +286144,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 258,
    "unique_id": "BlackCS01_258",
+   "db": 3,
    "mal_id": "34572",
    "ani_id": "97940",
    "slug": "black-clover-season-01-hindi-multi-audio",
@@ -287499,11 +287996,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 259,
    "unique_id": "DrSS02_259",
+   "db": 4,
    "mal_id": "40852",
    "ani_id": "113936",
    "slug": "dr-stone-season-02-hindi-multi-audio",
@@ -288042,11 +288540,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 261,
    "unique_id": "ThatTIGRAASS02_261",
+   "db": 2,
    "mal_id": "39551",
    "ani_id": "108511",
    "slug": "that-time-i-got-reincarnated-as-a-slime-season-02-hindi-multi-audio",
@@ -288921,11 +289420,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:01"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 267,
    "unique_id": "DemonSKNYS01_267",
+   "db": 4,
    "mal_id": "38000",
    "ani_id": "101922",
    "slug": "demon-slayer-kimetsu-no-yaiba-season-01-hindi-multi-audio",
@@ -289872,11 +290372,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 268,
    "unique_id": "MushokuTJRS01_268",
+   "db": 1,
    "mal_id": "39535",
    "ani_id": "108465",
    "slug": "mushoku-tensei-jobless-reincarnation-season-01-hindi-multi-audio",
@@ -290751,11 +291252,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 269,
    "unique_id": "WINDBS01_269",
+   "db": 5,
    "mal_id": "54900",
    "ani_id": "163270",
    "slug": "wind-breaker-season-1-hindi-audio",
@@ -291234,11 +291736,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 270,
    "unique_id": "KaijuNS01_270",
+   "db": 5,
    "mal_id": "52588",
    "ani_id": "153288",
    "slug": "kaiju-no-8-season-1-episodes-hindi-tamil-telugu-eng-jap-multi-audio-download-animedubhindi-com",
@@ -291321,11 +291824,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 271,
    "unique_id": "AnASDHTLYEBS01_271",
+   "db": 3,
    "mal_id": "53434",
    "ani_id": "156023",
    "slug": "an-archdemons-dilemma-how-to-love-your-elf-bride-hindi-multi-audio",
@@ -291768,11 +292272,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 272,
    "unique_id": "ACCLS01_272",
+   "db": 5,
    "mal_id": "55597",
    "ani_id": "165855",
    "slug": "a-condition-called-love-hindi-multi-audio",
@@ -292215,11 +292720,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:02"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 274,
    "unique_id": "HaikyuS01_274",
+   "db": 4,
    "mal_id": "20583",
    "ani_id": "20464",
    "slug": "haikyu-season-01-hindi-multi-audio",
@@ -293130,11 +293636,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 275,
    "unique_id": "QualityAIAW_275",
+   "db": 5,
    "mal_id": "54835",
    "ani_id": "163077",
    "slug": "quality-assurance-in-another-world-hindi-tamil-telugu-multi-audio-episodes-download-free-from-animedubhindi-com",
@@ -293433,11 +293940,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 276,
    "unique_id": "TheI_276",
+   "db": 5,
    "mal_id": "50553",
    "ani_id": "142494",
    "slug": "download-the-imaginary-2023-movie-hindi-english-japanese-multi-audio-free-from-animedubhindi-com",
@@ -293484,11 +293992,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 277,
    "unique_id": "ThatTIGRAASS01_277",
+   "db": 4,
    "mal_id": "37430",
    "ani_id": "101280",
    "slug": "that-time-i-got-reincarnated-as-a-slime-season-01-hindi-multi-audio",
@@ -294363,11 +294872,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 278,
    "unique_id": "DrSS01_278",
+   "db": 3,
    "mal_id": "38691",
    "ani_id": "105333",
    "slug": "dr-stone-season-01-hindi-multi-audio",
@@ -295530,11 +296040,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 279,
    "unique_id": "GodsGWPS01_279",
+   "db": 5,
    "mal_id": "50869",
    "ani_id": "144176",
    "slug": "gods-games-we-play-season-1-multi-audio-esub-download-free-animedubhindi-com",
@@ -295617,11 +296128,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 280,
    "unique_id": "DemonSKNYS04_280",
+   "db": 3,
    "mal_id": "55701",
    "ani_id": "166240",
    "slug": "demon-slayer-kimetsu-no-yaiba-season-04-hindi-multi-audio",
@@ -295920,11 +296432,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 281,
    "unique_id": "ShinchanTMBKFB_281",
+   "db": 1,
    "mal_id": "36566",
    "ani_id": "103690",
    "slug": "shinchan-the-movie-bakumori-kung-fu-boys-2018-in-multiple-audio",
@@ -295959,11 +296472,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:03"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 287,
    "unique_id": "TsukimichiMFS01_287",
+   "db": 4,
    "mal_id": "43523",
    "ani_id": "125206",
    "slug": "tsukimichi-season-01-hindi-multi-audio",
@@ -296406,11 +296920,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 299,
    "unique_id": "NarutoSS04_299",
+   "db": 5,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-04-official-hindi-tamil-malayalam-dubbed-download-free-from-animedubhindi-com",
@@ -297069,11 +297584,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 300,
    "unique_id": "RentAGS03_300",
+   "db": 1,
    "mal_id": "53050",
    "ani_id": "154745",
    "slug": "rent-a-girlfriend-season-3-hindi-multi-audio",
@@ -297516,11 +298032,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 301,
    "unique_id": "RentAGS02_301",
+   "db": 2,
    "mal_id": "42963",
    "ani_id": "124410",
    "slug": "rent-a-girlfriend-season-2-hindi-multi-audio",
@@ -297963,11 +298480,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 302,
    "unique_id": "RentAGS01_302",
+   "db": 3,
    "mal_id": "40839",
    "ani_id": "113813",
    "slug": "rent-a-girlfriend-season-1-hindi-multi-audio",
@@ -298410,11 +298928,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 306,
    "unique_id": "BlackBPSA_306",
+   "db": 5,
    "mal_id": "55855",
    "ani_id": "166715",
    "slug": "black-butler-public-school-arc-hindi-dubbed-download-free-from-animedubhindi-com",
@@ -298545,11 +299064,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 308,
    "unique_id": "ViralHS01_308",
+   "db": 5,
    "mal_id": "58080",
    "ani_id": "174653",
    "slug": "viral-hit-season-1-hindi-multi-audio",
@@ -298992,11 +299512,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 309,
    "unique_id": "VampireDS01_309",
+   "db": 4,
    "mal_id": "57031",
    "ani_id": "170604",
    "slug": "vampire-dormitory-season-01-hindi-multi-audio",
@@ -299439,11 +299960,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 310,
    "unique_id": "BartenderGOGS01_310",
+   "db": 1,
    "mal_id": "53407",
    "ani_id": "155890",
    "slug": "bartender-glass-of-god-season-1-hindi-dual-audio",
@@ -299886,11 +300408,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 312,
    "unique_id": "NarutoSS03_312",
+   "db": 5,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-03-official-hindi-tamil-malayalam-dubbed-download-free-animedubhindi-com",
@@ -300513,11 +301036,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 314,
    "unique_id": "TheWWTUHMS01_314",
+   "db": 4,
    "mal_id": "49613",
    "ani_id": "137908",
    "slug": "the-wrong-way-to-use-healing-magic-season-1-hindi-multi-audio",
@@ -300996,11 +301520,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 316,
    "unique_id": "TowerOGS01_316",
+   "db": 1,
    "mal_id": "40221",
    "ani_id": "115230",
    "slug": "tower-of-god-season-1-hindi-multi-audio",
@@ -301479,11 +302004,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 318,
    "unique_id": "VillainessLIMBTHBBIMNTDLS01_318",
+   "db": 2,
    "mal_id": "54837",
    "ani_id": "163076",
    "slug": "villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord-season-1-hindi-dual-audio",
@@ -301926,11 +302452,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:04"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 319,
    "unique_id": "HokkaidoGASAS01_319",
+   "db": 3,
    "mal_id": "53421",
    "ani_id": "155963",
    "slug": "hokkaido-gals-are-super-adorable-hindi-multi-audio",
@@ -302517,11 +303044,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 320,
    "unique_id": "TheSTSLRATWARRSGKFTHSPS01_320",
+   "db": 5,
    "mal_id": "56845",
    "ani_id": "169935",
    "slug": "the-strongest-tanks-labyrinth-raids-season-1-hindi-dual-audio",
@@ -302964,11 +303492,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 325,
    "unique_id": "NarutoSS02_325",
+   "db": 1,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-02-official-hindi-dubbed-multi-audio-download-free-animedubhindi-com",
@@ -303735,11 +304264,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 327,
    "unique_id": "NarutoSS01_327",
+   "db": 4,
    "mal_id": "1735",
    "ani_id": "1735",
    "slug": "naruto-shippuden-season-01-official-hindi-dubbed-multi-audio-download-free-animedubhindi-com",
@@ -305222,11 +305752,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 331,
    "unique_id": "ZomBLOTDS01_331",
+   "db": 4,
    "mal_id": "54112",
    "ani_id": "159831",
    "slug": "zom-100-bucket-list-of-the-dead",
@@ -305525,11 +306056,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 334,
    "unique_id": "SpyXFS02_334",
+   "db": 1,
    "mal_id": "53887",
    "ani_id": "158927",
    "slug": "spy-x-family-season-2-hindi-multi-audio",
@@ -305972,11 +306504,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:05"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 340,
    "unique_id": "NarutoS01_340",
+   "db": 1,
    "mal_id": "20",
    "ani_id": "20",
    "slug": "naruto-all-season-multi-audio",
@@ -314434,11 +314967,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:06"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 342,
    "unique_id": "FrierenBJSES01_342",
+   "db": 1,
    "mal_id": "52991",
    "ani_id": "154587",
    "slug": "frieren-beyond-journeys-end-season-1-hindi-multi-audio",
@@ -315121,11 +315655,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 343,
    "unique_id": "MyLSWYKALS01_343",
+   "db": 2,
    "mal_id": "53126",
    "ani_id": "154965",
    "slug": "my-love-story-with-yamada-kun-at-lv-999-in-hindi",
@@ -315448,11 +315983,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 344,
    "unique_id": "TheADS01_344",
+   "db": 2,
    "mal_id": "54492",
    "ani_id": "161645",
    "slug": "the-apothecary-diaries-season-1-hindi-multi-audio",
@@ -316327,11 +316863,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 346,
    "unique_id": "SoloLS01_346",
+   "db": 2,
    "mal_id": "52299",
    "ani_id": "151807",
    "slug": "solo-leveling-season-1-hindi-multi-audio",
@@ -316774,11 +317311,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 347,
    "unique_id": "MoreTAMCBNLS01_347",
+   "db": 3,
    "mal_id": "50425",
    "ani_id": "141949",
    "slug": "more-than-a-married-couple-but-not-lovers-season-1-hindi-multi-audio",
@@ -317221,11 +317759,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 348,
    "unique_id": "TomoCIAGS01_348",
+   "db": 3,
    "mal_id": "52305",
    "ani_id": "151806",
    "slug": "tomo-chan-is-a-girl-hindi-dubbed-download",
@@ -317548,11 +318087,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 350,
    "unique_id": "ShangriLFS01_350",
+   "db": 3,
    "mal_id": "52347",
    "ani_id": "151970",
    "slug": "shangri-la-frontier-season-1-hindi-multi-audio",
@@ -318463,11 +319003,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 351,
    "unique_id": "TheDIADS01_351",
+   "db": 5,
    "mal_id": "46471",
    "ani_id": "128712",
    "slug": "the-detective-is-already-dead-season-1-hindi-multi-audio",
@@ -318910,11 +319451,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:07"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 355,
    "unique_id": "JujutsuKS02_355",
+   "db": 1,
    "mal_id": "51009",
    "ani_id": "145064",
    "slug": "jujutsu-kaisen-season-2-hindi-dubbed-download-free",
@@ -319477,11 +320019,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 360,
    "unique_id": "IGACSIAWABUITRWS01_360",
+   "db": 5,
    "mal_id": "52830",
    "ani_id": "153845",
    "slug": "i-got-a-cheat-skill-in-another-world-hindi-multi-audio",
@@ -319960,11 +320503,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 362,
    "unique_id": "SpyXFS01_362",
+   "db": 2,
    "mal_id": "50265",
    "ani_id": "140960",
    "slug": "spy-x-family-season-1-hindi-multi-audio",
@@ -320875,11 +321419,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 363,
    "unique_id": "JujutsuKS01_363",
+   "db": 4,
    "mal_id": "40748",
    "ani_id": "113415",
    "slug": "jujutsu-kaisen-season-1-in-hindi",
@@ -321994,11 +322539,12 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:08"
+   "updated_at": "2026-12-29 04:52:06"
   },
   {
    "id": 364,
    "unique_id": "ChainsawMS01_364",
+   "db": 2,
    "mal_id": "44511",
    "ani_id": "127230",
    "slug": "chainsaw-man-season-1-hindi-multi-audio",
@@ -322291,7 +322837,7 @@
      }
     }
    ],
-   "updated_at": "2026-12-29 06:44:08"
+   "updated_at": "2026-12-29 04:52:06"
   }
  ]
 }
