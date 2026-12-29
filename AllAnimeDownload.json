@@ -2,7 +2,7 @@
  "ok": true,
  "total": 546,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-29 10:54:39",
+ "updated_at": "2026-12-29 17:15:54",
  "data": [
   {
    "id": 3931,
@@ -10310,7 +10310,7 @@
     "naruto-shippuden-season-19"
    ],
    "title": "Naruto Shippuden Season 19",
-   "multi_audio": 17,
+   "multi_audio": 19,
    "episodes": [
     {
      "episode": "394",
@@ -11154,7 +11154,7 @@
     },
     {
      "episode": "409",
-     "label": "Episode: 409 [New]",
+     "label": "Episode: 409",
      "qualities": {
       "480P x264": [
        {
@@ -11210,7 +11210,7 @@
     },
     {
      "episode": "410",
-     "label": "Episode: 410 [New]",
+     "label": "Episode: 410",
      "qualities": {
       "480P x264": [
        {
@@ -11263,9 +11263,121 @@
        }
       ]
      }
+    },
+    {
+     "episode": "411",
+     "label": "Episode: 411 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ef3fofo1eik3o3b"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/WfQGpEtzKJh6Fmn"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/57wgi8c5zggywi8"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/nkHlVLeL8IBIn6C"
+       }
+      ],
+      "720P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/txfqyxehypp1ipt"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/sZxtch3p9x2m133"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/mmmzzghz2f78i7m"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/FAAfYQEwKm9gzBc"
+       }
+      ],
+      "1080P x265 10bit HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/6p521ugwgv533jl"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/A0kWRnw4gnvekR1"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "412",
+     "label": "Episode: 412 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/bv3hoocdezbe8rv"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ivfr5E1eXpseb0Z"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ynk1t5hndccr19n"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/K7IcX0iPgMIwp9s"
+       }
+      ],
+      "720P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/nsstn161whwsn1s"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/bCkvMtqwRqK3tSg"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/nrx0zgxbg0n1zh1"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/xKxnTVPlN6UvDlG"
+       }
+      ],
+      "1080P x265 10bit HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/0mmplsummp5hlit"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/KArPAslHecSuxOG"
+       }
+      ]
+     }
     }
    ],
-   "updated_at": "2026-12-29 04:52:06"
+   "updated_at": "2026-12-29 17:14:20"
   },
   {
    "id": 4065,
