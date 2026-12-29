@@ -2,7 +2,7 @@
  "ok": true,
  "total": 546,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-29 01:27:34",
+ "updated_at": "2026-12-29 06:44:08",
  "data": [
   {
    "id": 3931,
@@ -29,6 +29,7 @@
    "ani_id": "204011",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Action",
     "Romance",
@@ -102,6 +103,7 @@
    "ani_id": "189123",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Comedy",
     "Drama",
@@ -177,6 +179,7 @@
    "ani_id": "200455",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Comedy",
     "Drama",
@@ -255,6 +258,7 @@
    "ani_id": "202269",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202269-u0PTTsiKwrVL.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Drama",
     "Romance"
@@ -320,6 +324,7 @@
    "ani_id": "204389",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204389-PFtzs8KcRzCz.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Action",
     "Adventure",
@@ -393,6 +398,7 @@
    "ani_id": "212799",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -459,6 +465,7 @@
    "ani_id": "205909",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
+   "updated_at": "2026-12-29 06:42:50",
    "genres": [
     "Drama",
     "Romance",
@@ -526,6 +533,7 @@
    "ani_id": "195516",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Comedy",
     "Drama",
@@ -594,6 +602,7 @@
    "ani_id": "203275",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Action",
     "Adventure",
@@ -655,6 +664,7 @@
    "ani_id": "212503",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Action",
     "Adventure",
@@ -724,6 +734,7 @@
    "ani_id": "213805",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Comedy",
     "Drama",
@@ -792,6 +803,7 @@
    "ani_id": "206814",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Action",
     "Adventure",
@@ -858,6 +870,7 @@
    "ani_id": "152677",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Comedy",
     "Drama",
@@ -927,6 +940,7 @@
    "ani_id": "207329",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207329-LxklpeDTlJew.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Action",
     "Adventure",
@@ -1003,6 +1017,7 @@
    "ani_id": "9253",
    "source": "Visual novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n9253-JIhmKgBKsWUN.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Drama",
     "Psychological",
@@ -1070,6 +1085,7 @@
    "ani_id": "127911",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/127911-YRSP7vuUy801.jpg",
+   "updated_at": "2026-12-29 06:42:51",
    "genres": [
     "Comedy",
     "Romance",
@@ -1134,6 +1150,7 @@
    "ani_id": "103139",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n103139-SYU7CHGiubmn.jpg",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Drama",
     "Ecchi",
@@ -1193,6 +1210,7 @@
    "ani_id": "115113",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/115113-wIWyzBlDR5Kt.jpg",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Comedy",
     "Ecchi",
@@ -1254,6 +1272,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Action",
     "Adventure",
@@ -1328,6 +1347,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Action",
     "Adventure",
@@ -1403,6 +1423,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Action",
     "Adventure",
@@ -1463,6 +1484,7 @@
    "ani_id": "209872",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
+   "updated_at": "2026-12-29 06:42:52",
    "genres": [
     "Action",
     "Comedy",
@@ -1532,6 +1554,7 @@
    "ani_id": "185756",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -1604,6 +1627,7 @@
    "ani_id": "180136",
    "source": "Web manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -1677,6 +1701,7 @@
    "ani_id": "180745",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180745-Iicz1F6Kuj4e.jpg",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Drama",
     "School"
@@ -1750,6 +1775,7 @@
    "ani_id": "212888",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -1821,6 +1847,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -1881,6 +1908,7 @@
    "ani_id": "190327",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190327-bXr8tFZUdxOw.jpg",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -1950,6 +1978,7 @@
    "ani_id": "196218",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196218-lX0y9T76KQkC.jpg",
+   "updated_at": "2026-12-29 06:42:53",
    "genres": [
     "Action",
     "Adventure",
@@ -2026,6 +2055,7 @@
    "ani_id": "202508",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202508-K276v0truxE0.jpg",
+   "updated_at": "2026-12-29 06:42:54",
    "genres": [
     "Drama",
     "Mystery"
@@ -2094,6 +2124,7 @@
    "ani_id": "178789",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178789-9nHWmoRLlcLu.jpg",
+   "updated_at": "2026-12-29 06:42:54",
    "genres": [
     "Action",
     "Adventure",
@@ -2175,6 +2206,7 @@
    "ani_id": "213457",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213457-5Y8ybSHL7utP.jpg",
+   "updated_at": "2026-12-29 06:42:54",
    "genres": [
     "Drama",
     "Sci-Fi"
@@ -2244,6 +2276,7 @@
    "ani_id": "116674",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116674-l2YlIyJzvGSV.jpg",
+   "updated_at": "2026-12-29 06:42:54",
    "genres": [
     "Action",
     "Adventure",
@@ -2308,6 +2341,7 @@
    "ani_id": "102883",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/102883-8ffuBLnY5vNR.jpg",
+   "updated_at": "2026-12-29 06:42:54",
    "genres": [
     "Action",
     "Adventure",
@@ -2376,6 +2410,7 @@
    "ani_id": "199111",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199111-Z8y9awn2Zb6v.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Comedy"
    ],
@@ -2443,6 +2478,7 @@
    "ani_id": "189046",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189046-MDk2CaVuRWpb.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Action",
     "Adventure",
@@ -2518,6 +2554,7 @@
    "ani_id": "187538",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187538-287evzCezNl0.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Action",
     "Adventure",
@@ -2587,6 +2624,7 @@
    "ani_id": "110277",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Action",
     "Drama",
@@ -2662,6 +2700,7 @@
    "ani_id": "182205",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182205-fRUoKv6f2JAq.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Action",
     "Adventure",
@@ -2742,6 +2781,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Action",
     "Adventure",
@@ -2797,6 +2837,7 @@
    "ani_id": "190569",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190569-fQrApHKs9PIz.jpg",
+   "updated_at": "2026-12-29 06:42:55",
    "genres": [
     "Drama",
     "Historical"
@@ -2861,6 +2902,7 @@
    "ani_id": "99147",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99147-HACsFVrynFf5.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Action",
     "Drama",
@@ -2935,6 +2977,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Action",
     "Adventure",
@@ -3009,6 +3052,7 @@
    "ani_id": "190054",
    "source": "Novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190054-C8vrENMGNdnu.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Drama",
     "Fantasy",
@@ -3075,6 +3119,7 @@
    "ani_id": "182616",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182616-kmIqMEUsLYrO.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Action",
     "Adventure",
@@ -3144,6 +3189,7 @@
    "ani_id": "184356",
    "source": "Web manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Action",
     "Adventure",
@@ -3213,6 +3259,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Action",
     "Adventure",
@@ -3286,6 +3333,7 @@
    "ani_id": "197754",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/197754-cMWxeRdhYrFW.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Drama"
    ],
@@ -3356,6 +3404,7 @@
    "ani_id": "199066",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199066-ctSWwTx397MQ.jpg",
+   "updated_at": "2026-12-29 06:42:56",
    "genres": [
     "Comedy",
     "Romance",
@@ -3427,6 +3476,7 @@
    "ani_id": "269",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/269-08ar2HJOUAuL.jpg",
+   "updated_at": "2026-12-29 06:42:57",
    "genres": [
     "Action",
     "Adventure",
@@ -3492,6 +3542,7 @@
    "ani_id": "207141",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207141-MvHAS2YVfJzL.jpg",
+   "updated_at": "2026-12-29 06:42:57",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -3561,6 +3612,7 @@
    "ani_id": "21450",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21450-5mgIkvOWnF9Z.jpg",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Action",
     "Adventure",
@@ -3627,6 +3679,7 @@
    "ani_id": "159309",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Action",
     "Fantasy",
@@ -3700,6 +3753,7 @@
    "ani_id": "153452",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153452-9AJWlPmKwnLd.jpg",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Adventure",
     "Fantasy"
@@ -3764,6 +3818,7 @@
    "ani_id": "199748",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199748-H2JAicBqBq3b.jpg",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Action",
     "Adventure",
@@ -3826,6 +3881,7 @@
    "ani_id": "195600",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195600-UxHvDXwzJxlP.jpg",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Action",
     "Adventure",
@@ -3894,6 +3950,7 @@
    "ani_id": "209669",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209669-pX2iiPUsKtXq.jpg",
+   "updated_at": "2026-12-29 06:42:58",
    "genres": [
     "Comedy",
     "Drama",
@@ -3967,6 +4024,7 @@
    "ani_id": "163024",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163024-rFtOWsDQy12B.jpg",
+   "updated_at": "2026-12-29 06:42:59",
    "genres": [
     "Drama",
     "Sports",
@@ -4031,6 +4089,7 @@
    "ani_id": "120320",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:59",
    "genres": [
     "Action",
     "Adventure",
@@ -4091,6 +4150,7 @@
    "ani_id": "186497",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186497-naXtQFMHJaR1.jpg",
+   "updated_at": "2026-12-29 06:42:59",
    "genres": [
     "Comedy",
     "Drama",
@@ -4161,6 +4221,7 @@
    "ani_id": "207254",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:42:59",
    "genres": [
     "Mystery",
     "Sci-Fi",
@@ -4238,6 +4299,7 @@
    "ani_id": "198946",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198946-mtAaOmyKraEE.jpg",
+   "updated_at": "2026-12-29 06:42:59",
    "genres": [
     "Action",
     "Fantasy"
@@ -4307,6 +4369,7 @@
    "ani_id": "5114",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5114-q0V5URebphSG.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Action",
     "Adventure",
@@ -4375,6 +4438,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Action",
     "Adventure",
@@ -4433,6 +4497,7 @@
    "ani_id": "103303",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/103303-K73aVOqkCPqL.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Drama",
     "Romance",
@@ -4501,6 +4566,7 @@
    "ani_id": "204431",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Action",
     "Comedy",
@@ -4566,6 +4632,7 @@
    "ani_id": "196187",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196187-Z9dV6uotmKjM.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Comedy",
     "Drama",
@@ -4637,6 +4704,7 @@
    "ani_id": "136804",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136804-yHC8D64UTiRA.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Adventure",
     "Comedy",
@@ -4709,6 +4777,7 @@
    "ani_id": "113717",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113717-XFiGSPtNJQWv.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Adventure",
     "Fantasy"
@@ -4773,6 +4842,7 @@
    "ani_id": "150075",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/150075-TPl29ZIkZMuu.jpg",
+   "updated_at": "2026-12-29 06:43:00",
    "genres": [
     "Adventure",
     "Comedy",
@@ -4842,6 +4912,7 @@
    "ani_id": "139092",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139092-gcuDazzfT0uC.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Adventure",
     "Comedy",
@@ -4906,6 +4977,7 @@
    "ani_id": "116182",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116182-GZ1BYyGhSsnF.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Adventure",
@@ -4974,6 +5046,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Adventure",
@@ -5033,6 +5106,7 @@
    "ani_id": "141857",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Adventure",
@@ -5096,6 +5170,7 @@
    "ani_id": "21699",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21699-1PwL1P4i61wP.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Adventure",
     "Comedy",
@@ -5169,6 +5244,7 @@
    "ani_id": "199448",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199448-zsxviDrHK1M6.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Fantasy",
@@ -5238,6 +5314,7 @@
    "ani_id": "141878",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Comedy",
     "Drama",
@@ -5301,6 +5378,7 @@
    "ani_id": "21202",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21202-UWijdV7RMnXo.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Adventure",
     "Comedy",
@@ -5375,6 +5453,7 @@
    "ani_id": "100240",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100240-aHnY7a5EutPU.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Fantasy",
@@ -5445,6 +5524,7 @@
    "ani_id": "140439",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140439-r9SRh0q0UgX1.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Action",
     "Comedy",
@@ -5516,6 +5596,7 @@
    "ani_id": "178005",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178005-X4Tr7p0sCQbx.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Comedy",
     "Romance"
@@ -5579,6 +5660,7 @@
    "ani_id": "185211",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185211-2wkjFD6tz7l3.jpg",
+   "updated_at": "2026-12-29 06:43:01",
    "genres": [
     "Comedy",
     "Romance",
@@ -5651,6 +5733,7 @@
    "ani_id": "139348",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Comedy",
     "Drama",
@@ -5717,6 +5800,7 @@
    "ani_id": "182587",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182587-SLNmuinewbUF.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Drama",
     "Music",
@@ -5787,6 +5871,7 @@
    "ani_id": "101973",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101973-KUKUPSLYnPPO.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Comedy",
     "Drama",
@@ -5853,6 +5938,7 @@
    "ani_id": "20850",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20850-YjtRXQkNl0xz.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "Fantasy",
@@ -5926,6 +6012,7 @@
    "ani_id": "187989",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187989-ouxLKb1rZgKw.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "comedy",
@@ -5993,6 +6080,7 @@
    "ani_id": "115844",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/115844-aivvDWKRdIu1.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "Drama",
@@ -6059,6 +6147,7 @@
    "ani_id": "154473",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154473-FqSlkZcPMfkU.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "Adventure",
@@ -6137,6 +6226,7 @@
    "ani_id": "131646",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131646-ewbYrSfyUyp6.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "Adventure",
@@ -6208,6 +6298,7 @@
    "ani_id": "20671",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20671-PA67NsHagm79.jpg",
+   "updated_at": "2026-12-29 06:43:02",
    "genres": [
     "Action",
     "Adventure",
@@ -6273,6 +6364,7 @@
    "ani_id": "17265",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/17265-53eBCC34SKyM.jpg",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Action",
     "Adventure",
@@ -6339,6 +6431,7 @@
    "ani_id": "146646",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Action",
     "Sports"
@@ -6397,6 +6490,7 @@
    "ani_id": "124195",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Action",
     "Sports"
@@ -6455,6 +6549,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Action",
     "Drama",
@@ -6512,6 +6607,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Action",
     "Drama",
@@ -6569,6 +6665,7 @@
    "ani_id": "166531",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166531-vUu7iDwUkC67.jpg",
+   "updated_at": "2026-12-29 06:43:03",
    "genres": [
     "Drama",
     "Music",
@@ -6638,6 +6735,7 @@
    "ani_id": "5114",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5114-q0V5URebphSG.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Adventure",
@@ -6705,6 +6803,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Adventure",
@@ -6762,6 +6861,7 @@
    "ani_id": "143598",
    "source": "Novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/143598-WWxsc0g9pVB2.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Adventure",
@@ -6838,6 +6938,7 @@
    "ani_id": "182300",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182300-d1znfWKzn1bT.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Adventure",
@@ -6909,6 +7010,7 @@
    "ani_id": "20605",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20605-RCJ7M71zLmrh.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Fantasy",
@@ -6977,6 +7079,7 @@
    "ani_id": "199547",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199547-7230SVo56b42.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Action",
     "Comedy"
@@ -7043,6 +7146,7 @@
    "ani_id": "158036",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158036-gWgQ6wMNsqW7.jpg",
+   "updated_at": "2026-12-29 06:43:04",
    "genres": [
     "Drama"
    ],
@@ -7106,6 +7210,7 @@
    "ani_id": "197824",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/197824-rS7XjJQ0CZs2.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Fantasy",
     "Romance",
@@ -7178,6 +7283,7 @@
    "ani_id": "146850",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146850-GmkEchiYFCQE.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Fantasy",
     "Romance",
@@ -7250,6 +7356,7 @@
    "ani_id": "190143",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190143-0Ffw9Tb9Sjdo.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Drama",
     "Fantasy",
@@ -7315,6 +7422,7 @@
    "ani_id": "196144",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196144-oWeLz0DOjhYV.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Adventure",
     "Sci-Fi"
@@ -7377,6 +7485,7 @@
    "ani_id": "182896",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182896-iJt79hYTpv8w.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Action",
     "Adventure",
@@ -7452,6 +7561,7 @@
    "ani_id": "113260",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113260-0CBSepEq2sLt.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Action",
     "Adventure",
@@ -7517,6 +7627,7 @@
    "ani_id": "106625",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106625-wab2Mx4NQqPQ.jpg",
+   "updated_at": "2026-12-29 06:43:05",
    "genres": [
     "Comedy",
     "Drama",
@@ -7587,6 +7698,7 @@
    "ani_id": "111790",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/111790-7Rd7KpP15vsm.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Comedy",
     "Drama",
@@ -7649,6 +7761,7 @@
    "ani_id": "112323",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/112323-cj5O5JUAB840.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Action",
     "Adventure",
@@ -7725,6 +7838,7 @@
    "ani_id": "147105",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/147105-fTjmRrILFixZ.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Advanture",
     "Fantasy"
@@ -7788,6 +7902,7 @@
    "ani_id": "198939",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Comedy",
     "Fantasy"
@@ -7855,6 +7970,7 @@
    "ani_id": "182483",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182483-Nzix9ntq3CVj.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -7924,6 +8040,7 @@
    "ani_id": "194317",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194317-p7wkLgp4yKrz.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Action",
     "Advanture",
@@ -7994,6 +8111,7 @@
    "ani_id": "11771",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11771-Bjm9Q0ow0nEh.jpg",
+   "updated_at": "2026-12-29 06:43:06",
    "genres": [
     "Drama",
     "School",
@@ -8059,6 +8177,7 @@
    "ani_id": "195322",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195322-LBvpKyDllb8T.jpg",
+   "updated_at": "2026-12-29 06:43:07",
    "genres": [
     "Action",
     "Comedy"
@@ -8126,6 +8245,7 @@
    "ani_id": "170019",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170019-A0w3tt6rat1N.jpg",
+   "updated_at": "2026-12-29 06:43:07",
    "genres": [
     "Comedy",
     "Romance",
@@ -8192,6 +8312,7 @@
    "ani_id": "192808",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192808-iaS1GnOo5l3G.jpg",
+   "updated_at": "2026-12-29 06:43:07",
    "genres": [
     "Comedy",
     "Romance"
@@ -8259,6 +8380,7 @@
    "ani_id": "100745",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100745-O7IJXNebsrK1.jpg",
+   "updated_at": "2026-12-29 06:43:07",
    "genres": [
     "Drama",
     "Sports",
@@ -8319,6 +8441,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:07",
    "genres": [
     "Drama"
    ],
@@ -8371,6 +8494,7 @@
    "ani_id": "395",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/395-GgIz5esUIPAN.jpg",
+   "updated_at": "2026-12-29 06:43:08",
    "genres": [
     "Action",
     "Drama",
@@ -8437,6 +8561,7 @@
    "ani_id": "170942",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170942-v2GO5YNO0Q5I.jpg",
+   "updated_at": "2026-12-29 06:43:08",
    "genres": [
     "Comedy",
     "Drama",
@@ -8508,6 +8633,7 @@
    "ani_id": "154364",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154364-CZpzzUnEgL1m.jpg",
+   "updated_at": "2026-12-29 06:43:08",
    "genres": [
     "Drama",
     "Fantasy",
@@ -8572,6 +8698,7 @@
    "ani_id": "98436",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98436-mipAtJXRUCgx.jpg",
+   "updated_at": "2026-12-29 06:43:08",
    "genres": [
     "Drama",
     "Fantasy",
@@ -8635,6 +8762,7 @@
    "ani_id": "172019",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172019-qchFwdk8OM4m.jpg",
+   "updated_at": "2026-12-29 06:43:08",
    "genres": [
     "Adventure",
     "Comedy",
@@ -8700,6 +8828,7 @@
    "ani_id": "173780",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173780-HImv1cYbvOlp.jpg",
+   "updated_at": "2026-12-29 06:43:09",
    "genres": [
     "Action",
     "Adventure",
@@ -8773,6 +8902,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:09",
    "genres": [
     "Action",
     "Adventure",
@@ -8830,6 +8960,7 @@
    "ani_id": "206914",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206914-owssGq2CGhRZ.jpg",
+   "updated_at": "2026-12-29 06:43:09",
    "genres": [
     "Drama",
     "Military"
@@ -8890,6 +9021,7 @@
    "ani_id": "176509",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:09",
    "genres": [
     "Action"
    ],
@@ -8945,6 +9077,7 @@
    "ani_id": "169420",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169420-jdvNFYe9Oa4v.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Comedy",
     "Drama",
@@ -9012,6 +9145,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9069,6 +9203,7 @@
    "ani_id": "132474",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/132474-tRgSDa9ltt0m.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9140,6 +9275,7 @@
    "ani_id": "151040",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151040-1auPdaGqDGYd.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9207,6 +9343,7 @@
    "ani_id": "111322",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/111322-wK2exU6iNeen.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9283,6 +9420,7 @@
    "ani_id": "182309",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182309-kvcHexJjshIV.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Comedy"
    ],
@@ -9350,6 +9488,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9407,6 +9546,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Action",
     "Adventure",
@@ -9464,6 +9604,7 @@
    "ani_id": "150672",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/150672-ISwoA0eS722H.jpg",
+   "updated_at": "2026-12-29 06:43:10",
    "genres": [
     "Drama",
     "Music",
@@ -9532,6 +9673,7 @@
    "ani_id": "100668",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100668-9ZQSB5x5St7c.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Action",
     "Adventure",
@@ -9610,6 +9752,7 @@
    "ani_id": "173172",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173172-tkPQqLzfnxYN.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Action",
     "Comedy",
@@ -9679,6 +9822,7 @@
    "ani_id": "21",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Action",
     "Adventure",
@@ -9752,6 +9896,7 @@
    "ani_id": "384",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/384-cPVc0l550dsW.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Action",
     "Drama",
@@ -9822,6 +9967,7 @@
    "ani_id": "101338",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101338-Rl54Qhx71dUq.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Action",
     "Comedy",
@@ -9889,6 +10035,7 @@
    "ani_id": "191205",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191205-1ZMdtwrP4ClU.jpg",
+   "updated_at": "2026-12-29 06:43:11",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -9958,6 +10105,7 @@
    "ani_id": "172463",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172463-3J2o3qQZadFJ.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Fantasy"
@@ -10028,6 +10176,7 @@
    "ani_id": "166613",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166613-drS86exJlIjG.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Adventure",
@@ -10091,6 +10240,7 @@
    "ani_id": "121",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/121-t5K7c8WRuPWl.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Adventure",
@@ -10156,6 +10306,7 @@
    "ani_id": "105228",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105228-QBAya2q8SP52.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Comedy",
@@ -10232,6 +10383,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Adventure",
@@ -10289,6 +10441,7 @@
    "ani_id": "137662",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Adventure",
@@ -10356,6 +10509,7 @@
    "ani_id": "20626",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20626-tVqtIqsuRhCJ.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Action",
     "Adventure",
@@ -10420,6 +10574,7 @@
    "ani_id": "21517",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21517-rRAzWHjDBXxM.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Comedy",
     "Romance",
@@ -10488,6 +10643,7 @@
    "ani_id": "117533",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/117533-QncrEV8PjWUc.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Comedy",
     "Medical"
@@ -10555,6 +10711,7 @@
    "ani_id": "108631",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108631-NnAkKEveLSlc.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Comedy",
     "Medical"
@@ -10619,6 +10776,7 @@
    "ani_id": "100922",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100922-ef1bBJCUCfxk.jpg",
+   "updated_at": "2026-12-29 06:43:12",
    "genres": [
     "Comedy"
    ],
@@ -10685,6 +10843,7 @@
    "ani_id": "182255",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182255-wyHvp6zJbWsO.jpg",
+   "updated_at": "2026-12-29 06:43:13",
    "genres": [
     "Action",
     "Adventure",
@@ -10758,6 +10917,7 @@
    "ani_id": "21132",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21132-AJU3lc6JfnMM.jpg",
+   "updated_at": "2026-12-29 06:43:13",
    "genres": [
     "Action",
     "Fantasy",
@@ -10825,6 +10985,7 @@
    "ani_id": "116338",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116338-LexsWZ3dXsod.jpg",
+   "updated_at": "2026-12-29 06:43:13",
    "genres": [
     "Adventure",
     "Comedy",
@@ -10888,6 +11049,7 @@
    "ani_id": "20626",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20626-tVqtIqsuRhCJ.jpg",
+   "updated_at": "2026-12-29 06:43:13",
    "genres": [
     "Action",
     "Adventure",
@@ -10952,6 +11114,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:13",
    "genres": [
     "Action",
     "Adventure",
@@ -11009,6 +11172,7 @@
    "ani_id": "198374",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198374-cnzGgIW2KzHr.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Comedy",
     "Drama",
@@ -11085,6 +11249,7 @@
    "ani_id": "21326",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21326-frrcFf02l5kt.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Action",
     "Fantasy",
@@ -11151,6 +11316,7 @@
    "ani_id": "116867",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116867-fYVvG0PtdupB.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Action",
     "Adventure",
@@ -11221,6 +11387,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Action",
     "Adventure"
@@ -11274,6 +11441,7 @@
    "ani_id": "195515",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195515-JYI8JvJvDSZp.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Adventure",
     "Comedy",
@@ -11354,6 +11522,7 @@
    "ani_id": "20958",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20958-Y7eQdz9VENBD.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Action",
     "Drama",
@@ -11431,6 +11600,7 @@
    "ani_id": "186333",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186333-JN8lx2aNOTg1.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Adventure",
     "Fantasy"
@@ -11500,6 +11670,7 @@
    "ani_id": "163144",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163144-EyR6TQyQVbx5.jpg",
+   "updated_at": "2026-12-29 06:43:14",
    "genres": [
     "Action",
     "Adventure",
@@ -11571,6 +11742,7 @@
    "ani_id": "191718",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191718-PjYwTxKsdQva.jpg",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Action",
     "Adventure",
@@ -11650,6 +11822,7 @@
    "ani_id": "167152",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/167152-6QxZG8Dmf1EL.jpg",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Action",
     "Adventure",
@@ -11718,6 +11891,7 @@
    "ani_id": "208352",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Comedy"
    ],
@@ -11776,6 +11950,7 @@
    "ani_id": "192261",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192261-ccBYYYrlx24B.jpg",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Adventure",
     "Fantasy"
@@ -11842,6 +12017,7 @@
    "ani_id": "100240",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100240-aHnY7a5EutPU.jpg",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Action",
     "Fantasy",
@@ -11910,6 +12086,7 @@
    "ani_id": "184951",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184951-Rx1mZZfKa9IU.jpg",
+   "updated_at": "2026-12-29 06:43:15",
    "genres": [
     "Comedy",
     "Romance"
@@ -11979,6 +12156,7 @@
    "ani_id": "187464",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187464-JRW0ASx02H83.jpg",
+   "updated_at": "2026-12-29 06:43:16",
    "genres": [
     "Action",
     "Comedy"
@@ -12047,6 +12225,7 @@
    "ani_id": "235",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+   "updated_at": "2026-12-29 06:43:16",
    "genres": [
     "Adventure",
     "Comedy",
@@ -12114,6 +12293,7 @@
    "ani_id": "16498",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg",
+   "updated_at": "2026-12-29 06:43:16",
    "genres": [
     "Action",
     "Drama",
@@ -12190,6 +12370,7 @@
    "ani_id": "111321",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/111321-nnetF1qONAcE.jpg",
+   "updated_at": "2026-12-29 06:43:16",
    "genres": [
     "Action",
     "Adventure",
@@ -12267,6 +12448,7 @@
    "ani_id": "99263",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99263-IwkmdCTsDY1t.jpg",
+   "updated_at": "2026-12-29 06:43:16",
    "genres": [
     "Action",
     "Adventure",
@@ -12342,6 +12524,7 @@
    "ani_id": "149118",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/149118-neeUO11QUL0R.jpg",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Comedy",
@@ -12412,6 +12595,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure",
@@ -12467,6 +12651,7 @@
    "ani_id": "106625",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106625-wab2Mx4NQqPQ.jpg",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Comedy",
     "Drama",
@@ -12536,6 +12721,7 @@
    "ani_id": "187264",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187264-ceCN5zg6MUeo.jpg",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure",
@@ -12601,6 +12787,7 @@
    "ani_id": "185857",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure",
@@ -12664,6 +12851,7 @@
    "ani_id": "156110",
    "source": "Web novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure",
@@ -12728,6 +12916,7 @@
    "ani_id": "181443",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/181443-Euz60QKDzsLs.jpg",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Fantasy",
     "School"
@@ -12794,6 +12983,7 @@
    "ani_id": "146066",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146066-gxjPUB1ofAO4.jpg",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Drama",
     "School"
@@ -12862,6 +13052,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure"
@@ -12915,6 +13106,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure"
@@ -12970,6 +13162,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:17",
    "genres": [
     "Action",
     "Adventure"
@@ -13025,6 +13218,7 @@
    "ani_id": "235",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Adventure",
     "Comedy",
@@ -13092,6 +13286,7 @@
    "ani_id": "140596",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140596-4aOdEfE8FMHj.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Romance",
@@ -13155,6 +13350,7 @@
    "ani_id": "120697",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/120697-EuMfBYXLANeS.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Romance",
@@ -13217,6 +13413,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Adventure",
@@ -13274,6 +13471,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Adventure",
@@ -13332,6 +13530,7 @@
    "ani_id": "177580",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177580-UfD5BjArw5FA.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Drama",
@@ -13404,6 +13603,7 @@
    "ani_id": "21128",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21128-CulsnPASGUoe.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Comedy",
@@ -13468,6 +13668,7 @@
    "ani_id": "20447",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20447-nlgQQzcgWbgw.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Comedy",
@@ -13535,6 +13736,7 @@
    "ani_id": "9969",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/9969-pxE6nSzGGyUB.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Comedy",
@@ -13599,6 +13801,7 @@
    "ani_id": "918",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/918-bljqHE1PFArH.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Comedy",
@@ -13664,6 +13867,7 @@
    "ani_id": "153800",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153800-bgkLxE9SHmUi.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Action",
     "Comedy"
@@ -13733,6 +13937,7 @@
    "ani_id": "109261",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109261-UfxQjnmmfAOp.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Drama",
@@ -13802,6 +14007,7 @@
    "ani_id": "103572",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/103572-qRtBguYOOR2j.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Drama",
@@ -13862,6 +14068,7 @@
    "ani_id": "181444",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/181444-SBhwJNPxjHrr.jpg",
+   "updated_at": "2026-12-29 06:43:18",
    "genres": [
     "Comedy",
     "Drama",
@@ -13927,6 +14134,7 @@
    "ani_id": "116589",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116589-SqwYWzaZCdD5.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Drama",
@@ -13987,6 +14195,7 @@
    "ani_id": "166104",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166104-X3TaqBBUR5Ul.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Drama",
@@ -14049,6 +14258,7 @@
    "ani_id": "141208",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/141208-06bpzVXG9vqO.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Drama",
@@ -14111,6 +14321,7 @@
    "ani_id": "116267",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116267-xQRslGT0tMTS.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Drama",
@@ -14173,6 +14384,7 @@
    "ani_id": "173694",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173694-zkZHpXUKouoC.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14240,6 +14452,7 @@
    "ani_id": "187663",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187663-ubpI6OALoAIR.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14315,6 +14528,7 @@
    "ani_id": "156092",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156092-XJ6CHMZpJ7YX.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Fantasy",
@@ -14385,6 +14599,7 @@
    "ani_id": "18115",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/18115-Yj8RSfYwuWhp.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14447,6 +14662,7 @@
    "ani_id": "14513",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/14513-DDBxCumOyPIa.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14510,6 +14726,7 @@
    "ani_id": "128893",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/128893-pAA7PjY8l7dy.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14571,6 +14788,7 @@
    "ani_id": "161964",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/161964-a3MIPlFGpwbo.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Comedy",
@@ -14635,6 +14853,7 @@
    "ani_id": "130298",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/130298-9yxFlFvKMwRk.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Comedy",
@@ -14699,6 +14918,7 @@
    "ani_id": "142984",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142984-RwLgGjgBrCsF.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Romance",
@@ -14757,6 +14977,7 @@
    "ani_id": "133965",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133965-spTi0WE7jR0r.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Romance",
@@ -14819,6 +15040,7 @@
    "ani_id": "2904",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2904-X71fcvE83n3s.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Drama",
@@ -14887,6 +15109,7 @@
    "ani_id": "106479",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106479-G1rExJ4m8Be3.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -14957,6 +15180,7 @@
    "ani_id": "120377",
    "source": "Video game",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/120377-c15oLS8CA31s.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Sci-Fi"
@@ -15017,6 +15241,7 @@
    "ani_id": "20613",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20613-CoEQF4qKiWDX.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Action",
     "Adventure",
@@ -15084,6 +15309,7 @@
    "ani_id": "98202",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98202-JlZYSjYB8pux.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Romance",
@@ -15148,6 +15374,7 @@
    "ani_id": "166216",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166216-mmAL8hAH8Ttc.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Romance",
@@ -15214,6 +15441,7 @@
    "ani_id": "153152",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153152-rBoe4ue4EjzI.jpg",
+   "updated_at": "2026-12-29 06:43:19",
    "genres": [
     "Comedy",
     "Romance",
@@ -15282,6 +15510,7 @@
    "ani_id": "20850",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20850-YjtRXQkNl0xz.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Fantasy",
@@ -15352,6 +15581,7 @@
    "ani_id": "182814",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182814-EdVCOqd78Thb.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Mystery",
     "Romance",
@@ -15417,6 +15647,7 @@
    "ani_id": "20661",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20661-JwMKrCzeSTZ7.png",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Drama",
@@ -15482,6 +15713,7 @@
    "ani_id": "127366",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Adventure",
@@ -15543,6 +15775,7 @@
    "ani_id": "116242",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116242-eksIN3Djcwy5.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Adventure",
@@ -15611,6 +15844,7 @@
    "ani_id": "136428",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136428-DQsdr424O4qj.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Comedy",
@@ -15682,6 +15916,7 @@
    "ani_id": "21709",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21709-5AqBq4m5bE7S.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Comedy",
     "Drama",
@@ -15753,6 +15988,7 @@
    "ani_id": "116006",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116006-e7ZL1RJnabp1.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Action",
     "Fantasy"
@@ -15815,6 +16051,7 @@
    "ani_id": "186161",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186161-KYfFUJEVLB1W.jpg",
+   "updated_at": "2026-12-29 06:43:20",
    "genres": [
     "Fantasy",
     "Romance"
@@ -15883,6 +16120,7 @@
    "ani_id": "170577",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170577-vhMpMZGyxdFg.jpg",
+   "updated_at": "2026-12-29 06:43:21",
    "genres": [
     "Adventure",
     "Comedy",
@@ -15948,6 +16186,7 @@
    "ani_id": "20605",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20605-RCJ7M71zLmrh.jpg",
+   "updated_at": "2026-12-29 06:43:21",
    "genres": [
     "Action",
     "Fantasy",
@@ -16018,6 +16257,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:21",
    "genres": [
     "Action",
     "Adventure",
@@ -16087,6 +16327,7 @@
    "ani_id": "143327",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/143327-9oKdfizmBzC7.jpg",
+   "updated_at": "2026-12-29 06:43:21",
    "genres": [
     "Drama",
     "Sports"
@@ -16153,6 +16394,7 @@
    "ani_id": "133844",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133844-uIaUmh5aJX3M.jpg",
+   "updated_at": "2026-12-29 06:43:21",
    "genres": [
     "Action",
     "Adventure",
@@ -16217,6 +16459,7 @@
    "ani_id": "159831",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159831-FWfdyqpxhLli.jpg",
+   "updated_at": "2026-12-29 06:43:22",
    "genres": [
     "Action",
     "Comedy",
@@ -16286,6 +16529,7 @@
    "ani_id": "193968",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/193968-o6WaB851sYMt.jpg",
+   "updated_at": "2026-12-29 06:43:22",
    "genres": [
     "Romance"
    ],
@@ -16356,6 +16600,7 @@
    "ani_id": "178025",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178025-WvcXi1J2SGRa.jpg",
+   "updated_at": "2026-12-29 06:43:22",
    "genres": [
     "Action",
     "Fantasy"
@@ -16428,6 +16673,7 @@
    "ani_id": "179992",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179992-ioBTPOAqH4ld.jpg",
+   "updated_at": "2026-12-29 06:43:22",
    "genres": [
     "Comedy",
     "Romance"
@@ -16499,6 +16745,7 @@
    "ani_id": "235",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+   "updated_at": "2026-12-29 06:43:22",
    "genres": [
     "Adventure",
     "Comedy",
@@ -16566,6 +16813,7 @@
    "ani_id": "180523",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180523-ddHpvzlj9RlP.jpg",
+   "updated_at": "2026-12-29 06:43:23",
    "genres": [
     "Action",
     "Adventure",
@@ -16638,6 +16886,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:23",
    "genres": [
     "Action",
     "Adventure",
@@ -16711,6 +16960,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:23",
    "genres": [
     "Action",
     "Adventure",
@@ -16780,6 +17030,7 @@
    "ani_id": "20665",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20665-j4kSsfhfkM24.jpg",
+   "updated_at": "2026-12-29 06:43:23",
    "genres": [
     "Drama",
     "Romance",
@@ -16853,6 +17104,7 @@
    "ani_id": "155907",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155907-UhtFRUPBu4cB.jpg",
+   "updated_at": "2026-12-29 06:43:24",
    "genres": [
     "Action",
     "Comedy"
@@ -16924,6 +17176,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:24",
    "genres": [
     "Action",
     "Adventure",
@@ -16981,6 +17234,7 @@
    "ani_id": "186794",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186794-4XQdl7f4yVPR.jpg",
+   "updated_at": "2026-12-29 06:43:24",
    "genres": [
     "Action",
     "Adventure",
@@ -17058,6 +17312,7 @@
    "ani_id": "1535",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1535.jpg",
+   "updated_at": "2026-12-29 06:43:24",
    "genres": [
     "Crime",
     "Drama",
@@ -17130,6 +17385,7 @@
    "ani_id": "185731",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185731-LUMIdwsqtTrX.jpg",
+   "updated_at": "2026-12-29 06:43:24",
    "genres": [
     "Action",
     "Comedy",
@@ -17198,6 +17454,7 @@
    "ani_id": "181447",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/181447-t1JZ4Yy2kv94.jpg",
+   "updated_at": "2026-12-29 06:43:25",
    "genres": [
     "Action",
     "Comedy",
@@ -17266,6 +17523,7 @@
    "ani_id": "104391",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104391-71TskFyKltUg.jpg",
+   "updated_at": "2026-12-29 06:43:25",
    "genres": [
     "Comedy"
    ],
@@ -17332,6 +17590,7 @@
    "ani_id": "21",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Adventure",
@@ -17407,6 +17666,7 @@
    "ani_id": "100977",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n100977-IztHpiaTckCh.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Comedy",
@@ -17472,6 +17732,7 @@
    "ani_id": "185801",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185801-EUK8KGoXod3q.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Adventure",
@@ -17540,6 +17801,7 @@
    "ani_id": "157295",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/157295-9gftzCCsAQ4i.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Comedy",
     "Romance",
@@ -17613,6 +17875,7 @@
    "ani_id": "166710",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166710-ZRHB6rjcc089.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Fantasy",
@@ -17678,6 +17941,7 @@
    "ani_id": "108040",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108040-juy2tqQNhiMe.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Adventure",
@@ -17742,6 +18006,7 @@
    "ani_id": "97668",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97668-8Yo3iH2fxbKR.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Comedy"
@@ -17817,6 +18082,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:26",
    "genres": [
     "Action",
     "Adventure",
@@ -17883,6 +18149,7 @@
    "ani_id": "142193",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142193-3WgRXoxGfTAl.jpg",
+   "updated_at": "2026-12-29 06:43:27",
    "genres": [
     "Action",
     "Adventure",
@@ -17953,6 +18220,7 @@
    "ani_id": "156891",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156891-VdUOlIqn48TE.jpg",
+   "updated_at": "2026-12-29 06:43:27",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -18027,6 +18295,7 @@
    "ani_id": "101024",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101024-82Kchjp8zFCt.jpg",
+   "updated_at": "2026-12-29 06:43:27",
    "genres": [
     "Action",
     "Adventure",
@@ -18093,6 +18362,7 @@
    "ani_id": "114043",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114043-5RRtoLPrzQ0P.jpg",
+   "updated_at": "2026-12-29 06:43:27",
    "genres": [
     "Comedy",
     "Ecchi"
@@ -18158,6 +18428,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Action",
     "Adventure",
@@ -18224,6 +18495,7 @@
    "ani_id": "21049",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21049-PeKXMMYru3Xl.png",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Drama",
     "Romance"
@@ -18293,6 +18565,7 @@
    "ani_id": "109963",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109963-hB2vzg1LhxkB.jpg",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Comedy",
     "Ecchi"
@@ -18355,6 +18628,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Comedy",
     "Drama",
@@ -18410,6 +18684,7 @@
    "ani_id": "146493",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146493-V7hmee4h79hd.jpg",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Action",
     "Fantasy"
@@ -18477,6 +18752,7 @@
    "ani_id": "99255",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99255-FcvNIg6FLK4o.jpg",
+   "updated_at": "2026-12-29 06:43:28",
    "genres": [
     "Comedy",
     "Ecchi"
@@ -18540,6 +18816,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Adventure",
@@ -18595,6 +18872,7 @@
    "ani_id": "185736",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185736-Ick7OABzBWoi.jpg",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Comedy"
@@ -18667,6 +18945,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Adventure",
@@ -18724,6 +19003,7 @@
    "ani_id": "144553",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/144553-V8iUimFSq5mO.jpg",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Adventure",
@@ -18794,6 +19074,7 @@
    "ani_id": "148116",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/148116-HItAlSndWsuL.jpg",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Fantasy"
@@ -18864,6 +19145,7 @@
    "ani_id": "198188",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198188-rIqUa8loin9T.jpg",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Comedy",
@@ -18948,6 +19230,7 @@
    "ani_id": "177476",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177476-7hFgVbx9dD00.jpg",
+   "updated_at": "2026-12-29 06:43:29",
    "genres": [
     "Action",
     "Adventure",
@@ -19015,6 +19298,7 @@
    "ani_id": "235",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/235-MTmiz0uB0fMd.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Adventure",
     "Comedy",
@@ -19082,6 +19366,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Action",
     "Adventure",
@@ -19155,6 +19440,7 @@
    "ani_id": "21857",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21857-k7r362xG7420.png",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Comedy",
     "Romance",
@@ -19225,6 +19511,7 @@
    "ani_id": "169417",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169417-NaD0wR83gTbm.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Action",
     "Adventure",
@@ -19301,6 +19588,7 @@
    "ani_id": "146953",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146953-0nvhTps3NY4F.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Comedy",
     "Romance",
@@ -19372,6 +19660,7 @@
    "ani_id": "1575",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1575.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Action",
     "Drama"
@@ -19444,6 +19733,7 @@
    "ani_id": "177689",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177689-hbCQDYraujAG.jpg",
+   "updated_at": "2026-12-29 06:43:30",
    "genres": [
     "Horror",
     "Mystery",
@@ -19510,6 +19800,7 @@
    "ani_id": "178090",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178090-EgKftuHoDJB7.jpg",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Action",
     "Adventure",
@@ -19580,6 +19871,7 @@
    "ani_id": "139518",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139518-OxLRGjPm9Tms.jpg",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Action",
     "Adventure",
@@ -19660,6 +19952,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Comedy",
     "Drama",
@@ -19715,6 +20008,7 @@
    "ani_id": "21518",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21518-kKwYXPaFO9JL.jpg",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Comedy",
     "Ecchi"
@@ -19782,6 +20076,7 @@
    "ani_id": "139274",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139274-UPB510uuZxnL.jpg",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Action",
     "Adventure",
@@ -19850,6 +20145,7 @@
    "ani_id": "5507",
    "source": "Game",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n5507-yflTeO77rItG.jpg",
+   "updated_at": "2026-12-29 06:43:31",
    "genres": [
     "Action",
     "Romance"
@@ -19911,6 +20207,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Action",
     "Adventure",
@@ -19984,6 +20281,7 @@
    "ani_id": "20923",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20923-9tFdZ5hIrRiF.png",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Comedy",
     "Ecchi"
@@ -20053,6 +20351,7 @@
    "ani_id": "145545",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/145545-XeHhS7dJJLlj.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Drama",
     "School"
@@ -20122,6 +20421,7 @@
    "ani_id": "138459",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/138459-51T2a4Ka5zWX.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Comedy",
     "Drama"
@@ -20194,6 +20494,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Action",
     "Sci-Fi",
@@ -20249,6 +20550,7 @@
    "ani_id": "185407",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185407-WOKgyadY4Pr1.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Drama",
     "Sci-Fi"
@@ -20306,6 +20608,7 @@
    "ani_id": "179828",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179828-0AXi8W5ZjKl6.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Comedy",
     "Romance",
@@ -20372,6 +20675,7 @@
    "ani_id": "144092",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/144092-EMQdMWbZ94Sl.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Adventure",
     "Comedy",
@@ -20438,6 +20742,7 @@
    "ani_id": "139303",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139303-MmM5XeseVmz2.jpg",
+   "updated_at": "2026-12-29 06:43:32",
    "genres": [
     "Action",
     "Drama",
@@ -20507,6 +20812,7 @@
    "ani_id": "170892",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170892-z7o6PfBtqNtq.jpg",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -20577,6 +20883,7 @@
    "ani_id": "154768",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154768-EuZd63IcqsVq.jpg",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Comedy",
     "Romance"
@@ -20643,6 +20950,7 @@
    "ani_id": "155838",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Action",
     "Adventure",
@@ -20714,6 +21022,7 @@
    "ani_id": "169440",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Comedy",
     "Fantasy"
@@ -20780,6 +21089,7 @@
    "ani_id": "128828",
    "source": "Game",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/128828-XBeHkBCUrMPc.jpg",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Action",
     "Drama",
@@ -20845,6 +21155,7 @@
    "ani_id": "179344",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179344-YMB1VbnqclMb.jpg",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Comedy",
     "Romance"
@@ -20907,6 +21218,7 @@
    "ani_id": "98093",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Action",
     "Adventure",
@@ -20973,6 +21285,7 @@
    "ani_id": "98092",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:33",
    "genres": [
     "Action",
     "Adventure",
@@ -21038,6 +21351,7 @@
    "ani_id": "137667",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137667-AhUoT3NFgbif.jpg",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Action",
     "Fantasy",
@@ -21100,6 +21414,7 @@
    "ani_id": "180812",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180812-K1tCXSQnS8mG.jpg",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Action",
     "Adventure",
@@ -21171,6 +21486,7 @@
    "ani_id": "178754",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178754-pzQw3EJ0DYO9.jpg",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Action",
     "Comedy",
@@ -21235,6 +21551,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Action",
     "Adventure",
@@ -21308,6 +21625,7 @@
    "ani_id": "141775",
    "source": "Original",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Sports"
    ],
@@ -21377,6 +21695,7 @@
    "ani_id": "104115",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104115-hTIuAGYjjAL4.jpg",
+   "updated_at": "2026-12-29 06:43:34",
    "genres": [
     "Comedy",
     "School",
@@ -21438,6 +21757,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:35",
    "genres": [
     "Action",
     "Adventure",
@@ -21504,6 +21824,7 @@
    "ani_id": "101474",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101474-n35NKyt9APDw.jpg",
+   "updated_at": "2026-12-29 06:43:35",
    "genres": [
     "Action",
     "Adventure",
@@ -21566,6 +21887,7 @@
    "ani_id": "177709",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177709-yeZ7ciQULJRx.jpg",
+   "updated_at": "2026-12-29 06:43:35",
    "genres": [
     "Action",
     "Comedy"
@@ -21625,6 +21947,7 @@
    "ani_id": "184574",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184574-sPCVBO2NGfMp.jpg",
+   "updated_at": "2026-12-29 06:43:35",
    "genres": [
     "Action",
     "Comedy",
@@ -21693,6 +22016,7 @@
    "ani_id": "13599",
    "source": "Visual novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/13599-0911MR13Gwo8.jpg",
+   "updated_at": "2026-12-29 06:43:35",
    "genres": [
     "Drama",
     "Mystery",
@@ -21759,6 +22083,7 @@
    "ani_id": "104252",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104252-qeVvmiAPExqQ.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Adventure",
@@ -21823,6 +22148,7 @@
    "ani_id": "185660",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185660-NdXFgzcYmcDz.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Comedy",
@@ -21892,6 +22218,7 @@
    "ani_id": "185544",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185544-fNbEUlF84hFb.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Adventure",
     "Comedy",
@@ -21961,6 +22288,7 @@
    "ani_id": "178869",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178869-ZFn0hKphaLtk.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Fantasy"
@@ -22028,6 +22356,7 @@
    "ani_id": "142598",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142598-mNFZbRUAxgFV.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Fantasy",
@@ -22096,6 +22425,7 @@
    "ani_id": "98437",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98437-yZXtJz59UMAo.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Adventure",
@@ -22159,6 +22489,7 @@
    "ani_id": "21056",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21056-QaHHmTJ7qpJh.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Mystery",
@@ -22220,6 +22551,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Adventure",
@@ -22275,6 +22607,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Adventure",
@@ -22330,6 +22663,7 @@
    "ani_id": "178548",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178548-dKtmhvOKdr6t.jpg",
+   "updated_at": "2026-12-29 06:43:36",
    "genres": [
     "Action",
     "Adventure",
@@ -22399,6 +22733,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:37",
    "genres": [
     "Action",
     "Adventure",
@@ -22468,6 +22803,7 @@
    "ani_id": "136430",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136430-ktoFZnyubhHg.jpg",
+   "updated_at": "2026-12-29 06:43:37",
    "genres": [
     "Action",
     "Adventure",
@@ -22530,6 +22866,7 @@
    "ani_id": "101348",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101348-pivKKffCAwAY.jpg",
+   "updated_at": "2026-12-29 06:43:37",
    "genres": [
     "Action",
     "Adventure",
@@ -22595,6 +22932,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:37",
    "genres": [
     "Action",
     "Adventure",
@@ -22668,6 +23006,7 @@
    "ani_id": "20832",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20832-NswCiSYMoI2k.jpg",
+   "updated_at": "2026-12-29 06:43:37",
    "genres": [
     "Action",
     "Adventure",
@@ -22731,6 +23070,7 @@
    "ani_id": "148048",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/148048-jQwe5pymB5Z1.jpg",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Comedy",
@@ -22799,6 +23139,7 @@
    "ani_id": "146234",
    "source": "Other",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Comedy",
     "Fantasy"
@@ -22863,6 +23204,7 @@
    "ani_id": "116566",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116566-XwsHAwTxbXmC.jpg",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Sci-Fi"
@@ -22924,6 +23266,7 @@
    "ani_id": "108522",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Drama"
@@ -22985,6 +23328,7 @@
    "ani_id": "97888",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97888-0GMFaK3scX5B.jpg",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Drama"
@@ -23042,6 +23386,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Adventure",
@@ -23111,6 +23456,7 @@
    "ani_id": "129201",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/129201-eeCsKFrCSQPS.jpg",
+   "updated_at": "2026-12-29 06:43:38",
    "genres": [
     "Action",
     "Mystery",
@@ -23180,6 +23526,7 @@
    "ani_id": "163139",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163139-UWM3qDG5cRa6.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23248,6 +23595,7 @@
    "ani_id": "141852",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/141852-JaQdFfKAEqfB.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23312,6 +23660,7 @@
    "ani_id": "156415",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156415-9pgnWbRE3ERY.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23377,6 +23726,7 @@
    "ani_id": "143337",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/143337-YrezCjQJLnRO.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -23448,6 +23798,7 @@
    "ani_id": "176301",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176301-GkuTF1YTT6b2.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Comedy",
     "Drama",
@@ -23520,6 +23871,7 @@
    "ani_id": "176702",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23585,6 +23937,7 @@
    "ani_id": "126357",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/126357-y5i295lsQuaP.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23649,6 +24002,7 @@
    "ani_id": "114121",
    "source": "Web novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114121-7PQrZv4Hsmyh.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Action",
     "Adventure",
@@ -23713,6 +24067,7 @@
    "ani_id": "153360",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153360-dWeHfkC0eOYy.jpg",
+   "updated_at": "2026-12-29 06:43:39",
    "genres": [
     "Comedy",
     "Fantasy"
@@ -23786,6 +24141,7 @@
    "ani_id": "132405",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/132405-LnPQaqaksEpN.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Comedy",
     "Romance"
@@ -23853,6 +24209,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Action",
     "Adventure",
@@ -23922,6 +24279,7 @@
    "ani_id": "112608",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/112608-MGv0rMEhEWq5.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -23995,6 +24353,7 @@
    "ani_id": "179054",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179054-h88Gux77VioM.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Action",
     "Mystery",
@@ -24063,6 +24422,7 @@
    "ani_id": "182060",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182060-DyuMHCaX6Sjw.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -24133,6 +24493,7 @@
    "ani_id": "178680",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178680-9HupCDo647QU.jpg",
+   "updated_at": "2026-12-29 06:43:40",
    "genres": [
     "Action",
     "Comedy"
@@ -24199,6 +24560,7 @@
    "ani_id": "174802",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174802-Fuvjhv3vKyOR.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Comedy",
     "Romance",
@@ -24267,6 +24629,7 @@
    "ani_id": "133844",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133844-uIaUmh5aJX3M.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Action",
     "Adventure",
@@ -24331,6 +24694,7 @@
    "ani_id": "178701",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178701-va8XkChh60u9.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Adventure",
     "Drama",
@@ -24394,6 +24758,7 @@
    "ani_id": "184279",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184279-MiADtn9N8rI3.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Comedy",
     "Sports"
@@ -24461,6 +24826,7 @@
    "ani_id": "166610",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166610-2gA4Vv20MVhv.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Action",
     "Comedy",
@@ -24530,6 +24896,7 @@
    "ani_id": "151801",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151801-zBFaJMIJFWfS.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Action",
     "Comedy",
@@ -24599,6 +24966,7 @@
    "ani_id": "158539",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158539-AwiiTctkhVj2.jpg",
+   "updated_at": "2026-12-29 06:43:41",
    "genres": [
     "Action",
     "Drama",
@@ -24659,6 +25027,7 @@
    "ani_id": "139630",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139630-XLc90c6CJjZv.jpg",
+   "updated_at": "2026-12-29 06:43:42",
    "genres": [
     "Action",
     "Adventure",
@@ -24727,6 +25096,7 @@
    "ani_id": "181078",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:42",
    "genres": [
     "Action",
     "Adventure",
@@ -24791,6 +25161,7 @@
    "ani_id": "185213",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185213-btMTsXAx2y0A.jpg",
+   "updated_at": "2026-12-29 06:43:42",
    "genres": [
     "Action",
     "Adventure",
@@ -24860,6 +25231,7 @@
    "ani_id": "20474",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20474-peBLuUVAzNC3.jpg",
+   "updated_at": "2026-12-29 06:43:42",
    "genres": [
     "Action",
     "Adventure",
@@ -24925,6 +25297,7 @@
    "ani_id": "170695",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170695-hwXquaJVRRbx.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Action",
     "Adventure",
@@ -24997,6 +25370,7 @@
    "ani_id": "117193",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/117193-37OySoeOMN0z.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Action",
     "Adventure",
@@ -25070,6 +25444,7 @@
    "ani_id": "21698",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21698-jVFRIHAENS5B.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Comedy",
     "Drama",
@@ -25141,6 +25516,7 @@
    "ani_id": "131518",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131518-uENBDjWnMHmN.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Adventure",
     "Comedy",
@@ -25207,6 +25583,7 @@
    "ani_id": "183133",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/183133-yGgdKRUyCMMv.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Action",
     "Adventure",
@@ -25273,6 +25650,7 @@
    "ani_id": "801",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/801-EtANUNZWAhbH.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Action",
     "Mystery",
@@ -25346,6 +25724,7 @@
    "ani_id": "124153",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/124153-tEEm1Zaoqa58.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Sports"
    ],
@@ -25408,6 +25787,7 @@
    "ani_id": "142876",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142876-4vxyOR19TI7i.jpg",
+   "updated_at": "2026-12-29 06:43:43",
    "genres": [
     "Adventure",
     "Comedy",
@@ -25473,6 +25853,7 @@
    "ani_id": "104276",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104276-PQO1pcNzzWT0.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Action",
     "Adventure",
@@ -25543,6 +25924,7 @@
    "ani_id": "467",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/467-n0kTT3ecHMrG.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Action",
     "Mystery",
@@ -25619,6 +26001,7 @@
    "ani_id": "8687",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/8687-aa3QbJjGfy3B.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Comedy",
     "Drama",
@@ -25683,6 +26066,7 @@
    "ani_id": "101165",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101165-bXPZrNiQGPHd.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Action",
     "Adventure",
@@ -25752,6 +26136,7 @@
    "ani_id": "149326",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/149326-ZVBCbNgFKHFN.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Comedy",
     "Romance"
@@ -25818,6 +26203,7 @@
    "ani_id": "148465",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/148465-BHAQJr9zZPO4.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -25889,6 +26275,7 @@
    "ani_id": "98659",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98659-u46B5RCNl9il.jpg",
+   "updated_at": "2026-12-29 06:43:44",
    "genres": [
     "Drama",
     "School"
@@ -25959,6 +26346,7 @@
    "ani_id": "100166",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100166-k7RXwN5vZg0r.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Action",
     "Adventure",
@@ -26025,6 +26413,7 @@
    "ani_id": "150077",
    "source": "Mixed media",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/150077-9A7Pllt4B5WZ.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Drama",
     "Sci-Fi"
@@ -26092,6 +26481,7 @@
    "ani_id": "21856",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21856-wtSHgeHFmzdG.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Action",
     "Adventure",
@@ -26160,6 +26550,7 @@
    "ani_id": "21459",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21459-yeVkolGKdGUV.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Action",
     "Adventure",
@@ -26227,6 +26618,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Comedy",
     "Sci-Fi"
@@ -26280,6 +26672,7 @@
    "ani_id": "21507",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21507-Qx8bGsLXUgLo.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Action",
     "Comedy",
@@ -26348,6 +26741,7 @@
    "ani_id": "101921",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101921-GgvvFhlNhzlF.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Comedy",
     "Romance",
@@ -26415,6 +26809,7 @@
    "ani_id": "176496",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176496-5oY4k2NRqlYs.jpg",
+   "updated_at": "2026-12-29 06:43:45",
    "genres": [
     "Action",
     "Adventure",
@@ -26484,6 +26879,7 @@
    "ani_id": "14719",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/14719-m7Hv2AxcNNjM.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Action",
     "Adventure",
@@ -26552,6 +26948,7 @@
    "ani_id": "101474",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101474-n35NKyt9APDw.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Action",
     "Adventure",
@@ -26613,6 +27010,7 @@
    "ani_id": "21355",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21355-f9SjOfEJMk5P.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Action",
     "Adventure",
@@ -26687,6 +27085,7 @@
    "ani_id": "21087",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21087-sHb9zUZFsHe1.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Action",
     "Comedy"
@@ -26758,6 +27157,7 @@
    "ani_id": "169441",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169441-mtBavBBCN7uR.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Drama",
     "Fantasy",
@@ -26822,6 +27222,7 @@
    "ani_id": "98437",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98437-yZXtJz59UMAo.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Action",
     "Adventure",
@@ -26885,6 +27286,7 @@
    "ani_id": "169315",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169315-j9dzBgcmRrWJ.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Drama"
    ],
@@ -26950,6 +27352,7 @@
    "ani_id": "176642",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176642-JHVfcE7sJi5l.jpg",
+   "updated_at": "2026-12-29 06:43:46",
    "genres": [
     "Comedy",
     "Drama",
@@ -27015,6 +27418,7 @@
    "ani_id": "163134",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163134-CqaXjXVivwJ5.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Drama",
@@ -27085,6 +27489,7 @@
    "ani_id": "18397",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/18397-rG4Vpg67Kr0j.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Drama",
@@ -27153,6 +27558,7 @@
    "ani_id": "176508",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176508-8AtMjgNkPsFl.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Adventure",
@@ -27224,6 +27630,7 @@
    "ani_id": "180052",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180052-nVZe4DvOdGHb.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Adventure",
@@ -27294,6 +27701,7 @@
    "ani_id": "175019",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/175019-D36g2OEKdAnU.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Adventure",
@@ -27364,6 +27772,7 @@
    "ani_id": "20832",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20832-NswCiSYMoI2k.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Adventure",
@@ -27430,6 +27839,7 @@
    "ani_id": "164172",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/164172-ceuofxXerReI.jpg",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Comedy",
     "Harem",
@@ -27500,6 +27910,7 @@
    "ani_id": "178434",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:47",
    "genres": [
     "Action",
     "Adventure",
@@ -27570,6 +27981,7 @@
    "ani_id": "178462",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178462-Ez3ZwJx9szLY.jpg",
+   "updated_at": "2026-12-29 06:43:48",
    "genres": [
     "Comedy",
     "Romance"
@@ -27637,6 +28049,7 @@
    "ani_id": "110277",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/110277-iuGn6F5bK1U1.jpg",
+   "updated_at": "2026-12-29 06:43:48",
    "genres": [
     "Action",
     "Drama",
@@ -27711,6 +28124,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:48",
    "genres": [
     "Action",
     "Adventure",
@@ -27778,6 +28192,7 @@
    "ani_id": "171637",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:48",
    "genres": [
     "Action",
     "Romance",
@@ -27845,6 +28260,7 @@
    "ani_id": "177506",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177506-LOunaLIruTgy.jpg",
+   "updated_at": "2026-12-29 06:43:48",
    "genres": [
     "Action",
     "Adventure",
@@ -27915,6 +28331,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Action",
     "Adventure",
@@ -27970,6 +28387,7 @@
    "ani_id": "179297",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Fantasy",
     "Isekai"
@@ -28041,6 +28459,7 @@
    "ani_id": "139095",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139095-Y5aSDeQfZkZF.jpg",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Action",
     "Adventure",
@@ -28101,6 +28520,7 @@
    "ani_id": "170938",
    "source": "4-koma manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170938-JXkhQeJvTnp1.jpg",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Comedy",
     "Romance"
@@ -28169,6 +28589,7 @@
    "ani_id": "176273",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176273-PVCbQQvFiu5O.jpg",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Comedy",
     "Romance"
@@ -28235,6 +28656,7 @@
    "ani_id": "170083",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170083-SYCCWWlq3hqF.jpg",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Action",
     "Adventure",
@@ -28299,6 +28721,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:49",
    "genres": [
     "Action",
     "Adventure",
@@ -28366,6 +28789,7 @@
    "ani_id": "114236",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114236-6nbw38bHeXYQ.jpg",
+   "updated_at": "2026-12-29 06:43:50",
    "genres": [
     "Action",
     "Fantasy",
@@ -28434,6 +28858,7 @@
    "ani_id": "105310",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105310-ygGL9yweZM2Q.jpg",
+   "updated_at": "2026-12-29 06:43:50",
    "genres": [
     "Action",
     "Fantasy",
@@ -28502,6 +28927,7 @@
    "ani_id": "21",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+   "updated_at": "2026-12-29 06:43:50",
    "genres": [
     "Action",
     "Adventure",
@@ -28579,6 +29005,7 @@
    "ani_id": "116006",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/116006-e7ZL1RJnabp1.jpg",
+   "updated_at": "2026-12-29 06:43:50",
    "genres": [
     "Action",
     "Fantasy"
@@ -28640,6 +29067,7 @@
    "ani_id": "99423",
    "source": "Original",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99423-OQfem628gdxD.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Action",
     "Adventure",
@@ -28711,6 +29139,7 @@
    "ani_id": "11061",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Action",
     "Adventure",
@@ -28777,6 +29206,7 @@
    "ani_id": "99147",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99147-HACsFVrynFf5.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Action",
     "Drama",
@@ -28844,6 +29274,7 @@
    "ani_id": "164702",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/164702-WbVDTm2MFHaL.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Action",
     "Adventure",
@@ -28919,6 +29350,7 @@
    "ani_id": "142074",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142074-X972q2Mdi8y0.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Action",
     "Fantasy",
@@ -28992,6 +29424,7 @@
    "ani_id": "151847",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151847-S1pTlfRY2DqB.jpg",
+   "updated_at": "2026-12-29 06:43:51",
    "genres": [
     "Romance",
     "Drama",
@@ -29064,6 +29497,7 @@
    "ani_id": "134732",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/134732-yNshcZ5co1Lp.jpg",
+   "updated_at": "2026-12-29 06:43:52",
    "genres": [
     "Comedy",
     "Drama",
@@ -29126,6 +29560,7 @@
    "ani_id": "20958",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20958-Y7eQdz9VENBD.jpg",
+   "updated_at": "2026-12-29 06:43:52",
    "genres": [
     "Action",
     "Drama",
@@ -29194,6 +29629,7 @@
    "ani_id": "6702",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+   "updated_at": "2026-12-29 06:43:52",
    "genres": [
     "Action",
     "Adventure",
@@ -29263,6 +29699,7 @@
    "ani_id": "108632",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108632-yeLbrgPN4Oni.jpg",
+   "updated_at": "2026-12-29 06:43:52",
    "genres": [
     "Action",
     "Adventure",
@@ -29333,6 +29770,7 @@
    "ani_id": "153406",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153406-wP0TEqBVxY0V.jpg",
+   "updated_at": "2026-12-29 06:43:52",
    "genres": [
     "Action",
     "Adventure",
@@ -29401,6 +29839,7 @@
    "ani_id": "163146",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163146-HIz04v1Or7He.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Drama",
@@ -29471,6 +29910,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Adventure",
@@ -29530,6 +29970,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Adventure",
@@ -29589,6 +30030,7 @@
    "ani_id": "156039",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156039-oGyVXfVsG8GM.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Adventure",
@@ -29663,6 +30105,7 @@
    "ani_id": "168139",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/168139-xCucCM1ufIU1.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -29731,6 +30174,7 @@
    "ani_id": "172190",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172190-xtxZrIvVMauR.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Comedy",
     "Romance"
@@ -29799,6 +30243,7 @@
    "ani_id": "165790",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/165790-Ght1ChketFbS.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Drama",
     "Romance"
@@ -29866,6 +30311,7 @@
    "ani_id": "176053",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176053-Uf7jgG800Pe3.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Adventure",
@@ -29938,6 +30384,7 @@
    "ani_id": "156131",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -30010,6 +30457,7 @@
    "ani_id": "171018",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171018-SpwPNAduszXl.jpg",
+   "updated_at": "2026-12-29 06:43:53",
    "genres": [
     "Action",
     "Comedy",
@@ -30079,6 +30527,7 @@
    "ani_id": "168500",
    "source": "Web manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Action",
     "Adventure",
@@ -30158,6 +30607,7 @@
    "ani_id": "16498",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Action",
     "Drama",
@@ -30232,6 +30682,7 @@
    "ani_id": "129898",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/129898-Qp41lxD3wU9e.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Action",
     "Drama",
@@ -30308,6 +30759,7 @@
    "ani_id": "178533",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178533-LrfKdOUWOLyS.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Action",
     "Comedy",
@@ -30376,6 +30828,7 @@
    "ani_id": "107693",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/107693-h0syT88giDiw.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Adventure",
     "Comedy",
@@ -30439,6 +30892,7 @@
    "ani_id": "157198",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/157198-r9fj9TCgURuu.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Action",
     "Fantasy",
@@ -30513,6 +30967,7 @@
    "ani_id": "171038",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171038-7KAZ6U4nTM8i.jpg",
+   "updated_at": "2026-12-29 06:43:54",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -30584,6 +31039,7 @@
    "ani_id": "120120",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/120120-UDYgoHA69peT.jpg",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Action",
     "Drama",
@@ -30653,6 +31109,7 @@
    "ani_id": "147103",
    "source": "Novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/147103-MwFq1R7jphZT.jpg",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Drama",
     "Fantasy",
@@ -30721,6 +31178,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Action",
     "Adventure",
@@ -30780,6 +31238,7 @@
    "ani_id": "156822",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156822-y0wPQIl3AHDA.jpg",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Action",
     "Adventure",
@@ -30857,6 +31316,7 @@
    "ani_id": "152184",
    "source": "Web manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Comedy",
     "Drama",
@@ -30923,6 +31383,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:55",
    "genres": [
     "Adventure",
     "Sci-Fi"
@@ -30976,6 +31437,7 @@
    "ani_id": "20594",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20594-BZOLwqidcS1G.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31044,6 +31506,7 @@
    "ani_id": "146065",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146065-33RDijfuxLLk.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31117,6 +31580,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31189,6 +31653,7 @@
    "ani_id": "174576",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174576-6stJnscy5rCi.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31262,6 +31727,7 @@
    "ani_id": "223",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/223-vyRuUBBYfcUb.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31332,6 +31798,7 @@
    "ani_id": "171457",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171457-VBH6gmvCKHwV.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Comedy",
     "Romance"
@@ -31403,6 +31870,7 @@
    "ani_id": "167419",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/167419-KHPHxLWEZmlg.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31478,6 +31946,7 @@
    "ani_id": "162896",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/162896-kcJr1VCSTrQ0.jpg",
+   "updated_at": "2026-12-29 06:43:56",
    "genres": [
     "Action",
     "Adventure",
@@ -31545,6 +32014,7 @@
    "ani_id": "162804",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/162804-NwvD3Lya8IZp.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Action",
     "Adventure",
@@ -31614,6 +32084,7 @@
    "ani_id": "20992",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20992-QMdqxEjAIAit.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Comedy",
     "Drama",
@@ -31684,6 +32155,7 @@
    "ani_id": "152137",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/152137-8zhxj4nTFUmC.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Action",
     "Adventure",
@@ -31757,6 +32229,7 @@
    "ani_id": "142877",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142877-iMtNuzJHmkd2.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Romance",
     "Action",
@@ -31823,6 +32296,7 @@
    "ani_id": "152681",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/152681-kSi8NNobm6QB.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Romance"
    ],
@@ -31885,6 +32359,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Action",
     "Adventure",
@@ -31957,6 +32432,7 @@
    "ani_id": "11757",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11757-TlEEV9weG4Ag.jpg",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Action",
     "Adventure",
@@ -32025,6 +32501,7 @@
    "ani_id": "157371",
    "source": "Light novel",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:57",
    "genres": [
     "Action",
     "Adventure",
@@ -32090,6 +32567,7 @@
    "ani_id": "132052",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/132052-WtD4MDkC5h4l.jpg",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Comedy",
     "Romance",
@@ -32156,6 +32634,7 @@
    "ani_id": "173584",
    "source": "Web manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Action",
     "Adventure",
@@ -32229,6 +32708,7 @@
    "ani_id": "155730",
    "source": "Web manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155730-rmbNc1Zs44Q8.jpg",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Comedy",
     "Romance"
@@ -32307,6 +32787,7 @@
    "ani_id": "143338",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/143338-d0AqJzRUQCgk.jpg",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Comedy",
     "Drama",
@@ -32378,6 +32859,7 @@
    "ani_id": "100183",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100183-QF5fEsP5JhQ3.jpg",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Action",
     "Adventure",
@@ -32449,6 +32931,7 @@
    "ani_id": "160488",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/160488-fKULYQGRg2Dp.jpg",
+   "updated_at": "2026-12-29 06:43:58",
    "genres": [
     "Comedy"
    ],
@@ -32514,6 +32997,7 @@
    "ani_id": "97634",
    "source": "Game",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97634-PD05jC0kSfFB.jpg",
+   "updated_at": "2026-12-29 06:43:59",
    "genres": [
     "Action",
     "Adventure",
@@ -32581,6 +33065,7 @@
    "ani_id": "",
    "source": "",
    "background_image": "",
+   "updated_at": "2026-12-29 06:43:59",
    "genres": [
     "Action",
     "Adventure",
@@ -32638,6 +33123,7 @@
    "ani_id": "142329",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142329-i413SzLmToZN.jpg",
+   "updated_at": "2026-12-29 06:43:59",
    "genres": [
     "Action",
     "Adventure",
@@ -32702,6 +33188,7 @@
    "ani_id": "145139",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/145139-V01Prh6UzfRk.jpg",
+   "updated_at": "2026-12-29 06:43:59",
    "genres": [
     "Action",
     "Adventure",
@@ -32768,6 +33255,7 @@
    "ani_id": "126213",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/126213-1nOONZyGeIfR.jpg",
+   "updated_at": "2026-12-29 06:43:59",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -32841,6 +33329,7 @@
    "ani_id": "137822",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137822-oevspckMGLuY.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Action",
     "Drama",
@@ -32915,6 +33404,7 @@
    "ani_id": "124080",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/124080-ARyLAHHgikRq.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Comedy",
     "Romance",
@@ -32987,6 +33477,7 @@
    "ani_id": "163132",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163132-bxxTKGlmlnOm.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Comedy",
     "Romance",
@@ -33058,6 +33549,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Action",
     "Adventure",
@@ -33130,6 +33622,7 @@
    "ani_id": "966",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/966-J5CwLLTBs4OO.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Comedy"
    ],
@@ -33192,6 +33685,7 @@
    "ani_id": "966",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/966-J5CwLLTBs4OO.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Comedy"
    ],
@@ -33247,6 +33741,7 @@
    "ani_id": "21170",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21170-3sLTirZD2J4K.jpg",
+   "updated_at": "2026-12-29 06:44:00",
    "genres": [
     "Action",
     "Comedy",
@@ -33315,6 +33810,7 @@
    "ani_id": "20755",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20755-D4ipww9U8YkC.jpg",
+   "updated_at": "2026-12-29 06:44:01",
    "genres": [
     "Action",
     "Comedy",
@@ -33387,6 +33883,7 @@
    "ani_id": "97940",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg",
+   "updated_at": "2026-12-29 06:44:01",
    "genres": [
     "Action",
     "Adventure",
@@ -33455,6 +33952,7 @@
    "ani_id": "113936",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113936-PpMtCY9kCwwV.jpg",
+   "updated_at": "2026-12-29 06:44:01",
    "genres": [
     "Adventure",
     "Comedy",
@@ -33522,6 +34020,7 @@
    "ani_id": "108511",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108511-lcP2j3XlKERG.jpg",
+   "updated_at": "2026-12-29 06:44:01",
    "genres": [
     "Action",
     "Adventure",
@@ -33595,6 +34094,7 @@
    "ani_id": "101922",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101922-33MtJGsUSxga.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Action",
     "Adventure",
@@ -33663,6 +34163,7 @@
    "ani_id": "108465",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108465-RgsRpTMhP9Sv.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Action",
     "Adventure",
@@ -33731,6 +34232,7 @@
    "ani_id": "163270",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163270-fcjrqp3iKWdb.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Action",
     "Adventure",
@@ -33794,6 +34296,7 @@
    "ani_id": "153288",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153288-JNsWuMPMAuJL.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Action",
     "Adventure",
@@ -33859,6 +34362,7 @@
    "ani_id": "156023",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156023-0LHytkAZy4mL.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Action",
     "Fantasy",
@@ -33927,6 +34431,7 @@
    "ani_id": "165855",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/165855-ay6PFZVPIivw.jpg",
+   "updated_at": "2026-12-29 06:44:02",
    "genres": [
     "Comedy",
     "Romance"
@@ -33990,6 +34495,7 @@
    "ani_id": "20464",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20464-PpYjO9cPN1gs.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Comedy",
     "Drama",
@@ -34054,6 +34560,7 @@
    "ani_id": "163077",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163077-EqzHALQl1GH5.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Adventure",
     "Fantasy"
@@ -34119,6 +34626,7 @@
    "ani_id": "142494",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142494-ZaKLoBbhC3ZH.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Drama",
     "Fantasy"
@@ -34177,6 +34685,7 @@
    "ani_id": "101280",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101280-9t7J3774n955.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Action",
     "Adventure",
@@ -34245,6 +34754,7 @@
    "ani_id": "105333",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105333-KWKGvBM8Hyga.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Adventure",
     "Comedy",
@@ -34307,6 +34817,7 @@
    "ani_id": "144176",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/144176-pI0FHoCJ5Rxc.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Comedy",
     "Ecchi",
@@ -34377,6 +34888,7 @@
    "ani_id": "166240",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166240-YdxoEhrfwNk0.jpg",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Action",
     "Adventure",
@@ -34442,6 +34954,7 @@
    "ani_id": "103690",
    "source": "Manga",
    "background_image": "",
+   "updated_at": "2026-12-29 06:44:03",
    "genres": [
     "Action",
     "Adventure",
@@ -34507,6 +35020,7 @@
    "ani_id": "125206",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/125206-UdWijVTgcC5t.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Adventure",
@@ -34582,6 +35096,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Adventure",
@@ -34652,6 +35167,7 @@
    "ani_id": "154745",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154745-mYTlDofOWUI6.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Comedy",
     "Romance"
@@ -34713,6 +35229,7 @@
    "ani_id": "124410",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/124410-mo2jQSOaJIeL.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Comedy",
     "Romance"
@@ -34774,6 +35291,7 @@
    "ani_id": "113813",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113813-Al8VofQuNQHV.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Comedy",
     "Romance"
@@ -34835,6 +35353,7 @@
    "ani_id": "166715",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166715-0sYIhm6yOOPJ.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Comedy",
@@ -34900,6 +35419,7 @@
    "ani_id": "174653",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174653-Rq9ikE3MDb4x.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Drama",
@@ -34967,6 +35487,7 @@
    "ani_id": "170604",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/170604-2Ljw3APzUY4z.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Romance",
     "Supernatural"
@@ -35028,6 +35549,7 @@
    "ani_id": "155890",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155890-LYzJpbGn1iS5.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Drama"
    ],
@@ -35087,6 +35609,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Adventure",
@@ -35157,6 +35680,7 @@
    "ani_id": "137908",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137908-ZJ0tMykH623Z.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Adventure",
@@ -35224,6 +35748,7 @@
    "ani_id": "115230",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/115230-wjDIxW77TLv3.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Action",
     "Adventure",
@@ -35290,6 +35815,7 @@
    "ani_id": "163076",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163076-vD78A7Jl8j5l.jpg",
+   "updated_at": "2026-12-29 06:44:04",
    "genres": [
     "Comedy",
     "Fantasy",
@@ -35354,6 +35880,7 @@
    "ani_id": "155963",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155963-0YBhWU1chFHt.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Comedy",
     "Romance",
@@ -35422,6 +35949,7 @@
    "ani_id": "169935",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169935-lbNLkp8Ou8OG.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Action",
     "Adventure",
@@ -35487,6 +36015,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Action",
     "Adventure",
@@ -35559,6 +36088,7 @@
    "ani_id": "1735",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Action",
     "Adventure",
@@ -35632,6 +36162,7 @@
    "ani_id": "159831",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159831-FWfdyqpxhLli.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Action",
     "Comedy",
@@ -35698,6 +36229,7 @@
    "ani_id": "158927",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158927-zXtbXUO5iKzX.jpg",
+   "updated_at": "2026-12-29 06:44:05",
    "genres": [
     "Action",
     "Comedy",
@@ -35766,6 +36298,7 @@
    "ani_id": "20",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20-HHxhPj5JD13a.jpg",
+   "updated_at": "2026-12-29 06:44:06",
    "genres": [
     "Action",
     "Adventure",
@@ -35841,6 +36374,7 @@
    "ani_id": "154587",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Action",
     "Adventure",
@@ -35910,6 +36444,7 @@
    "ani_id": "154965",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154965-9AwJG3nVokqG.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Animation",
     "Comedy",
@@ -35975,6 +36510,7 @@
    "ani_id": "161645",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/161645-oqzTZYIvviWI.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Comedy",
     "Drama",
@@ -36043,6 +36579,7 @@
    "ani_id": "151807",
    "source": "Other",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151807-37yfQA3ym8PA.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Action",
     "Adventure",
@@ -36109,6 +36646,7 @@
    "ani_id": "141949",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/141949-37BoBF129jLT.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Comedy",
     "Romance",
@@ -36177,6 +36715,7 @@
    "ani_id": "151806",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151806-1AmWChFo1Ogh.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Comedy",
     "Romance"
@@ -36240,6 +36779,7 @@
    "ani_id": "151970",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151970-Tnnfp0f7NOzj.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Action",
     "Adventure",
@@ -36305,6 +36845,7 @@
    "ani_id": "128712",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/128712-ten1GvlORgaw.jpg",
+   "updated_at": "2026-12-29 06:44:07",
    "genres": [
     "Action",
     "Comedy",
@@ -36373,6 +36914,7 @@
    "ani_id": "145064",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/145064-esDtAY2He7sk.jpg",
+   "updated_at": "2026-12-29 06:44:08",
    "genres": [
     "Action",
     "Comedy",
@@ -36443,6 +36985,7 @@
    "ani_id": "153845",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153845-qcUXgT0toF1J.jpg",
+   "updated_at": "2026-12-29 06:44:08",
    "genres": [
     "Action",
     "Adventure",
@@ -36510,6 +37053,7 @@
    "ani_id": "140960",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140960-Z7xSvkRxHKfj.jpg",
+   "updated_at": "2026-12-29 06:44:08",
    "genres": [
     "Action",
     "Comedy",
@@ -36578,6 +37122,7 @@
    "ani_id": "113415",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+   "updated_at": "2026-12-29 06:44:08",
    "genres": [
     "Action",
     "Comedy",
@@ -36648,6 +37193,7 @@
    "ani_id": "127230",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/127230-o8IRwCGVr9KW.jpg",
+   "updated_at": "2026-12-29 06:44:08",
    "genres": [
     "Action",
     "Comedy",
