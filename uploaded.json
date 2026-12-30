@@ -1,7 +1,7 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 04:19:10",
+  "updated_at": "2026-12-30 04:19:13",
   "total_anime": 4,
   "data": [
     {
@@ -26,16 +26,16 @@
       "total_episodes_download": 7,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07"
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07"
       ],
       "status": "partial",
-      "updated_at": "2026-12-30 03:36:56"
+      "updated_at": "2026-12-30 04:19:13"
     },
     {
       "unique_id": "TokyoGJS_3093",
