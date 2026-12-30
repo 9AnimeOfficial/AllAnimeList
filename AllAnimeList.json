@@ -2,8 +2,85 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-30 14:57:19",
+ "updated_at": "2026-12-30 18:03:28",
  "data": [
+  {
+   "id": 4068,
+   "unique_id": "NarutoSS19_4068",
+   "db": 5,
+   "title": "Naruto Shippuden Season 19",
+   "anime_title": "Naruto Shippuden",
+   "season_no": 19,
+   "alternative": "NARUTO: Shippuuden",
+   "titles": "NARUTO: Shippuuden, Naruto: Shippuden, NARUTO -ナルト- 疾風伝, Naruto Shippuuden, Naruto Shippuden, נארוטו שיפודן, 火影忍者 疾风传, นารูโตะ ตำนานวายุสลาตัน, ناروتو شيبودن, Наруто: Ураганные хроники",
+   "native": "NARUTO -ナルト- 疾風伝",
+   "slug": "naruto-shippuden-season-19-hindi-multi-audio",
+   "rating": "7.9/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeGYxNJRVtM_5-cvLa_4MJw3G_gqNvB4mo3qQcwkjicuDmjbtbN5QWS6RYF2j92vYZAwv78wsudCJr0cheN-JAlxssSzdqdUk8RfblsLHOgZJ-JWsmHJQyQ9QYVMNIhUySNJceKtkiCrt93b8Th_6Gc_46pbGMTyhICKYSRa5QGZQsTg/s1600/Naruto%20Shippuden%20S19.jpg",
+   "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
+   "aired": "Feb 15, 2007 to Mar 23, 2017",
+   "season": "Winter",
+   "year": 2007,
+   "duration": "23 min. per ep.",
+   "status": "Finished Airing",
+   "score": "8.30",
+   "mal_id": "1735",
+   "multi_audio": 20,
+   "episodes": "20",
+   "ani_id": "1735",
+   "source": "Manga",
+   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
+   "updated_at": "2026-12-30 18:01:52",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "720p HEVC 10bit",
+    "1080p HEVC 10bit",
+    "1080p HEVC 10bit HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Malayalam",
+    "Bengali",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Sony yay",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Drama",
+     "Supernatural"
+    ],
+    "producers": [
+     "TV Tokyo",
+     "Aniplex",
+     "KSS",
+     "Viz Media",
+     "Rakuonsha",
+     "TV Tokyo Music"
+    ],
+    "studios": [
+     "Studio Pierrot"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
   {
    "id": 3940,
    "unique_id": "TheDIADS02_3940",
@@ -1361,83 +1438,6 @@
    "quality": [
     "480p AVC",
     "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p HEVC 10bit HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "Tamil",
-    "Telugu",
-    "Malayalam",
-    "Bengali",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Sony yay",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Action",
-     "Adventure",
-     "Comedy",
-     "Fantasy",
-     "Drama",
-     "Supernatural"
-    ],
-    "producers": [
-     "TV Tokyo",
-     "Aniplex",
-     "KSS",
-     "Viz Media",
-     "Rakuonsha",
-     "TV Tokyo Music"
-    ],
-    "studios": [
-     "Studio Pierrot"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
-   "id": 4068,
-   "unique_id": "NarutoSS19_4068",
-   "db": 5,
-   "title": "Naruto Shippuden Season 19",
-   "anime_title": "Naruto Shippuden",
-   "season_no": 19,
-   "alternative": "NARUTO: Shippuuden",
-   "titles": "NARUTO: Shippuuden, Naruto: Shippuden, NARUTO -ナルト- 疾風伝, Naruto Shippuuden, Naruto Shippuden, נארוטו שיפודן, 火影忍者 疾风传, นารูโตะ ตำนานวายุสลาตัน, ناروتو شيبودن, Наруто: Ураганные хроники",
-   "native": "NARUTO -ナルト- 疾風伝",
-   "slug": "naruto-shippuden-season-19-hindi-multi-audio",
-   "rating": "7.9/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeGYxNJRVtM_5-cvLa_4MJw3G_gqNvB4mo3qQcwkjicuDmjbtbN5QWS6RYF2j92vYZAwv78wsudCJr0cheN-JAlxssSzdqdUk8RfblsLHOgZJ-JWsmHJQyQ9QYVMNIhUySNJceKtkiCrt93b8Th_6Gc_46pbGMTyhICKYSRa5QGZQsTg/s1600/Naruto%20Shippuden%20S19.jpg",
-   "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
-   "aired": "Feb 15, 2007 to Mar 23, 2017",
-   "season": "Winter",
-   "year": 2007,
-   "duration": "23 min. per ep.",
-   "status": "Airing",
-   "score": "8.30",
-   "mal_id": "1735",
-   "multi_audio": 19,
-   "episodes": "20",
-   "ani_id": "1735",
-   "source": "Manga",
-   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1735.jpg",
-   "updated_at": "2026-12-29 17:14:20",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "720p HEVC 10bit",
     "1080p HEVC 10bit",
     "1080p HEVC 10bit HQ"
    ],
