@@ -1,8 +1,8 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 07:48:08",
-  "total_anime": 6,
+  "updated_at": "2026-12-30 08:03:22",
+  "total_anime": 7,
   "data": [
     {
       "unique_id": "BlueBS02_3858",
@@ -63,6 +63,23 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 04:19:10"
+    },
+    {
+      "unique_id": "LoveUBTCNSS01_4039",
+      "title": "Love Unseen Beneath the Clear Night Sky Season 01",
+      "db": 5,
+      "episodes_uploaded": 5,
+      "total_episodes_download": 5,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-30 08:03:22"
     },
     {
       "unique_id": "PsyrenS01_3931",
