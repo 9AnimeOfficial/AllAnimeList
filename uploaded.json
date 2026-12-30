@@ -1,8 +1,8 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 03:36:56",
-  "total_anime": 2,
+  "updated_at": "2026-12-30 03:40:53",
+  "total_anime": 3,
   "data": [
     {
       "unique_id": "HaikyuOS_3434",
@@ -36,6 +36,19 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 03:36:56"
+    },
+    {
+      "unique_id": "TokyoGPS_3035",
+      "title": "Tokyo Ghoul Pinto Special",
+      "db": 3,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 1,
+      "total_episodes_list": 1,
+      "uploaded_episode_ids": [
+        "S00E2"
+      ],
+      "status": "complete",
+      "updated_at": "2026-12-30 03:40:53"
     }
   ]
 }
