@@ -1,8 +1,8 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 09:43:52",
-  "total_anime": 8,
+  "updated_at": "2026-12-30 10:25:46",
+  "total_anime": 9,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -122,6 +122,30 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 04:19:13"
+    },
+    {
+      "unique_id": "TheSKOTMKS01_3847",
+      "title": "The Seven Knights of the Marronnier Kingdom Season 01",
+      "db": 5,
+      "episodes_uploaded": 12,
+      "total_episodes_download": 12,
+      "total_episodes_list": 20,
+      "uploaded_episode_ids": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07",
+        "EP08",
+        "EP09",
+        "EP10",
+        "EP11",
+        "EP12"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-30 10:25:46"
     },
     {
       "unique_id": "TokyoGJS_3093",
