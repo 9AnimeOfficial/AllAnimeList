@@ -1,9 +1,140 @@
 {
  "ok": true,
- "total": 546,
+ "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-29 17:15:54",
+ "updated_at": "2026-12-30 14:57:19",
  "data": [
+  {
+   "id": 3940,
+   "unique_id": "TheDIADS02_3940",
+   "db": 5,
+   "title": "The Detective is Already Dead Season 02",
+   "anime_title": "The Detective is Already Dead",
+   "season_no": 2,
+   "alternative": "The Detective Is Already Dead Season 2",
+   "titles": "Tantei wa Mou, Shindeiru. Season 2, The Detective Is Already Dead Season 2, 探偵はもう、死んでいる。Season2, La detective esta muerta. 2, Tanmoshi 2, นักสืบตายเเล้ว ภาค 2, たんもし 2, Tanmoshi",
+   "native": "探偵はもう、死んでいる。Season2",
+   "slug": "the-detective-is-already-dead-season-2-hindi-multi-audio",
+   "rating": "7.1/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEoauOcyl_nGJecG9o1ODFCZhY0WcsQVeAhzkp5-iTAG1EcHC4KJGe788gQuAekujywZ89igJCOhd_lGumVSvrTPKiV_cUWFStveGGVkjDjXcmCZ6qLHx4WuknXJv0ryk84HUaZs0uA7xRiGXTFxas0BIAw7GpgAN10KHEK_uQQq_bvw/s1600/The%20Detective%20Is%20Already%20Dead%20S2.webp",
+   "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
+   "aired": "Oct 7, 2026 to Dec 30, 2026",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "23 min. per ep.",
+   "status": "Airing",
+   "score": "6.71",
+   "mal_id": "52480",
+   "multi_audio": 10,
+   "episodes": "13",
+   "ani_id": "152677",
+   "source": "Light novel",
+   "background_image": "",
+   "updated_at": "2026-12-30 14:55:43",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Romance",
+    "Supernatural"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Crunchyroll",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Comedy",
+     "Drama",
+     "Mystery",
+     "Romance",
+     "Supernatural"
+    ],
+    "producers": [
+     "AT-X",
+     "Sammy",
+     "BS NTV",
+     "Kadokawa",
+     "INCS toenter",
+     "BS Nittele"
+    ],
+    "studios": [
+     "ENGI"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
+  {
+   "id": 4125,
+   "unique_id": "AladdinTAS_4125",
+   "db": 6,
+   "title": "Aladdin The Animated Series (1994)",
+   "anime_title": "Aladdin The Animated Series (1994)",
+   "season_no": null,
+   "alternative": "",
+   "titles": "",
+   "native": "",
+   "slug": "aladdin-the-animated-series-1994-hindi-dual-audio",
+   "rating": "",
+   "poster": "https://iili.io/gfBvhf5b.jpg",
+   "description": "Aladdin, the clever hero of Agrabah, continues his adventures with the help of his fiancee Princess Jasmine, his pet monkey Abu, Magic Carpet, Iago the greedy parrot, and of course his best friend the semi-cosmic Genie.",
+   "aired": "",
+   "season": "",
+   "year": null,
+   "duration": "",
+   "status": "Airing",
+   "score": "",
+   "mal_id": "",
+   "multi_audio": 84,
+   "episodes": "",
+   "ani_id": "",
+   "source": "",
+   "background_image": "",
+   "updated_at": "2026-12-30 14:55:46",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "720p x265 10bit",
+    "1080p HEVC 10bit"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "English"
+   ],
+   "subtitle": "",
+   "official_dub_by": "",
+   "encoder": "",
+   "terms_by_type": {
+    "genre": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "producers": [],
+    "studios": [],
+    "type": []
+   }
+  },
   {
    "id": 3931,
    "unique_id": "PsyrenS01_3931",
@@ -851,77 +982,6 @@
     ],
     "studios": [
      "Toei Animation"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
-   "id": 3940,
-   "unique_id": "TheDIADS02_3940",
-   "db": 5,
-   "title": "The Detective is Already Dead Season 02",
-   "anime_title": "The Detective is Already Dead",
-   "season_no": 2,
-   "alternative": "The Detective Is Already Dead Season 2",
-   "titles": "Tantei wa Mou, Shindeiru. Season 2, The Detective Is Already Dead Season 2, 探偵はもう、死んでいる。Season2, La detective esta muerta. 2, Tanmoshi 2, นักสืบตายเเล้ว ภาค 2, たんもし 2, Tanmoshi",
-   "native": "探偵はもう、死んでいる。Season2",
-   "slug": "the-detective-is-already-dead-season-2-hindi-multi-audio",
-   "rating": "7.1/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEoauOcyl_nGJecG9o1ODFCZhY0WcsQVeAhzkp5-iTAG1EcHC4KJGe788gQuAekujywZ89igJCOhd_lGumVSvrTPKiV_cUWFStveGGVkjDjXcmCZ6qLHx4WuknXJv0ryk84HUaZs0uA7xRiGXTFxas0BIAw7GpgAN10KHEK_uQQq_bvw/s1600/The%20Detective%20Is%20Already%20Dead%20S2.webp",
-   "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-   "aired": "Oct 7, 2026 to Dec 30, 2026",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "23 min. per ep.",
-   "status": "Airing",
-   "score": "6.71",
-   "mal_id": "52480",
-   "multi_audio": 9,
-   "episodes": "13",
-   "ani_id": "152677",
-   "source": "Light novel",
-   "background_image": "",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery",
-    "Romance",
-    "Supernatural"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Crunchyroll",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Comedy",
-     "Drama",
-     "Mystery",
-     "Romance",
-     "Supernatural"
-    ],
-    "producers": [
-     "AT-X",
-     "Sammy",
-     "BS NTV",
-     "Kadokawa",
-     "INCS toenter",
-     "BS Nittele"
-    ],
-    "studios": [
-     "ENGI"
     ],
     "type": [
      "TV"
