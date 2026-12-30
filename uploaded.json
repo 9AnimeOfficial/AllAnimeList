@@ -1,9 +1,33 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 04:19:18",
-  "total_anime": 4,
+  "updated_at": "2026-12-30 07:43:03",
+  "total_anime": 5,
   "data": [
+    {
+      "unique_id": "BlueBS02_3858",
+      "title": "Blue Box Season 02",
+      "db": 5,
+      "episodes_uploaded": 12,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07",
+        "EP08",
+        "EP09",
+        "EP10",
+        "EP11",
+        "EP12"
+      ],
+      "status": "complete",
+      "updated_at": "2026-12-30 07:43:03"
+    },
     {
       "unique_id": "HaikyuOS_3434",
       "title": "Haikyu!! OVA Special",
