@@ -1,8 +1,8 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 03:36:53",
-  "total_anime": 1,
+  "updated_at": "2026-12-30 03:36:56",
+  "total_anime": 2,
   "data": [
     {
       "unique_id": "HaikyuOS_3434",
@@ -17,6 +17,25 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 03:36:53"
+    },
+    {
+      "unique_id": "PsyrenS01_3931",
+      "title": "Psyren Season 01",
+      "db": 5,
+      "episodes_uploaded": 7,
+      "total_episodes_download": 7,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-30 03:36:56"
     }
   ]
 }
