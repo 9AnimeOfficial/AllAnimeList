@@ -1,7 +1,7 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 04:19:13",
+  "updated_at": "2026-12-30 04:19:15",
   "total_anime": 4,
   "data": [
     {
@@ -58,10 +58,10 @@
       "total_episodes_download": 1,
       "total_episodes_list": 1,
       "uploaded_episode_ids": [
-        "S00E2"
+        "EPS00E2"
       ],
       "status": "complete",
-      "updated_at": "2026-12-30 03:40:53"
+      "updated_at": "2026-12-30 04:19:15"
     }
   ]
 }
