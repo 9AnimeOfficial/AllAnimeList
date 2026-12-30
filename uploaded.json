@@ -1,7 +1,7 @@
 {
   "ok": true,
   "repo": "9AnimeOfficial/AllAnimeList",
-  "updated_at": "2026-12-30 04:19:15",
+  "updated_at": "2026-12-30 04:19:18",
   "total_anime": 4,
   "data": [
     {
@@ -45,10 +45,10 @@
       "total_episodes_download": 1,
       "total_episodes_list": 1,
       "uploaded_episode_ids": [
-        "S00E1"
+        "EPS00E1"
       ],
       "status": "complete",
-      "updated_at": "2026-12-30 04:04:52"
+      "updated_at": "2026-12-30 04:19:18"
     },
     {
       "unique_id": "TokyoGPS_3035",
