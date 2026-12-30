@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "repo": "9AnimeOfficial/AllAnimeList",
+  "updated_at": "2026-12-30 03:36:53",
+  "total_anime": 1,
+  "data": [
+    {
+      "unique_id": "HaikyuOS_3434",
+      "title": "Haikyu!! OVA Special",
+      "db": 5,
+      "episodes_uploaded": 2,
+      "total_episodes_download": 2,
+      "total_episodes_list": 5,
+      "uploaded_episode_ids": [
+        "04",
+        "05"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-30 03:36:53"
+    }
+  ]
+}
