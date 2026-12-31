@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:42:15",
+  "updated_at": "2026-12-31 07:45:44",
   "active_count": 2,
   "locks": {
     "TheROIS02_3837": {
@@ -18,8 +18,8 @@
       "title": "The Iceblade Sorcerer Shall Rule the World Season 02",
       "db": 5,
       "claimed_at": "2026-12-31 07:42:15",
-      "heartbeat_at": "2026-12-31 07:42:15",
-      "expires_at": 1798703835.980219
+      "heartbeat_at": "2026-12-31 07:45:44",
+      "expires_at": 1798704044.7074268
     }
   }
 }
