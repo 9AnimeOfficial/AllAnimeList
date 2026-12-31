@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:36:03",
-  "total_anime": 25,
+  "updated_at": "2026-12-31 15:36:59",
+  "total_anime": 26,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -602,6 +602,19 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-31 14:12:23"
+    },
+    {
+      "unique_id": "TheFLBWZSS01_3763",
+      "title": "The Frontier Lord Begins with Zero Subjects Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-31 15:36:59"
     },
     {
       "unique_id": "TheISSRTWS02_3939",
