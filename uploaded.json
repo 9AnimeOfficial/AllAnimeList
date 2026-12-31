@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:05:10",
+  "updated_at": "2026-12-31 08:08:11",
   "total_anime": 19,
   "data": [
     {
@@ -311,7 +311,7 @@
       "unique_id": "SteinsGS01_4074",
       "title": "Steins;Gate Season 01",
       "db": 5,
-      "episodes_uploaded": 10,
+      "episodes_uploaded": 21,
       "total_episodes_download": 25,
       "total_episodes_list": 24,
       "uploaded_episode_ids": [
@@ -324,10 +324,21 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12",
+        "EP13",
+        "EP14",
+        "EP15",
+        "EP16",
+        "EP17",
+        "EP18",
+        "EP19",
+        "EP20",
+        "EP21",
+        "EP22"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 08:05:10"
+      "updated_at": "2026-12-31 08:08:11"
     },
     {
       "unique_id": "TheADS03_3923",
