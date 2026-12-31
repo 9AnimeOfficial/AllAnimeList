@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:44:12",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2026-12-31 15:44:14",
+  "active_count": 1,
+  "locks": {
+    "BassXMS01_3982": {
+      "worker_id": "ip-10-40-11-27-d921f7",
+      "host": "ip-10-40-11-27",
+      "title": "Bass X Machina Season 01",
+      "db": 5,
+      "claimed_at": "2026-12-31 15:44:14",
+      "heartbeat_at": "2026-12-31 15:44:14",
+      "expires_at": 1798732754.1015787
+    }
+  }
 }
