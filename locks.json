@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 09:51:12",
-  "active_count": 2,
+  "updated_at": "2026-12-31 09:53:15",
+  "active_count": 1,
   "locks": {
     "TheEHKKHTGTSS01_3603": {
       "worker_id": "ip-10-40-12-41-ae1639",
@@ -11,15 +11,6 @@
       "claimed_at": "2026-12-31 09:40:19",
       "heartbeat_at": "2026-12-31 09:40:19",
       "expires_at": 1798710919.8356137
-    },
-    "BenAFS01_4065": {
-      "worker_id": "ip-10-40-12-41-ae1639",
-      "host": "ip-10-40-12-41",
-      "title": "Ben 10: Alien Force (2008) Season 01-03",
-      "db": 5,
-      "claimed_at": "2026-12-31 09:40:20",
-      "heartbeat_at": "2026-12-31 09:51:12",
-      "expires_at": 1798711572.5083354
     }
   }
 }
