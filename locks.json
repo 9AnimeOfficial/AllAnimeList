@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:24:35",
-  "active_count": 1,
-  "locks": {
-    "ClassroomOTES04_3269": {
-      "worker_id": "ip-10-40-11-27-670cc1",
-      "host": "ip-10-40-11-27",
-      "title": "Classroom of the Elite Season 04",
-      "db": 5,
-      "claimed_at": "2026-12-31 14:12:25",
-      "heartbeat_at": "2026-12-31 14:24:35",
-      "expires_at": 1798727975.8325481
-    }
-  }
+  "updated_at": "2026-12-31 14:26:32",
+  "active_count": 0,
+  "locks": {}
 }
