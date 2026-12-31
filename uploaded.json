@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:46:04",
+  "updated_at": "2026-12-31 15:46:05",
   "total_anime": 27,
   "data": [
     {
@@ -126,15 +126,16 @@
       "unique_id": "BassXMS01_3982",
       "title": "Bass X Machina Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 6,
       "total_episodes_list": 6,
       "uploaded_episode_ids": [
+        "EP01",
         "EP02",
         "EP03"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 15:46:04"
+      "updated_at": "2026-12-31 15:46:05"
     },
     {
       "unique_id": "BenAFS01_4065",
