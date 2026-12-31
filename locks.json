@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 09:40:20",
+  "updated_at": "2026-12-31 09:43:37",
   "active_count": 2,
   "locks": {
     "TheEHKKHTGTSS01_3603": {
@@ -18,8 +18,8 @@
       "title": "Ben 10: Alien Force (2008) Season 01-03",
       "db": 5,
       "claimed_at": "2026-12-31 09:40:20",
-      "heartbeat_at": "2026-12-31 09:40:20",
-      "expires_at": 1798710920.802924
+      "heartbeat_at": "2026-12-31 09:43:37",
+      "expires_at": 1798711117.7866478
     }
   }
 }
