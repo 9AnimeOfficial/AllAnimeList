@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:27:11",
-  "total_anime": 24,
+  "updated_at": "2026-12-31 15:29:01",
+  "total_anime": 25,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -394,6 +394,19 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 04:19:10"
+    },
+    {
+      "unique_id": "JoJoSBAS06_2902",
+      "title": "JoJo's Bizarre Adventure Season 06",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 1,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-31 15:29:01"
     },
     {
       "unique_id": "LoveUBTCNSS01_4039",
