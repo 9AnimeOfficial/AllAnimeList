@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 10:42:23",
-  "active_count": 1,
-  "locks": {
-    "LegoOPS01_3827": {
-      "worker_id": "ip-10-40-12-41-a54bd7",
-      "host": "ip-10-40-12-41",
-      "title": "Lego One Piece Season 01",
-      "db": 5,
-      "claimed_at": "2026-12-31 10:42:23",
-      "heartbeat_at": "2026-12-31 10:42:23",
-      "expires_at": 1798714643.4745858
-    }
-  }
+  "updated_at": "2026-12-31 10:45:36",
+  "active_count": 0,
+  "locks": {}
 }
