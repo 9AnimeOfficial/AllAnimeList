@@ -1,25 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:49:45",
-  "active_count": 2,
+  "updated_at": "2026-12-31 08:57:45",
+  "active_count": 1,
   "locks": {
-    "BenAFS01_4065": {
-      "worker_id": "ip-10-40-12-41-ad2f13",
-      "host": "ip-10-40-12-41",
-      "title": "Ben 10: Alien Force (2008) Season 01-03",
-      "db": 5,
-      "claimed_at": "2026-12-31 08:14:48",
-      "heartbeat_at": "2026-12-31 08:37:49",
-      "expires_at": 1798707169.0402746
-    },
     "TheEHKKHTGTSS01_3603": {
       "worker_id": "ip-10-40-12-41-ad2f13",
       "host": "ip-10-40-12-41",
       "title": "The Exiled Heavy Knight Knows How to Game the System Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:30:03",
-      "heartbeat_at": "2026-12-31 08:49:45",
-      "expires_at": 1798707885.3437314
+      "heartbeat_at": "2026-12-31 08:57:45",
+      "expires_at": 1798708365.531242
     }
   }
 }
