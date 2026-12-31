@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 16:24:45",
+  "updated_at": "2026-12-31 16:24:51",
   "total_anime": 29,
   "data": [
     {
@@ -253,7 +253,7 @@
       "unique_id": "BleachS01_2569",
       "title": "Bleach Season 01-05",
       "db": 5,
-      "episodes_uploaded": 17,
+      "episodes_uploaded": 18,
       "total_episodes_download": 109,
       "total_episodes_list": 366,
       "uploaded_episode_ids": [
@@ -273,10 +273,11 @@
         "EP14",
         "EP15",
         "EP16",
-        "EP17"
+        "EP17",
+        "EP18"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 16:24:45"
+      "updated_at": "2026-12-31 16:24:51"
     },
     {
       "unique_id": "BlueBS02_3858",
