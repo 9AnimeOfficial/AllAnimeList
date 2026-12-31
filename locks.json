@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 16:32:28",
+  "updated_at": "2026-12-31 16:35:46",
   "active_count": 1,
   "locks": {
     "BleachS01_2569": {
@@ -9,8 +9,8 @@
       "title": "Bleach Season 01-05",
       "db": 5,
       "claimed_at": "2026-12-31 16:12:58",
-      "heartbeat_at": "2026-12-31 16:32:28",
-      "expires_at": 1798735648.2612534
+      "heartbeat_at": "2026-12-31 16:35:46",
+      "expires_at": 1798735846.7603524
     }
   }
 }
