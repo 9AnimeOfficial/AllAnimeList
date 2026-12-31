@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:20:08",
+  "updated_at": "2026-12-31 14:20:14",
   "total_anime": 23,
   "data": [
     {
@@ -208,7 +208,7 @@
       "unique_id": "ClassroomOTES04_3269",
       "title": "Classroom of the Elite Season 04",
       "db": 5,
-      "episodes_uploaded": 7,
+      "episodes_uploaded": 8,
       "total_episodes_download": 16,
       "total_episodes_list": 16,
       "uploaded_episode_ids": [
@@ -218,10 +218,11 @@
         "EP04",
         "EP05",
         "EP06",
+        "EP07",
         "EP08"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 14:20:08"
+      "updated_at": "2026-12-31 14:20:14"
     },
     {
       "unique_id": "DevilsCS01_3989",
