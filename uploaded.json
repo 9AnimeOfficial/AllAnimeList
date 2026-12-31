@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:14:45",
-  "total_anime": 19,
+  "updated_at": "2026-12-31 08:24:19",
+  "total_anime": 20,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -121,6 +121,48 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 05:12:38"
+    },
+    {
+      "unique_id": "BenAFS01_4065",
+      "title": "Ben 10: Alien Force (2008) Season 01-03",
+      "db": 5,
+      "episodes_uploaded": 30,
+      "total_episodes_download": 46,
+      "total_episodes_list": null,
+      "uploaded_episode_ids": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07",
+        "EP08",
+        "EP09",
+        "EP10",
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07",
+        "EP08",
+        "EP09",
+        "EP10",
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07",
+        "EP08",
+        "EP09",
+        "EP10"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-31 08:24:19"
     },
     {
       "unique_id": "BlueBS02_3858",
