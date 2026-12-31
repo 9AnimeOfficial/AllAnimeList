@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:42:55",
-  "active_count": 1,
-  "locks": {
-    "TheFLBWZSS01_3763": {
-      "worker_id": "ip-10-40-11-27-d921f7",
-      "host": "ip-10-40-11-27",
-      "title": "The Frontier Lord Begins with Zero Subjects Season 01",
-      "db": 5,
-      "claimed_at": "2026-12-31 15:36:05",
-      "heartbeat_at": "2026-12-31 15:42:55",
-      "expires_at": 1798732675.425334
-    }
-  }
+  "updated_at": "2026-12-31 15:44:12",
+  "active_count": 0,
+  "locks": {}
 }
