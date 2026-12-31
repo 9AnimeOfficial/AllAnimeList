@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:34:55",
-  "active_count": 1,
-  "locks": {
-    "JoJoSBAS06_2902": {
-      "worker_id": "ip-10-40-11-27-d921f7",
-      "host": "ip-10-40-11-27",
-      "title": "JoJo's Bizarre Adventure Season 06",
-      "db": 5,
-      "claimed_at": "2026-12-31 15:27:14",
-      "heartbeat_at": "2026-12-31 15:34:55",
-      "expires_at": 1798732195.4725502
-    }
-  }
+  "updated_at": "2026-12-31 15:36:04",
+  "active_count": 0,
+  "locks": {}
 }
