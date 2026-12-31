@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 09:01:12",
+  "updated_at": "2026-12-31 09:07:06",
   "active_count": 1,
   "locks": {
     "TheEHKKHTGTSS01_3603": {
@@ -9,8 +9,8 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:30:03",
-      "heartbeat_at": "2026-12-31 09:01:12",
-      "expires_at": 1798708572.4353635
+      "heartbeat_at": "2026-12-31 09:07:06",
+      "expires_at": 1798708926.1283443
     }
   }
 }
