@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 05:29:53",
+  "updated_at": "2026-12-31 05:42:57",
   "total_anime": 13,
   "data": [
     {
@@ -239,7 +239,7 @@
       "unique_id": "NarutoSS19_4068",
       "title": "Naruto Shippuden Season 19",
       "db": 5,
-      "episodes_uploaded": 10,
+      "episodes_uploaded": 20,
       "total_episodes_download": 20,
       "total_episodes_list": 20,
       "uploaded_episode_ids": [
@@ -251,11 +251,21 @@
         "EP399",
         "EP400",
         "EP401",
+        "EP402",
         "EP403",
-        "EP404"
+        "EP404",
+        "EP405",
+        "EP406",
+        "EP407",
+        "EP408",
+        "EP409",
+        "EP410",
+        "EP411",
+        "EP412",
+        "EP413"
       ],
-      "status": "partial",
-      "updated_at": "2026-12-31 05:29:53"
+      "status": "complete",
+      "updated_at": "2026-12-31 05:42:57"
     },
     {
       "unique_id": "PsyrenS01_3931",
