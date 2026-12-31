@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:48:38",
+  "updated_at": "2026-12-31 07:51:11",
   "active_count": 1,
   "locks": {
     "TheROIS02_3837": {
@@ -9,8 +9,8 @@
       "title": "The Ramparts of Ice Season 02",
       "db": 5,
       "claimed_at": "2026-12-31 07:42:14",
-      "heartbeat_at": "2026-12-31 07:46:54",
-      "expires_at": 1798704114.8638442
+      "heartbeat_at": "2026-12-31 07:51:11",
+      "expires_at": 1798704371.2731826
     }
   }
 }
