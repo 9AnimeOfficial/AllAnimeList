@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:46:54",
-  "active_count": 2,
+  "updated_at": "2026-12-31 07:48:38",
+  "active_count": 1,
   "locks": {
     "TheROIS02_3837": {
       "worker_id": "ip-10-40-12-41-c5d5f5",
@@ -11,15 +11,6 @@
       "claimed_at": "2026-12-31 07:42:14",
       "heartbeat_at": "2026-12-31 07:46:54",
       "expires_at": 1798704114.8638442
-    },
-    "TheISSRTWS02_3939": {
-      "worker_id": "ip-10-40-12-41-c5d5f5",
-      "host": "ip-10-40-12-41",
-      "title": "The Iceblade Sorcerer Shall Rule the World Season 02",
-      "db": 5,
-      "claimed_at": "2026-12-31 07:42:15",
-      "heartbeat_at": "2026-12-31 07:45:44",
-      "expires_at": 1798704044.7074268
     }
   }
 }
