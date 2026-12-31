@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 16:07:35",
+  "updated_at": "2026-12-31 16:11:20",
   "total_anime": 28,
   "data": [
     {
@@ -458,7 +458,7 @@
       "unique_id": "NarutoSS17_3910",
       "title": "Naruto Shippuden Season 17",
       "db": 5,
-      "episodes_uploaded": 9,
+      "episodes_uploaded": 10,
       "total_episodes_download": 11,
       "total_episodes_list": 11,
       "uploaded_episode_ids": [
@@ -470,10 +470,11 @@
         "EP367",
         "EP368",
         "EP369",
-        "EP370"
+        "EP370",
+        "EP372"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 16:07:35"
+      "updated_at": "2026-12-31 16:11:20"
     },
     {
       "unique_id": "NarutoSS19_4068",
