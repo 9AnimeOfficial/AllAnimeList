@@ -1,16 +1,6 @@
 {
   "ok": true,
   "updated_at": "2026-12-31 10:42:17",
-  "active_count": 1,
-  "locks": {
-    "AML_3401": {
-      "worker_id": "ip-10-40-12-41-b3da4a",
-      "host": "ip-10-40-12-41",
-      "title": "A Magnificent Life (2025)",
-      "db": 5,
-      "claimed_at": "2026-12-31 10:34:31",
-      "heartbeat_at": "2026-12-31 10:34:31",
-      "expires_at": 1798714171.389455
-    }
-  }
+  "active_count": 0,
+  "locks": {}
 }
