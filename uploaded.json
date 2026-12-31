@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 05:12:38",
-  "total_anime": 11,
+  "updated_at": "2026-12-31 05:14:03",
+  "total_anime": 12,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -188,6 +188,21 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 19:38:47"
+    },
+    {
+      "unique_id": "GintamaS02_2825",
+      "title": "Gintama Season 02",
+      "db": 5,
+      "episodes_uploaded": 3,
+      "total_episodes_download": 3,
+      "total_episodes_list": 51,
+      "uploaded_episode_ids": [
+        "EP50",
+        "EP51",
+        "EP52"
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-31 05:14:03"
     },
     {
       "unique_id": "HaikyuOS_3434",
