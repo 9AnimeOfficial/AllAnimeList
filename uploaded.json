@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 05:11:26",
+  "updated_at": "2026-12-31 05:12:38",
   "total_anime": 11,
   "data": [
     {
@@ -30,7 +30,7 @@
       "unique_id": "AladdinTAS_4125",
       "title": "Aladdin The Animated Series (1994)",
       "db": 6,
-      "episodes_uploaded": 75,
+      "episodes_uploaded": 84,
       "total_episodes_download": 84,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
@@ -108,10 +108,19 @@
         "EP72",
         "EP73",
         "EP74",
-        "EP77"
+        "EP75",
+        "EP76",
+        "EP77",
+        "EP78",
+        "EP79",
+        "EP80",
+        "EP81",
+        "EP82",
+        "EP83",
+        "EP84"
       ],
-      "status": "partial",
-      "updated_at": "2026-12-31 05:11:26"
+      "status": "complete",
+      "updated_at": "2026-12-31 05:12:38"
     },
     {
       "unique_id": "BlueBS02_3858",
