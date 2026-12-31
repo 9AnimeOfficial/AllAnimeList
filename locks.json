@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:08:10",
+  "updated_at": "2026-12-31 08:11:31",
   "active_count": 2,
   "locks": {
     "SteinsGS01_4074": {
@@ -18,8 +18,8 @@
       "title": "Dragon Ball Super: Beerus Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:01:46",
-      "heartbeat_at": "2026-12-31 08:01:46",
-      "expires_at": 1798705006.8624241
+      "heartbeat_at": "2026-12-31 08:11:31",
+      "expires_at": 1798705591.961707
     }
   }
 }
