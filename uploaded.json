@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 11:00:58",
+  "updated_at": "2026-12-31 11:18:25",
   "total_anime": 22,
   "data": [
     {
@@ -469,7 +469,7 @@
       "unique_id": "TheEHKKHTGTSS01_3603",
       "title": "The Exiled Heavy Knight Knows How to Game the System Season 01",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 10,
       "total_episodes_download": 23,
       "total_episodes_list": 26,
       "uploaded_episode_ids": [
@@ -480,10 +480,12 @@
         "EP06",
         "EP07",
         "EP08",
-        "EP09"
+        "EP09",
+        "EP10",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 11:00:58"
+      "updated_at": "2026-12-31 11:18:25"
     },
     {
       "unique_id": "TheISSRTWS02_3939",
