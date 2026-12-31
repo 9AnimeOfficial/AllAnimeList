@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 10:00:54",
+  "updated_at": "2026-12-31 10:05:49",
   "active_count": 2,
   "locks": {
     "TheEHKKHTGTSS01_3603": {
@@ -18,8 +18,8 @@
       "title": "Classroom of the Elite Season 04",
       "db": 5,
       "claimed_at": "2026-12-31 09:53:16",
-      "heartbeat_at": "2026-12-31 10:00:54",
-      "expires_at": 1798712154.0757017
+      "heartbeat_at": "2026-12-31 10:05:49",
+      "expires_at": 1798712449.3779469
     }
   }
 }
