@@ -1,25 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 10:05:49",
-  "active_count": 2,
+  "updated_at": "2026-12-31 10:11:20",
+  "active_count": 1,
   "locks": {
-    "TheEHKKHTGTSS01_3603": {
-      "worker_id": "ip-10-40-12-41-ae1639",
-      "host": "ip-10-40-12-41",
-      "title": "The Exiled Heavy Knight Knows How to Game the System Season 01",
-      "db": 5,
-      "claimed_at": "2026-12-31 09:40:19",
-      "heartbeat_at": "2026-12-31 09:54:48",
-      "expires_at": 1798711788.9160697
-    },
     "ClassroomOTES04_3269": {
       "worker_id": "ip-10-40-12-41-ae1639",
       "host": "ip-10-40-12-41",
       "title": "Classroom of the Elite Season 04",
       "db": 5,
       "claimed_at": "2026-12-31 09:53:16",
-      "heartbeat_at": "2026-12-31 10:05:49",
-      "expires_at": 1798712449.3779469
+      "heartbeat_at": "2026-12-31 10:11:20",
+      "expires_at": 1798712780.290757
     }
   }
 }
