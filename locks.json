@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:50:09",
+  "updated_at": "2026-12-31 14:53:32",
   "active_count": 1,
   "locks": {
     "BenS01_4054": {
@@ -9,8 +9,8 @@
       "title": "Ben 10 (2005) Season 01-03",
       "db": 5,
       "claimed_at": "2026-12-31 14:41:38",
-      "heartbeat_at": "2026-12-31 14:50:09",
-      "expires_at": 1798729509.7721407
+      "heartbeat_at": "2026-12-31 14:53:32",
+      "expires_at": 1798729712.7816093
     }
   }
 }
