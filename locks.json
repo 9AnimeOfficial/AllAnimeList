@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 16:11:19",
-  "active_count": 1,
-  "locks": {
-    "NarutoSS17_3910": {
-      "worker_id": "ip-10-40-11-27-d921f7",
-      "host": "ip-10-40-11-27",
-      "title": "Naruto Shippuden Season 17",
-      "db": 5,
-      "claimed_at": "2026-12-31 15:49:03",
-      "heartbeat_at": "2026-12-31 16:11:19",
-      "expires_at": 1798734379.5288694
-    }
-  }
+  "updated_at": "2026-12-31 16:12:57",
+  "active_count": 0,
+  "locks": {}
 }
