@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:54:50",
+  "updated_at": "2026-12-31 07:59:20",
   "total_anime": 18,
   "data": [
     {
@@ -376,7 +376,7 @@
       "unique_id": "TheROIS02_3837",
       "title": "The Ramparts of Ice Season 02",
       "db": 5,
-      "episodes_uploaded": 10,
+      "episodes_uploaded": 13,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -389,10 +389,13 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP11",
+        "EP12",
+        "EP13"
       ],
-      "status": "partial",
-      "updated_at": "2026-12-31 07:54:50"
+      "status": "complete",
+      "updated_at": "2026-12-31 07:59:20"
     },
     {
       "unique_id": "TheSKOTMKS01_3847",
