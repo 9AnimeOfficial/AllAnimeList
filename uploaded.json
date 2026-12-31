@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:26:15",
+  "updated_at": "2026-12-31 14:26:31",
   "total_anime": 23,
   "data": [
     {
@@ -225,7 +225,7 @@
         "EP11"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 14:26:15"
+      "updated_at": "2026-12-31 14:26:31"
     },
     {
       "unique_id": "DevilsCS01_3989",
