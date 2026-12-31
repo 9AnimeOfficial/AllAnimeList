@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:05:06",
+  "updated_at": "2026-12-31 08:08:10",
   "active_count": 2,
   "locks": {
     "SteinsGS01_4074": {
@@ -9,8 +9,8 @@
       "title": "Steins;Gate Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:01:45",
-      "heartbeat_at": "2026-12-31 08:05:06",
-      "expires_at": 1798705206.2418177
+      "heartbeat_at": "2026-12-31 08:08:10",
+      "expires_at": 1798705390.2701793
     },
     "DragonBSBS01_3997": {
       "worker_id": "ip-10-40-12-41-ad2f13",
