@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:39:41",
+  "updated_at": "2026-12-31 08:49:45",
   "active_count": 2,
   "locks": {
     "BenAFS01_4065": {
@@ -18,8 +18,8 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:30:03",
-      "heartbeat_at": "2026-12-31 08:39:41",
-      "expires_at": 1798707281.209355
+      "heartbeat_at": "2026-12-31 08:49:45",
+      "expires_at": 1798707885.3437314
     }
   }
 }
