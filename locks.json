@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 08:14:48",
+  "updated_at": "2026-12-31 08:17:18",
   "active_count": 2,
   "locks": {
     "DragonBSBS01_3997": {
@@ -9,8 +9,8 @@
       "title": "Dragon Ball Super: Beerus Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 08:01:46",
-      "heartbeat_at": "2026-12-31 08:11:31",
-      "expires_at": 1798705591.961707
+      "heartbeat_at": "2026-12-31 08:17:18",
+      "expires_at": 1798705938.983434
     },
     "BenAFS01_4065": {
       "worker_id": "ip-10-40-12-41-ad2f13",
