@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:44:14",
+  "updated_at": "2026-12-31 15:47:58",
   "active_count": 1,
   "locks": {
     "BassXMS01_3982": {
@@ -9,8 +9,8 @@
       "title": "Bass X Machina Season 01",
       "db": 5,
       "claimed_at": "2026-12-31 15:44:14",
-      "heartbeat_at": "2026-12-31 15:44:14",
-      "expires_at": 1798732754.1015787
+      "heartbeat_at": "2026-12-31 15:47:58",
+      "expires_at": 1798732978.7307286
     }
   }
 }
