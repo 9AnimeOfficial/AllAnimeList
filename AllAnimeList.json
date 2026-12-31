@@ -2,8 +2,147 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-30 18:03:28",
+ "updated_at": "2026-12-31 18:51:28",
  "data": [
+  {
+   "id": 3939,
+   "unique_id": "TheISSRTWS02_3939",
+   "db": 5,
+   "title": "The Iceblade Sorcerer Shall Rule the World Season 02",
+   "anime_title": "The Iceblade Sorcerer Shall Rule the World",
+   "season_no": 2,
+   "alternative": "The Iceblade Sorcerer Shall Rule the World II",
+   "titles": "Hyouken no Majutsushi ga Sekai wo Suberu II, The Iceblade Sorcerer Shall Rule the World II, 冰剣の魔術師が世界を統べるⅡ, The Iceblade Sorcerer Shall Rule the World Season 2, เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2",
+   "native": "冰剣の魔術師が世界を統べるⅡ",
+   "slug": "the-iceblade-sorcerer-shall-rule-the-world-season-02-hindi-multi-audio",
+   "rating": "6.6/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4zrldDO1EgXcM3eg8tvrni6JQhhmDPWmCekF65kK79C2YEzQGtKYaMK2ijgXHGOiTMjB-o2JJbt8pafJ_gVE6S0rWGi6HsOCtvjAqd6hbdzIyFXwvNniUVoqinmgjTPSdhU0tujXrFd9XWcAGr6FOlnBDCD9dqo58-oP1t9eInLQW_w/s1600/The%20Iceblade%20Sorcerer%20Shall%20Rule%20the%20World%20S2.webp",
+   "description": "Second season of Hyouken no Majutsushi ga Sekai wo Suberu.",
+   "aired": "Oct 9, 2026 to Dec 25, 2026",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "24 min. per ep.",
+   "status": "Airing",
+   "score": "6.40",
+   "mal_id": "64254",
+   "multi_audio": 10,
+   "episodes": "12",
+   "ani_id": "212503",
+   "source": "Light novel",
+   "background_image": "",
+   "updated_at": "2026-12-31 18:49:53",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "School"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit",
+    "1080p AVC HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Crunchyroll",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "School"
+    ],
+    "producers": [
+     "TBS",
+     "SAND B",
+     "Kodansha",
+     "Crunchyroll",
+     "DMM.com",
+     "BS11",
+     "Pony Canyon"
+    ],
+    "studios": [
+     "Zero-G"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
+  {
+   "id": 3997,
+   "unique_id": "DragonBSBS01_3997",
+   "db": 5,
+   "title": "Dragon Ball Super: Beerus Season 01",
+   "anime_title": "Dragon Ball Super: Beerus",
+   "season_no": 1,
+   "alternative": "",
+   "titles": "Dragon Ball Super: Beerus, ドラゴンボール超 ビルス, DBS Beerus, ดราก้อนบอล ซูเปอร์: บีรุส",
+   "native": "ドラゴンボール超 ビルス",
+   "slug": "dragon-ball-super-beerus-season-01-hindi-multi-audio",
+   "rating": "8.2/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6ToRb04qJZuqnpWy6EqmPiaiPN2td7331EaqFdpQs08Pzrr-0MhadH7W7sMB50tWXEM7NPTuAVvdE3K1Xy0GgU0IouoIOIY8VbTzzL3H7j_pwAdnIpj6pkgoR4uFjyFUm0JxQiwQpdmtJCSo2APGJBkD_MgFKftvnXtk2s-TuJgEXXg/s1600/Dragon%20Ball%20Super%20Beerus.webp",
+   "description": "Dragon Ball Super: Beerus, a project that was started a few years ago, is the newly ENHANCED edition of the anime Dragon Ball Super. ENHANCED by the latest visual expression, every scene, especially the battle scenes, is even more immersive, providing a more faithful and detailed reproduction of the original work by Akira Toriyama, and it will deliver a quality that is sure to fully satisfy audiences.",
+   "aired": "Oct 11, 2026 to ?",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "23 min. per ep.",
+   "status": "Airing",
+   "score": "7.90",
+   "mal_id": "63367",
+   "multi_audio": 8,
+   "episodes": "19",
+   "ani_id": "206814",
+   "source": "Other",
+   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+   "updated_at": "2026-12-31 18:49:53",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit",
+    "1080p AVC HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Crunchyroll",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "producers": [
+     "Shueisha"
+    ],
+    "studios": [
+     "Toei Animation"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
   {
    "id": 4068,
    "unique_id": "NarutoSS19_4068",
@@ -173,12 +312,12 @@
    "status": "Airing",
    "score": "",
    "mal_id": "",
-   "multi_audio": 84,
+   "multi_audio": 86,
    "episodes": "",
    "ani_id": "",
    "source": "",
    "background_image": "",
-   "updated_at": "2026-12-30 14:55:46",
+   "updated_at": "2026-12-31 18:49:54",
    "genres": [
     "Action",
     "Adventure",
@@ -857,77 +996,6 @@
    }
   },
   {
-   "id": 3939,
-   "unique_id": "TheISSRTWS02_3939",
-   "db": 5,
-   "title": "The Iceblade Sorcerer Shall Rule the World Season 02",
-   "anime_title": "The Iceblade Sorcerer Shall Rule the World",
-   "season_no": 2,
-   "alternative": "The Iceblade Sorcerer Shall Rule the World II",
-   "titles": "Hyouken no Majutsushi ga Sekai wo Suberu II, The Iceblade Sorcerer Shall Rule the World II, 冰剣の魔術師が世界を統べるⅡ, The Iceblade Sorcerer Shall Rule the World Season 2, เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2",
-   "native": "冰剣の魔術師が世界を統べるⅡ",
-   "slug": "the-iceblade-sorcerer-shall-rule-the-world-season-02-hindi-multi-audio",
-   "rating": "6.6/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4zrldDO1EgXcM3eg8tvrni6JQhhmDPWmCekF65kK79C2YEzQGtKYaMK2ijgXHGOiTMjB-o2JJbt8pafJ_gVE6S0rWGi6HsOCtvjAqd6hbdzIyFXwvNniUVoqinmgjTPSdhU0tujXrFd9XWcAGr6FOlnBDCD9dqo58-oP1t9eInLQW_w/s1600/The%20Iceblade%20Sorcerer%20Shall%20Rule%20the%20World%20S2.webp",
-   "description": "Second season of Hyouken no Majutsushi ga Sekai wo Suberu.",
-   "aired": "Oct 9, 2026 to Dec 25, 2026",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "24 min. per ep.",
-   "status": "Airing",
-   "score": "6.40",
-   "mal_id": "64254",
-   "multi_audio": 9,
-   "episodes": "12",
-   "ani_id": "212503",
-   "source": "Light novel",
-   "background_image": "",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "School"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p AVC HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Crunchyroll",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Action",
-     "Adventure",
-     "Fantasy",
-     "School"
-    ],
-    "producers": [
-     "TBS",
-     "SAND B",
-     "Kodansha",
-     "Crunchyroll",
-     "DMM.com",
-     "BS11",
-     "Pony Canyon"
-    ],
-    "studios": [
-     "Zero-G"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
    "id": 3837,
    "unique_id": "TheROIS02_3837",
    "db": 5,
@@ -991,74 +1059,6 @@
     ],
     "studios": [
      "Studio KAI"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
-   "id": 3997,
-   "unique_id": "DragonBSBS01_3997",
-   "db": 5,
-   "title": "Dragon Ball Super: Beerus Season 01",
-   "anime_title": "Dragon Ball Super: Beerus",
-   "season_no": 1,
-   "alternative": "",
-   "titles": "Dragon Ball Super: Beerus, ドラゴンボール超 ビルス, DBS Beerus, ดราก้อนบอล ซูเปอร์: บีรุส",
-   "native": "ドラゴンボール超 ビルス",
-   "slug": "dragon-ball-super-beerus-season-01-hindi-multi-audio",
-   "rating": "8.2/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6ToRb04qJZuqnpWy6EqmPiaiPN2td7331EaqFdpQs08Pzrr-0MhadH7W7sMB50tWXEM7NPTuAVvdE3K1Xy0GgU0IouoIOIY8VbTzzL3H7j_pwAdnIpj6pkgoR4uFjyFUm0JxQiwQpdmtJCSo2APGJBkD_MgFKftvnXtk2s-TuJgEXXg/s1600/Dragon%20Ball%20Super%20Beerus.webp",
-   "description": "Dragon Ball Super: Beerus, a project that was started a few years ago, is the newly ENHANCED edition of the anime Dragon Ball Super. ENHANCED by the latest visual expression, every scene, especially the battle scenes, is even more immersive, providing a more faithful and detailed reproduction of the original work by Akira Toriyama, and it will deliver a quality that is sure to fully satisfy audiences.",
-   "aired": "Oct 11, 2026 to ?",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "23 min. per ep.",
-   "status": "Airing",
-   "score": "7.90",
-   "mal_id": "63367",
-   "multi_audio": 7,
-   "episodes": "19",
-   "ani_id": "206814",
-   "source": "Other",
-   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p AVC HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "Tamil",
-    "Telugu",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Crunchyroll",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Action",
-     "Adventure",
-     "Comedy",
-     "Fantasy",
-     "Sci-Fi"
-    ],
-    "producers": [
-     "Shueisha"
-    ],
-    "studios": [
-     "Toei Animation"
     ],
     "type": [
      "TV"
@@ -1706,12 +1706,12 @@
    "status": "Airing",
    "score": "6.99",
    "mal_id": "59741",
-   "multi_audio": 23,
+   "multi_audio": 24,
    "episodes": "26",
    "ani_id": "180136",
    "source": "Web manga",
    "background_image": "",
-   "updated_at": "2026-12-29 04:52:06",
+   "updated_at": "2026-12-31 18:49:57",
    "genres": [
     "Action",
     "Adventure",
