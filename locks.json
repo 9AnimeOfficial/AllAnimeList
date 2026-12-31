@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:59:21",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2026-12-31 08:01:45",
+  "active_count": 1,
+  "locks": {
+    "SteinsGS01_4074": {
+      "worker_id": "ip-10-40-12-41-ad2f13",
+      "host": "ip-10-40-12-41",
+      "title": "Steins;Gate Season 01",
+      "db": 5,
+      "claimed_at": "2026-12-31 08:01:45",
+      "heartbeat_at": "2026-12-31 08:01:45",
+      "expires_at": 1798705005.9478073
+    }
+  }
 }
