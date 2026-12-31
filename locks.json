@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 07:41:23",
+  "updated_at": "2026-12-31 07:41:24",
   "active_count": 1,
   "locks": {
     "__TEST_LOCK_CHECK__": {
@@ -9,8 +9,8 @@
       "title": "Lock Test",
       "db": 5,
       "claimed_at": "2026-12-31 07:41:23",
-      "heartbeat_at": "2026-12-31 07:41:23",
-      "expires_at": 1798703003.0457184
+      "heartbeat_at": "2026-12-31 07:41:24",
+      "expires_at": 1798703004.2573082
     }
   }
 }
