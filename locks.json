@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 15:49:03",
+  "updated_at": "2026-12-31 15:53:21",
   "active_count": 1,
   "locks": {
     "NarutoSS17_3910": {
@@ -9,8 +9,8 @@
       "title": "Naruto Shippuden Season 17",
       "db": 5,
       "claimed_at": "2026-12-31 15:49:03",
-      "heartbeat_at": "2026-12-31 15:49:03",
-      "expires_at": 1798733043.41194
+      "heartbeat_at": "2026-12-31 15:53:21",
+      "expires_at": 1798733301.6206932
     }
   }
 }
