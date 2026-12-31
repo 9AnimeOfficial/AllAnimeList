@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:41:37",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2026-12-31 14:41:38",
+  "active_count": 1,
+  "locks": {
+    "BenS01_4054": {
+      "worker_id": "ip-10-40-11-27-d921f7",
+      "host": "ip-10-40-11-27",
+      "title": "Ben 10 (2005) Season 01-03",
+      "db": 5,
+      "claimed_at": "2026-12-31 14:41:38",
+      "heartbeat_at": "2026-12-31 14:41:38",
+      "expires_at": 1798728998.722734
+    }
+  }
 }
