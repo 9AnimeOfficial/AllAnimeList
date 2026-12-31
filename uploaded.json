@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 14:53:33",
+  "updated_at": "2026-12-31 14:53:53",
   "total_anime": 24,
   "data": [
     {
@@ -184,7 +184,7 @@
       "unique_id": "BenS01_4054",
       "title": "Ben 10 (2005) Season 01-03",
       "db": 5,
-      "episodes_uploaded": 30,
+      "episodes_uploaded": 33,
       "total_episodes_download": 39,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
@@ -198,6 +198,7 @@
         "EP08",
         "EP09",
         "EP10",
+        "EP12",
         "EP01",
         "EP02",
         "EP03",
@@ -208,6 +209,7 @@
         "EP08",
         "EP09",
         "EP10",
+        "EP12",
         "EP01",
         "EP02",
         "EP03",
@@ -217,10 +219,11 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP12"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 14:53:33"
+      "updated_at": "2026-12-31 14:53:53"
     },
     {
       "unique_id": "BlueBS02_3858",
