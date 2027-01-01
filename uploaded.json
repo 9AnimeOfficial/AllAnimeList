@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:09:41",
+  "updated_at": "2027-01-01 08:11:40",
   "total_anime": 47,
   "data": [
     {
@@ -950,7 +950,7 @@
       "unique_id": "ReleaseTWS01_2913",
       "title": "Release That Witch Season 01",
       "db": 5,
-      "episodes_uploaded": 6,
+      "episodes_uploaded": 7,
       "total_episodes_download": 8,
       "total_episodes_list": 8,
       "uploaded_episode_ids": [
@@ -959,10 +959,11 @@
         "EP03",
         "EP04",
         "EP05",
-        "EP06"
+        "EP06",
+        "EP07"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 08:09:41"
+      "updated_at": "2027-01-01 08:11:40"
     },
     {
       "unique_id": "SparksOTS01_3393",
