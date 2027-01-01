@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:49:15",
-  "active_count": 1,
-  "locks": {
-    "TheROTSHS04_3334": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "The Rising of the Shield Hero Season 04",
-      "db": 5,
-      "claimed_at": "2027-01-01 05:42:56",
-      "heartbeat_at": "2027-01-01 05:49:15",
-      "expires_at": 1798783455.7201746
-    }
-  }
+  "updated_at": "2027-01-01 05:52:05",
+  "active_count": 0,
+  "locks": {}
 }
