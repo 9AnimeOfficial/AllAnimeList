@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:52:06",
+  "updated_at": "2027-01-01 05:55:35",
   "active_count": 1,
   "locks": {
     "TheLOVMS04_3221": {
@@ -9,8 +9,8 @@
       "title": "The Legend of Vox Machina Season 04",
       "db": 5,
       "claimed_at": "2027-01-01 05:52:06",
-      "heartbeat_at": "2027-01-01 05:52:06",
-      "expires_at": 1798783626.692248
+      "heartbeat_at": "2027-01-01 05:55:35",
+      "expires_at": 1798783835.8191075
     }
   }
 }
