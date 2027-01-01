@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:28:58",
-  "active_count": 1,
-  "locks": {
-    "CellsAWS02_3117": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Cells at Work! Season 02",
-      "db": 5,
-      "claimed_at": "2027-01-01 08:25:56",
-      "heartbeat_at": "2027-01-01 08:28:58",
-      "expires_at": 1798793038.8107502
-    }
-  }
+  "updated_at": "2027-01-01 08:31:07",
+  "active_count": 0,
+  "locks": {}
 }
