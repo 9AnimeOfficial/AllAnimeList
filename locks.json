@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 10:17:28",
-  "active_count": 1,
-  "locks": {
-    "FireFS03_1576": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Fire Force Season 03",
-      "db": 5,
-      "claimed_at": "2027-01-01 09:32:21",
-      "heartbeat_at": "2027-01-01 10:17:28",
-      "expires_at": 1798799548.8795238
-    }
-  }
+  "updated_at": "2027-01-01 10:18:16",
+  "active_count": 0,
+  "locks": {}
 }
