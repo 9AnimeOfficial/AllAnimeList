@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:22:27",
+  "updated_at": "2027-01-01 03:22:47",
   "total_anime": 30,
   "data": [
     {
@@ -656,15 +656,16 @@
       "unique_id": "RankingOKTTCOCS01_3881",
       "title": "Ranking of Kings: The Treasure Chest of Courage Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 10,
       "total_episodes_list": 10,
       "uploaded_episode_ids": [
         "EP01",
+        "EP02",
         "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 03:22:27"
+      "updated_at": "2027-01-01 03:22:47"
     },
     {
       "unique_id": "SteinsGS01_4074",
