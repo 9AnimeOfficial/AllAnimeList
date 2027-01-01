@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:58:32",
+  "updated_at": "2027-01-01 11:58:37",
   "total_anime": 58,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
       "title": "86 Eighty-Six Season 01 Part 1",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 26,
       "total_episodes_list": 11,
       "uploaded_episode_ids": [
@@ -21,10 +21,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP11.5"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 11:58:32"
+      "updated_at": "2027-01-01 11:58:37"
     },
     {
       "unique_id": "AML_3401",
