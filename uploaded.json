@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:33:20",
+  "updated_at": "2027-01-01 08:34:22",
   "total_anime": 50,
   "data": [
     {
@@ -1078,16 +1078,17 @@
       "unique_id": "StrangerTTFS01_3062",
       "title": "Stranger Things: Tales from '85 Season 01",
       "db": 5,
-      "episodes_uploaded": 3,
+      "episodes_uploaded": 4,
       "total_episodes_download": 10,
       "total_episodes_list": 10,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
-        "EP03"
+        "EP03",
+        "EP05"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 08:33:20"
+      "updated_at": "2027-01-01 08:34:22"
     },
     {
       "unique_id": "TheADS03_3923",
