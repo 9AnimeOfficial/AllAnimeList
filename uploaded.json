@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:10:08",
+  "updated_at": "2027-01-01 12:10:52",
   "total_anime": 58,
   "data": [
     {
@@ -39,7 +39,7 @@
         "EP23"
       ],
       "status": "complete",
-      "updated_at": "2027-01-01 12:10:08"
+      "updated_at": "2027-01-01 12:10:52"
     },
     {
       "unique_id": "AML_3401",
