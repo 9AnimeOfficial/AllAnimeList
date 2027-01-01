@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:17:07",
-  "total_anime": 52,
+  "updated_at": "2027-01-01 09:19:11",
+  "total_anime": 53,
   "data": [
     {
       "unique_id": "AML_3401",
@@ -1341,6 +1341,19 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 07:59:20"
+    },
+    {
+      "unique_id": "TheROTSHS02_2917",
+      "title": "The Rising of the Shield Hero Season 02",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 13,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 09:19:11"
     },
     {
       "unique_id": "TheROTSHS04_3334",
