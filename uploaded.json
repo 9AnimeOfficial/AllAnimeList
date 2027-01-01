@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 02:59:59",
+  "updated_at": "2027-01-01 03:00:00",
   "total_anime": 29,
   "data": [
     {
@@ -332,7 +332,7 @@
         "EP72"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 02:59:59"
+      "updated_at": "2027-01-01 03:00:00"
     },
     {
       "unique_id": "BlueBS02_3858",
