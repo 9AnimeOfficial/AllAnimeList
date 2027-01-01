@@ -2,7 +2,7 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2027-01-01 13:19:31",
+ "updated_at": "2027-01-01 16:25:22",
  "data": [
   {
    "id": 3932,
@@ -15,7 +15,7 @@
     "firefly-wedding"
    ],
    "title": "Firefly Wedding Season 01",
-   "multi_audio": 9,
+   "multi_audio": 10,
    "episodes": [
     {
      "episode": "01",
@@ -387,7 +387,7 @@
     },
     {
      "episode": "09",
-     "label": "Episode: 09 [New]",
+     "label": "Episode: 09",
      "qualities": {
       "480P x264": [
        {
@@ -430,9 +430,55 @@
        }
       ]
      }
+    },
+    {
+     "episode": "10",
+     "label": "Episode: 10 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/njjsr12wor3w2rj"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/owf715bAQy7KIJF"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/q7n61oo1qsqgdih"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/gSLQnNklXkirXE3"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/9iidiipzi11dj1z"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/kMQQRBTJ4BJbEC0"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/rdcptrv9largnuh"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/TdaALFrgs6Di3pn"
+       }
+      ]
+     }
     }
    ],
-   "updated_at": "2026-12-29 04:52:06"
+   "updated_at": "2027-01-01 16:24:06"
   },
   {
    "id": 3923,
@@ -445,7 +491,7 @@
     "the-apothecary-diaries-season-3"
    ],
    "title": "The Apothecary Diaries Season 03",
-   "multi_audio": 10,
+   "multi_audio": 11,
    "episodes": [
     {
      "episode": "01",
@@ -863,7 +909,7 @@
     },
     {
      "episode": "10",
-     "label": "Episode: 10 [New]",
+     "label": "Episode: 10",
      "qualities": {
       "480P x264": [
        {
@@ -906,9 +952,55 @@
        }
       ]
      }
+    },
+    {
+     "episode": "11",
+     "label": "Episode: 11 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vqnnxjzzvps6knn"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/jk8JcPIxW5ZYM2n"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/5ypktdenuf151n2"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/DX9EhOrhGBlUWvx"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/or57lxrlxcrecni"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/cc2cPytSLEavHzR"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/twiy89vjdacefji"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/y5ENeT7ro87tMP9"
+       }
+      ]
+     }
     }
    ],
-   "updated_at": "2026-12-29 04:52:06"
+   "updated_at": "2027-01-01 16:24:07"
   },
   {
    "id": 3989,
@@ -1341,16 +1433,50 @@
      "episode": "10",
      "label": "Episode: 10 [New]",
      "qualities": {
-      "1080p": [
+      "480P x264": [
        {
         "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/u2adruv1hyfj181"
+        "url": "https://hubcloud.mov/drive/v4exy19ryuf9xq4"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/tUttyqj2F4r3SDu"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/jnfer0r03to3l3r"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/zIX1tEgZWKlq494"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zzj3noyzed6vwzk"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/wvGQrel2729dhFE"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/nxalwwglpauhfpf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/iTWFxB3I2lYMKgN"
        }
       ]
      }
     }
    ],
-   "updated_at": "2027-01-01 13:18:15"
+   "updated_at": "2027-01-01 16:24:07"
   },
   {
    "id": 3939,

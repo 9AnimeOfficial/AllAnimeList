@@ -2,7 +2,7 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2027-01-01 13:19:31",
+ "updated_at": "2027-01-01 16:25:22",
  "data": [
   {
    "id": 3932,
@@ -25,12 +25,12 @@
    "status": "Airing",
    "score": "7.70",
    "mal_id": "63293",
-   "multi_audio": 9,
+   "multi_audio": 10,
    "episodes": "12",
    "ani_id": "205909",
    "source": "Manga",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
-   "updated_at": "2026-12-29 04:52:06",
+   "updated_at": "2027-01-01 16:24:06",
    "genres": [
     "Drama",
     "Romance",
@@ -94,12 +94,12 @@
    "status": "Airing",
    "score": "8.40",
    "mal_id": "61987",
-   "multi_audio": 10,
+   "multi_audio": 11,
    "episodes": "24",
    "ani_id": "195516",
    "source": "Light novel",
    "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
-   "updated_at": "2026-12-29 04:52:06",
+   "updated_at": "2027-01-01 16:24:07",
    "genres": [
     "Comedy",
     "Drama",
