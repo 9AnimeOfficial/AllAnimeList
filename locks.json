@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31 16:56:31",
+  "updated_at": "2027-01-01 02:48:01",
   "active_count": 1,
   "locks": {
-    "BleachS01_2569": {
-      "worker_id": "ip-10-40-11-27-d921f7",
-      "host": "ip-10-40-11-27",
-      "title": "Bleach Season 01-05",
-      "db": 5,
-      "claimed_at": "2026-12-31 16:12:58",
-      "heartbeat_at": "2026-12-31 16:56:31",
-      "expires_at": 1798737091.5193603
+    "AladdinTAS_4125": {
+      "worker_id": "ip-10-40-14-43-99acfb",
+      "host": "ip-10-40-14-43",
+      "title": "Aladdin The Animated Series (1994)",
+      "db": 6,
+      "claimed_at": "2027-01-01 02:48:01",
+      "heartbeat_at": "2027-01-01 02:48:01",
+      "expires_at": 1798772581.8957438
     }
   }
 }
