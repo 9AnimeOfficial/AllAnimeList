@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:30:06",
+  "updated_at": "2027-01-01 08:30:20",
   "total_anime": 49,
   "data": [
     {
@@ -462,7 +462,7 @@
       "unique_id": "CellsAWS02_3117",
       "title": "Cells at Work! Season 02",
       "db": 5,
-      "episodes_uploaded": 7,
+      "episodes_uploaded": 8,
       "total_episodes_download": 8,
       "total_episodes_list": 8,
       "uploaded_episode_ids": [
@@ -472,10 +472,11 @@
         "EP04",
         "EP05",
         "EP06",
-        "EP07"
+        "EP07",
+        "EP08"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-01 08:30:06"
+      "status": "complete",
+      "updated_at": "2027-01-01 08:30:20"
     },
     {
       "unique_id": "CinderellaCS02_3616",
