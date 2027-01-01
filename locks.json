@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:50:52",
+  "updated_at": "2027-01-01 11:54:12",
   "active_count": 1,
   "locks": {
     "86ESSP01P1_2833": {
@@ -9,8 +9,8 @@
       "title": "86 Eighty-Six Season 01 Part 1",
       "db": 5,
       "claimed_at": "2027-01-01 11:50:52",
-      "heartbeat_at": "2027-01-01 11:50:52",
-      "expires_at": 1798805152.2773657
+      "heartbeat_at": "2027-01-01 11:54:12",
+      "expires_at": 1798805352.6772804
     }
   }
 }
