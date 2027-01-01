@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:56:43",
-  "total_anime": 33,
+  "updated_at": "2027-01-01 03:57:41",
+  "total_anime": 34,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -123,6 +123,19 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 02:49:32"
+    },
+    {
+      "unique_id": "BakiHS01_3539",
+      "title": "Baki Hanma Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 03:57:41"
     },
     {
       "unique_id": "BassXMS01_3982",
