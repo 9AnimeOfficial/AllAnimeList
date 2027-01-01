@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:13:01",
-  "active_count": 1,
+  "updated_at": "2027-01-01 07:25:51",
+  "active_count": 2,
   "locks": {
     "OnePEAS22_2954": {
       "worker_id": "6c53d3698d6c-e59322",
@@ -11,6 +11,15 @@
       "claimed_at": "2027-01-01 07:13:01",
       "heartbeat_at": "2027-01-01 07:13:01",
       "expires_at": 1798788481.7349637
+    },
+    "DorohedoroS01_3034": {
+      "worker_id": "df35c9e5e3f9-8fe78b",
+      "host": "df35c9e5e3f9",
+      "title": "Dorohedoro Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-01 07:25:51",
+      "heartbeat_at": "2027-01-01 07:25:51",
+      "expires_at": 1798789251.1966228
     }
   }
 }
