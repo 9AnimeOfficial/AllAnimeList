@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 14:08:44",
+  "updated_at": "2027-01-01 14:14:57",
   "active_count": 1,
   "locks": {
     "TokyoGAS02_2622": {
@@ -9,8 +9,8 @@
       "title": "Tokyo Ghoul √A Season 02",
       "db": 5,
       "claimed_at": "2027-01-01 14:08:44",
-      "heartbeat_at": "2027-01-01 14:08:44",
-      "expires_at": 1798813424.72983
+      "heartbeat_at": "2027-01-01 14:14:57",
+      "expires_at": 1798813797.0246842
     }
   }
 }
