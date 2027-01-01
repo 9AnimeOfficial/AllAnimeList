@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:39:17",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 08:39:18",
+  "active_count": 1,
+  "locks": {
+    "SentencedTBAHS01_2512": {
+      "worker_id": "ip-10-40-14-141-0ad424",
+      "host": "ip-10-40-14-141",
+      "title": "Sentenced to Be a Hero Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-01 08:39:18",
+      "heartbeat_at": "2027-01-01 08:39:18",
+      "expires_at": 1798793658.6322646
+    }
+  }
 }
