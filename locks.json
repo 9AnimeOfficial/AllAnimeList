@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:14:22",
+  "updated_at": "2027-01-01 11:18:21",
   "active_count": 1,
   "locks": {
     "GintamaS01_2822": {
@@ -9,8 +9,8 @@
       "title": "Gintama Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 11:14:22",
-      "heartbeat_at": "2027-01-01 11:14:22",
-      "expires_at": 1798802962.7625403
+      "heartbeat_at": "2027-01-01 11:18:21",
+      "expires_at": 1798803201.9351
     }
   }
 }
