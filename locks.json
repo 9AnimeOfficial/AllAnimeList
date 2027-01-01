@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:37:51",
-  "active_count": 1,
-  "locks": {
-    "KurokoSBS01_3428": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "Kuroko's Basketball Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 05:22:59",
-      "heartbeat_at": "2027-01-01 05:37:51",
-      "expires_at": 1798782771.6987834
-    }
-  }
+  "updated_at": "2027-01-01 05:40:08",
+  "active_count": 0,
+  "locks": {}
 }
