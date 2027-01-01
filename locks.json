@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:34:21",
+  "updated_at": "2027-01-01 08:38:31",
   "active_count": 1,
   "locks": {
     "StrangerTTFS01_3062": {
@@ -9,8 +9,8 @@
       "title": "Stranger Things: Tales from '85 Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 08:31:08",
-      "heartbeat_at": "2027-01-01 08:34:21",
-      "expires_at": 1798793361.4677753
+      "heartbeat_at": "2027-01-01 08:38:31",
+      "expires_at": 1798793611.5087569
     }
   }
 }
