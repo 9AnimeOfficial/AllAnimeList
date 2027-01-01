@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:09:02",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 11:09:03",
+  "active_count": 1,
+  "locks": {
+    "DonTTWMMNS02_2897": {
+      "worker_id": "ip-10-40-5-88-a92842",
+      "host": "ip-10-40-5-88",
+      "title": "Don't Toy with Me, Miss Nagatoro Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-01 11:09:03",
+      "heartbeat_at": "2027-01-01 11:09:03",
+      "expires_at": 1798802643.606616
+    }
+  }
 }
