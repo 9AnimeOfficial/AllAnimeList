@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:50:51",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 11:50:52",
+  "active_count": 1,
+  "locks": {
+    "86ESSP01P1_2833": {
+      "worker_id": "ip-10-40-5-88-a92842",
+      "host": "ip-10-40-5-88",
+      "title": "86 Eighty-Six Season 01 Part 1",
+      "db": 5,
+      "claimed_at": "2027-01-01 11:50:52",
+      "heartbeat_at": "2027-01-01 11:50:52",
+      "expires_at": 1798805152.2773657
+    }
+  }
 }
