@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:49:47",
+  "updated_at": "2027-01-01 07:52:47",
   "active_count": 1,
   "locks": {
     "DorohedoroS01_3034": {
@@ -9,8 +9,8 @@
       "title": "Dorohedoro Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 07:46:25",
-      "heartbeat_at": "2027-01-01 07:49:47",
-      "expires_at": 1798790687.312941
+      "heartbeat_at": "2027-01-01 07:52:47",
+      "expires_at": 1798790867.408964
     }
   }
 }
