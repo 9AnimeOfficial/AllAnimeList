@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:33:42",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 12:33:43",
+  "active_count": 1,
+  "locks": {
+    "BOFURIIDTWTGHSILMOMDS01_2429": {
+      "worker_id": "ip-10-40-5-88-a92842",
+      "host": "ip-10-40-5-88",
+      "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-01 12:33:43",
+      "heartbeat_at": "2027-01-01 12:33:43",
+      "expires_at": 1798807723.5335562
+    }
+  }
 }
