@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:59:25",
+  "updated_at": "2027-01-01 05:00:10",
   "total_anime": 37,
   "data": [
     {
@@ -686,7 +686,7 @@
         "EPSpecial_Episode"
       ],
       "status": "complete",
-      "updated_at": "2027-01-01 04:59:25"
+      "updated_at": "2027-01-01 05:00:10"
     },
     {
       "unique_id": "NarutoSS17_3910",
