@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:16:21",
-  "active_count": 1,
-  "locks": {
-    "DetectiveCS04_2938": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Detective Conan Season 04",
-      "db": 5,
-      "claimed_at": "2027-01-01 09:08:49",
-      "heartbeat_at": "2027-01-01 09:16:21",
-      "expires_at": 1798795881.8752582
-    }
-  }
+  "updated_at": "2027-01-01 09:17:08",
+  "active_count": 0,
+  "locks": {}
 }
