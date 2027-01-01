@@ -1,8 +1,21 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:40:06",
-  "total_anime": 40,
+  "updated_at": "2027-01-01 05:42:08",
+  "total_anime": 41,
   "data": [
+    {
+      "unique_id": "AML_3401",
+      "title": "A Magnificent Life (2025)",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 1,
+      "total_episodes_list": null,
+      "uploaded_episode_ids": [
+        "EPMovie"
+      ],
+      "status": "complete",
+      "updated_at": "2027-01-01 05:42:08"
+    },
     {
       "unique_id": "AWLBAS02_3898",
       "title": "A Wild Last Boss Appeared! Season 02",
