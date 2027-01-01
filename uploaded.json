@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:53:50",
+  "updated_at": "2027-01-01 07:53:52",
   "total_anime": 46,
   "data": [
     {
@@ -529,7 +529,7 @@
         "EP13"
       ],
       "status": "complete",
-      "updated_at": "2027-01-01 07:53:50"
+      "updated_at": "2027-01-01 07:53:52"
     },
     {
       "unique_id": "DragonBSBS01_3997",
