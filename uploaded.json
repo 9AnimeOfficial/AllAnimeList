@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:49:42",
-  "total_anime": 32,
+  "updated_at": "2027-01-01 03:50:50",
+  "total_anime": 33,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -395,6 +395,19 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-30 07:43:03"
+    },
+    {
+      "unique_id": "CinderellaCS02_3616",
+      "title": "Cinderella Chef Season 02",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 03:50:50"
     },
     {
       "unique_id": "ClassroomOTES04_3269",
