@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:00:13",
+  "updated_at": "2027-01-01 05:04:23",
   "active_count": 1,
   "locks": {
     "RebornAAVMINWTDS03_3019": {
@@ -9,8 +9,8 @@
       "title": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 03",
       "db": 5,
       "claimed_at": "2027-01-01 05:00:13",
-      "heartbeat_at": "2027-01-01 05:00:13",
-      "expires_at": 1798780513.3733845
+      "heartbeat_at": "2027-01-01 05:04:23",
+      "expires_at": 1798780763.0425115
     }
   }
 }
