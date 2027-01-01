@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:09:03",
+  "updated_at": "2027-01-01 11:12:26",
   "active_count": 1,
   "locks": {
     "DonTTWMMNS02_2897": {
@@ -9,8 +9,8 @@
       "title": "Don't Toy with Me, Miss Nagatoro Season 02",
       "db": 5,
       "claimed_at": "2027-01-01 11:09:03",
-      "heartbeat_at": "2027-01-01 11:09:03",
-      "expires_at": 1798802643.606616
+      "heartbeat_at": "2027-01-01 11:12:26",
+      "expires_at": 1798802846.2729685
     }
   }
 }
