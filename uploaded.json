@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:40:57",
+  "updated_at": "2027-01-01 03:41:59",
   "total_anime": 32,
   "data": [
     {
@@ -691,7 +691,7 @@
       "unique_id": "SparksOTS01_3393",
       "title": "Sparks of Tomorrow Season 01",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -701,11 +701,12 @@
         "EP04",
         "EP05",
         "EP06",
+        "EP07",
         "EP08",
         "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 03:40:57"
+      "updated_at": "2027-01-01 03:41:59"
     },
     {
       "unique_id": "SteinsGS01_4074",
