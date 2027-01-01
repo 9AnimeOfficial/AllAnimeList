@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:09:29",
-  "active_count": 1,
-  "locks": {
-    "ReleaseTWS01_2913": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Release That Witch Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 07:53:54",
-      "heartbeat_at": "2027-01-01 08:09:29",
-      "expires_at": 1798791869.879075
-    }
-  }
+  "updated_at": "2027-01-01 08:12:43",
+  "active_count": 0,
+  "locks": {}
 }
