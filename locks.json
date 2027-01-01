@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:11:21",
-  "active_count": 1,
-  "locks": {
-    "KarnaTGS01_3124": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "Karna the Guardian Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 04:04:37",
-      "heartbeat_at": "2027-01-01 04:11:21",
-      "expires_at": 1798777581.801565
-    }
-  }
+  "updated_at": "2027-01-01 04:13:26",
+  "active_count": 0,
+  "locks": {}
 }
