@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:46:56",
-  "active_count": 1,
-  "locks": {
-    "SparksOTS01_3393": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "Sparks of Tomorrow Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 03:30:24",
-      "heartbeat_at": "2027-01-01 03:46:56",
-      "expires_at": 1798776116.8883355
-    }
-  }
+  "updated_at": "2027-01-01 03:49:44",
+  "active_count": 0,
+  "locks": {}
 }
