@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:47:37",
+  "updated_at": "2027-01-01 09:47:49",
   "total_anime": 54,
   "data": [
     {
@@ -645,7 +645,7 @@
       "unique_id": "FireFS03_1576",
       "title": "Fire Force Season 03",
       "db": 5,
-      "episodes_uploaded": 13,
+      "episodes_uploaded": 14,
       "total_episodes_download": 25,
       "total_episodes_list": 24,
       "uploaded_episode_ids": [
@@ -661,10 +661,11 @@
         "EP10",
         "EP11",
         "EP12",
+        "EP13",
         "EP15"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 09:47:37"
+      "updated_at": "2027-01-01 09:47:49"
     },
     {
       "unique_id": "FireflyWS01_3932",
