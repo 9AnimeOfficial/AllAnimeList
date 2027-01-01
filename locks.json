@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:28:41",
+  "updated_at": "2027-01-01 04:31:52",
   "active_count": 1,
   "locks": {
     "TokyoGS01_3494": {
@@ -9,8 +9,8 @@
       "title": "Tokyo Ghoul Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 04:13:28",
-      "heartbeat_at": "2027-01-01 04:28:41",
-      "expires_at": 1798778621.5645611
+      "heartbeat_at": "2027-01-01 04:31:52",
+      "expires_at": 1798778812.5506275
     }
   }
 }
