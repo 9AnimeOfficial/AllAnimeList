@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:20:03",
+  "updated_at": "2027-01-01 12:23:28",
   "active_count": 1,
   "locks": {
     "TonikawaOTMFYS01_2809": {
@@ -9,8 +9,8 @@
       "title": "Tonikawa: Over The Moon For You Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 12:16:41",
-      "heartbeat_at": "2027-01-01 12:20:03",
-      "expires_at": 1798806903.9526875
+      "heartbeat_at": "2027-01-01 12:23:28",
+      "expires_at": 1798807108.8567235
     }
   }
 }
