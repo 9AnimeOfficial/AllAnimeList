@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 10:32:44",
+  "updated_at": "2027-01-01 11:09:01",
   "total_anime": 55,
   "data": [
     {
@@ -954,7 +954,7 @@
       "unique_id": "OnePEAS22_2954",
       "title": "One Piece: Egghead Arc Season 22",
       "db": 5,
-      "episodes_uploaded": 50,
+      "episodes_uploaded": 66,
       "total_episodes_download": 66,
       "total_episodes_list": 67,
       "uploaded_episode_ids": [
@@ -1007,10 +1007,26 @@
         "EP48",
         "EP49",
         "EP50",
-        "EP51"
+        "EP51",
+        "EP52",
+        "EP53",
+        "EP54",
+        "EP55",
+        "EP56",
+        "EP57",
+        "EP58",
+        "EP59",
+        "EP60",
+        "EP61",
+        "EP62",
+        "EP63",
+        "EP64",
+        "EP65",
+        "EP66",
+        "EP67"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 08:16:36"
+      "updated_at": "2027-01-01 11:09:01"
     },
     {
       "unique_id": "PsyrenS01_3931",
