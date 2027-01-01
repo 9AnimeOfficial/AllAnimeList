@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:23:20",
-  "active_count": 1,
-  "locks": {
-    "CellsAWCBS01_3116": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Cells at Work! CODE BLACK! Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 08:12:44",
-      "heartbeat_at": "2027-01-01 08:23:20",
-      "expires_at": 1798792700.3867867
-    }
-  }
+  "updated_at": "2027-01-01 08:25:55",
+  "active_count": 0,
+  "locks": {}
 }
