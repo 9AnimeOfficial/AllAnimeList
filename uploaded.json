@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:27:30",
+  "updated_at": "2027-01-01 05:29:20",
   "total_anime": 40,
   "data": [
     {
@@ -638,7 +638,7 @@
       "unique_id": "KurokoSBS01_3428",
       "title": "Kuroko's Basketball Season 01",
       "db": 5,
-      "episodes_uploaded": 9,
+      "episodes_uploaded": 10,
       "total_episodes_download": 26,
       "total_episodes_list": 25,
       "uploaded_episode_ids": [
@@ -650,10 +650,11 @@
         "EP06",
         "EP07",
         "EP08",
-        "EP09"
+        "EP09",
+        "EP10"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 05:27:30"
+      "updated_at": "2027-01-01 05:29:20"
     },
     {
       "unique_id": "LegoOPS01_3827",
