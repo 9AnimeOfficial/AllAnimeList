@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:32:46",
-  "total_anime": 36,
+  "updated_at": "2027-01-01 04:36:07",
+  "total_anime": 37,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -663,6 +663,19 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 08:03:22"
+    },
+    {
+      "unique_id": "MyHAS08_2195",
+      "title": "My Hero Academia Season 08",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 11,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 04:36:07"
     },
     {
       "unique_id": "NarutoSS17_3910",
