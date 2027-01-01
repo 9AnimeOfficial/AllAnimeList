@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:48:35",
+  "updated_at": "2027-01-01 11:49:56",
   "total_anime": 57,
   "data": [
     {
@@ -752,7 +752,7 @@
       "unique_id": "GintamaS01_2822",
       "title": "Gintama Season 01",
       "db": 5,
-      "episodes_uploaded": 45,
+      "episodes_uploaded": 46,
       "total_episodes_download": 48,
       "total_episodes_list": 49,
       "uploaded_episode_ids": [
@@ -800,10 +800,11 @@
         "EP43",
         "EP44",
         "EP45",
-        "EP46"
+        "EP46",
+        "EP47"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 11:48:35"
+      "updated_at": "2027-01-01 11:49:56"
     },
     {
       "unique_id": "GintamaS02_2825",
