@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:16:36",
-  "total_anime": 47,
+  "updated_at": "2027-01-01 08:16:42",
+  "total_anime": 48,
   "data": [
     {
       "unique_id": "AML_3401",
@@ -432,6 +432,19 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-30 07:43:03"
+    },
+    {
+      "unique_id": "CellsAWCBS01_3116",
+      "title": "Cells at Work! CODE BLACK! Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 13,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 08:16:42"
     },
     {
       "unique_id": "CinderellaCS02_3616",
