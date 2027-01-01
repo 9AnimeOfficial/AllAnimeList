@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:53:54",
+  "updated_at": "2027-01-01 07:59:33",
   "active_count": 1,
   "locks": {
     "ReleaseTWS01_2913": {
@@ -9,8 +9,8 @@
       "title": "Release That Witch Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 07:53:54",
-      "heartbeat_at": "2027-01-01 07:53:54",
-      "expires_at": 1798790934.833791
+      "heartbeat_at": "2027-01-01 07:59:33",
+      "expires_at": 1798791273.6295776
     }
   }
 }
