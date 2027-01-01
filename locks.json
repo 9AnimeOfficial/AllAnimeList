@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:29:38",
+  "updated_at": "2027-01-01 12:32:46",
   "active_count": 1,
   "locks": {
     "KomiCTCS01_2761": {
@@ -9,8 +9,8 @@
       "title": "Komi Can't Communicate Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 12:24:21",
-      "heartbeat_at": "2027-01-01 12:29:38",
-      "expires_at": 1798807478.9959462
+      "heartbeat_at": "2027-01-01 12:32:46",
+      "expires_at": 1798807666.4861934
     }
   }
 }
