@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:32:48",
+  "updated_at": "2027-01-01 04:36:06",
   "active_count": 1,
   "locks": {
     "MyHAS08_2195": {
@@ -9,8 +9,8 @@
       "title": "My Hero Academia Season 08",
       "db": 5,
       "claimed_at": "2027-01-01 04:32:48",
-      "heartbeat_at": "2027-01-01 04:32:48",
-      "expires_at": 1798778868.934776
+      "heartbeat_at": "2027-01-01 04:36:06",
+      "expires_at": 1798779066.613378
     }
   }
 }
