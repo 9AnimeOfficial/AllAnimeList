@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:32:25",
+  "updated_at": "2027-01-01 07:35:37",
   "active_count": 2,
   "locks": {
     "DorohedoroS01_3034": {
@@ -18,8 +18,8 @@
       "title": "One Piece: Egghead Arc Season 22",
       "db": 5,
       "claimed_at": "2027-01-01 07:32:25",
-      "heartbeat_at": "2027-01-01 07:32:25",
-      "expires_at": 1798789645.2097287
+      "heartbeat_at": "2027-01-01 07:35:37",
+      "expires_at": 1798789837.574371
     }
   }
 }
