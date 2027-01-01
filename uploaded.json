@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:16:04",
+  "updated_at": "2027-01-01 04:16:18",
   "total_anime": 36,
   "data": [
     {
@@ -1027,15 +1027,16 @@
       "unique_id": "TokyoGS01_3494",
       "title": "Tokyo Ghoul Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 04:16:04"
+      "updated_at": "2027-01-01 04:16:18"
     }
   ]
 }
