@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:39:08",
+  "updated_at": "2027-01-01 09:42:57",
   "active_count": 1,
   "locks": {
     "FireFS03_1576": {
@@ -9,8 +9,8 @@
       "title": "Fire Force Season 03",
       "db": 5,
       "claimed_at": "2027-01-01 09:32:21",
-      "heartbeat_at": "2027-01-01 09:39:08",
-      "expires_at": 1798797248.6821542
+      "heartbeat_at": "2027-01-01 09:42:57",
+      "expires_at": 1798797477.2373798
     }
   }
 }
