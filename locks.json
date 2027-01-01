@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:51:01",
+  "updated_at": "2027-01-01 12:55:48",
   "active_count": 1,
   "locks": {
     "BOFURIIDTWTGHSILMOMDS01_2429": {
@@ -9,8 +9,8 @@
       "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 12:33:43",
-      "heartbeat_at": "2027-01-01 12:51:01",
-      "expires_at": 1798808761.1198466
+      "heartbeat_at": "2027-01-01 12:55:48",
+      "expires_at": 1798809048.353194
     }
   }
 }
