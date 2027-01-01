@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:56:45",
+  "updated_at": "2027-01-01 04:00:00",
   "active_count": 1,
   "locks": {
     "BakiHS01_3539": {
@@ -9,8 +9,8 @@
       "title": "Baki Hanma Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 03:56:45",
-      "heartbeat_at": "2027-01-01 03:56:45",
-      "expires_at": 1798776705.95846
+      "heartbeat_at": "2027-01-01 04:00:00",
+      "expires_at": 1798776900.017213
     }
   }
 }
