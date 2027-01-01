@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:51:27",
+  "updated_at": "2027-01-01 07:52:40",
   "total_anime": 46,
   "data": [
     {
@@ -510,7 +510,7 @@
       "unique_id": "DorohedoroS01_3034",
       "title": "Dorohedoro Season 01",
       "db": 5,
-      "episodes_uploaded": 9,
+      "episodes_uploaded": 10,
       "total_episodes_download": 13,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -522,10 +522,11 @@
         "EP06",
         "EP07",
         "EP08",
-        "EP09"
+        "EP09",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 07:51:27"
+      "updated_at": "2027-01-01 07:52:40"
     },
     {
       "unique_id": "DragonBSBS01_3997",
