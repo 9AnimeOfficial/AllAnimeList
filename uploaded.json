@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:13:24",
+  "updated_at": "2027-01-01 09:13:49",
   "total_anime": 52,
   "data": [
     {
@@ -534,7 +534,7 @@
       "unique_id": "DetectiveCS04_2938",
       "title": "Detective Conan Season 04",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 11,
       "total_episodes_list": 29,
       "uploaded_episode_ids": [
@@ -545,10 +545,11 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 09:13:24"
+      "updated_at": "2027-01-01 09:13:49"
     },
     {
       "unique_id": "DevilsCS01_3989",
