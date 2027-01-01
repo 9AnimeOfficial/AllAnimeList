@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:58:11",
-  "active_count": 1,
-  "locks": {
-    "MyHAS08_2195": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "My Hero Academia Season 08",
-      "db": 5,
-      "claimed_at": "2027-01-01 04:32:48",
-      "heartbeat_at": "2027-01-01 04:58:11",
-      "expires_at": 1798780391.220732
-    }
-  }
+  "updated_at": "2027-01-01 05:00:12",
+  "active_count": 0,
+  "locks": {}
 }
