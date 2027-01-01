@@ -2,8 +2,1356 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-31 18:51:28",
+ "updated_at": "2027-01-01 13:19:31",
  "data": [
+  {
+   "id": 3932,
+   "unique_id": "FireflyWS01_3932",
+   "db": 5,
+   "mal_id": "63293",
+   "ani_id": "205909",
+   "slug": "firefly-wedding-season-01-hindi-multi-audio",
+   "adh_slugs": [
+    "firefly-wedding"
+   ],
+   "title": "Firefly Wedding Season 01",
+   "multi_audio": 9,
+   "episodes": [
+    {
+     "episode": "01",
+     "label": "Episode: 01",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/1nzurunn6tlzuve"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/aJQYoi0Uk9eBOCm"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/pxo1lx6pohzoxmc"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/CpLoPlfVoMs2SDO"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vjmjc2aiccjoig2"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/TWPGkh5tGN6TAQ3"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/cnaddzjoxnhnxgd"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/XveCZAoWGazHKuH"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "02",
+     "label": "Episode: 02",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/55viuadwk5zaoa9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/y6knasDQzRoP3zn"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/4nrlys50zegtmel"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/VqjmS0fTHVRT3Oo"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/soaahkkgu8mdoz8"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/iEcEzdFWaNV7lTu"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/fhlejgstoiaffw7"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/o5ezr9iPzsMwQnU"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "03",
+     "label": "Episode: 03",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/5vevkwwpwmsded1"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Bz6poiyqinMk1MK"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/oewtdmvuqotwu9d"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/N6WHccXSO4HiqET"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zb3papaq3wjyzwv"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/2tWs2nKEfX4YEnE"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/mah4mhmlgmmmwmu"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/aKAfhvkIgFTHlFe"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "04",
+     "label": "Episode: 04",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zhnqyfhtffgn1hs"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Bor0E5lUDBsOcgq"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ae1eahpe4hihfqr"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/52Dl6hpI4Ltp55a"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/f6pfid8rko8shi8"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/riCVazWq4Umq8Mf"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/nmvm2iyvmymmoz9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/GL1yH6ZBqPd6YrH"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "05",
+     "label": "Episode: 05",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/1jmj929orrpyyvm"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/dGG3xiSRZWdOnnC"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/gwybtnhw51ngvw1"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/jJZHDtEDjGSXsgx"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/rcklcffyp8u4z0y"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/0Mz01P7IwxBjoGB"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zc2is1ahrzwitbx"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/LS8CL4ImofqgiKt"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "06",
+     "label": "Episode: 06",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ixs7wsaxttw2at3"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/N8ZFMT104FToSwA"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/wp8yl1o12jqwlw8"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/9VVcRK7bMwqqXco"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/k2mmqigko5ibddf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/INYZaR0kZpqEiWr"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/f2lytqmklydmzsq"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Bv188Hd2ZcRP303"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "07",
+     "label": "Episode: 07",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/jjj2mgjusgbgze0"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/2OVfKEsQktacMaZ"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/jhopkkprnfqi1p0"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Zf3DaV2Q7YNHm39"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/tlrjojjtpr3gk2y"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/yxyGFPNbo6Yyxi4"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/7y6odf1xdl731or"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/EPcGKBjsSJvmEtS"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "08",
+     "label": "Episode: 08",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/gp8r9ug33clctc0"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/WmMwcwnOte6tZFs"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/glm2dk2yegey2jt"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/NFjN0ZamlFpFtvZ"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ipoznzuxzpnnzj9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/rVNAQvC2z96wJhz"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/k23egg14gpg1qkj"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/YSQXolWcEe244zD"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "09",
+     "label": "Episode: 09 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/8zngquvh8x3heek"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/eJbK4mKw5lB2GwY"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/kjrm67gz1hzrfhx"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/QcAFZrATmDYmN9Q"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/xrirf1lnfcxflnt"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ozIRHLkahM3g5VK"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/aj9t1osyaoox3tk"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ePJ3aOpRB2Da7IO"
+       }
+      ]
+     }
+    }
+   ],
+   "updated_at": "2026-12-29 04:52:06"
+  },
+  {
+   "id": 3923,
+   "unique_id": "TheADS03_3923",
+   "db": 5,
+   "mal_id": "61987",
+   "ani_id": "195516",
+   "slug": "the-apothecary-diaries-season-3-hindi-multi-audio",
+   "adh_slugs": [
+    "the-apothecary-diaries-season-3"
+   ],
+   "title": "The Apothecary Diaries Season 03",
+   "multi_audio": 10,
+   "episodes": [
+    {
+     "episode": "01",
+     "label": "Episode: 01",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zqwrzrlplpw5paw"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/QZMCrraR9totImf"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/nzr3s8vvmzsrzqm"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/bBvOV6yIGW4faZy"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/eoh7t7tl1zr7r1t"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/E56y5FBIVnIu3fQ"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/5s07nu6a1ajusdd"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/5A3tEmGn3fYrQuk"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "02",
+     "label": "Episode: 02",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/6vikovl0xidfraf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/giPSAixRglRNnUE"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/m7pzx1xs7pxoiys"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/iwFCFiT3symYsOs"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/x6nkz5mkz6x64ti"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/vLUTCxdtBRD3iNR"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/3bcghbrrcoaamki"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/5uZiV4gEcBZoxak"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "03",
+     "label": "Episode: 03",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/iky5sakourhl4gx"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/etKYI9AaU59KLUU"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/sjrfxfcvthgdnrs"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Q0STchV8W6V75vs"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/l1f9x1lwiwbbw9f"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/XdLQ9RAtRopgYhF"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/3yxjiiv0ajhvime"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/29xWTztgAOKAHx6"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "04",
+     "label": "Episode: 04",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ahz4dqd68nq6666"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/OHXK8MTw9acCPt7"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/cquaes6vegmhqtm"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/rHKZ2nxM8cvVqVS"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/7wspojpva8plyoo"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ByoOtQplHUykMpR"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/54o2yywmswoq4ox"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/4BdpGgUTpl8sQvv"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "05",
+     "label": "Episode: 05",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/yeebxecdtetqqkx"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/XjHupbSADC5rPKY"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zx5zcuxthjxjco4"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/LaIFrhxhOQjw9CD"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/mvspsepvo1vtpb7"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/HK1DHXAIzVctmBB"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/fzkwrzsoef0ufsh"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/KMblQ4WA9joUjn2"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "06",
+     "label": "Episode: 06",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/1hi22abhwqat118"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/EgSqE3WVhn3s1Q7"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/oiqaddrqxkrr1u9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/6no4MgS2l5hEXAA"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/af01qd0e1ewkadg"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/9yfv5RIFojCjxov"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ymfrj7ff1fxtzgg"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/KlEmczvM2nXRWAc"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "07",
+     "label": "Episode: 07",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/9g5vedua85k1d1h"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/SILloK0csaQhClP"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/2qw3xx3zjdjf3fy"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/zFH4JewHwqS5BcI"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ozmjy1avhsahhsa"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/vFMdhgyAYXEZBNZ"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/tza1qbhrtrtyunn"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/qrZVQf4puVnSeI1"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "08",
+     "label": "Episode: 08",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/sioqfixii3sxsia"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ueCyDu7INyZLkcX"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/gil1jjurpq1mfij"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/HAJJaatesMKNJHs"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/31jawp424vv1kvj"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/VYL1n7DbHQdQAJu"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vqwzzjkjggqgk1k"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/GA5QE0oPJONr28V"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "09",
+     "label": "Episode: 09",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/99nqqdjnsno1rnk"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/3QZRaGI7v7nAlXe"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/0ostxho9bsbm160"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/IjZ7t8sxUWlQodv"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/u88s891we4oh1fy"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/uTXof99GpY3vLHD"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zk9w4ciueu2xz9y"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/gNKQG7rcbHLqb7j"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "10",
+     "label": "Episode: 10 [New]",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/3xitppxxtex0coh"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/xNODdfKIc08u3Ab"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/eqgre3151157t36"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/eiPR6JawvJFPc2Q"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/keknki2ekn1kxx9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Mex8ESzfIBv1v99"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zlmfgli0n5in1x9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/nn3ubbI1FoOti8A"
+       }
+      ]
+     }
+    }
+   ],
+   "updated_at": "2026-12-29 04:52:06"
+  },
+  {
+   "id": 3989,
+   "unique_id": "DevilsCS01_3989",
+   "db": 5,
+   "mal_id": "63045",
+   "ani_id": "203275",
+   "slug": "devils-crest-season-01-hindi-multi-audio",
+   "adh_slugs": [
+    "devils-crest"
+   ],
+   "title": "Devils' Crest Season 01",
+   "multi_audio": 10,
+   "episodes": [
+    {
+     "episode": "01",
+     "label": "Episode: 01",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ammkydzmngrb3ng"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/VDAmtsh5repz8NE"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/bzqvqx18noqb8pq"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/gkDS5Gkg9wx3xaQ"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zq1mtxtzozxonoz"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/zFu6SJxDUpvJUxd"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/sltvqbws7sq7yys"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/XMPHQ0iDRpV1TPR"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "02",
+     "label": "Episode: 02",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/viggsty0lji4lnv"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/J06MnZBdHtkjNHO"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/i1l18c58pq55ivp"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Txbn0nFXuVEJIei"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/xt22ajhl21jbmah"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/2pCGl3UeAF7nMOA"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/kkcwb8lktlftukf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/2qpIPnDCFv9z05w"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "03",
+     "label": "Episode: 03",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/mmnmk8imggg5cqo"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/FZZyqCDKJ958Gxd"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vdr9vp8rz8dul38"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/LxTNhfTCSyBLSEH"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/9wp7glpf1wwqc1k"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/Q6WIDKE0i0481cB"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/kmgmawf0fqqmt52"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/1kqnEFWqvbOINe1"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "04",
+     "label": "Episode: 04",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ckc0arr05rpcett"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/2EVy5ORPUZ6DuLq"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/0avcc3v8utvau8j"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/WSy3ni2EqPoKQAW"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ktvpv8qcq9aacqj"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/cC22GjpDtmbQdha"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/yqusxynp3wwgz3f"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/zpZowPLEPCHU5Uc"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "05",
+     "label": "Episode: 05",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/laqgzgcnoo5wcoc"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/O9x8NZ04dWzCHUh"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/j4xxdjqnk11ookn"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/sUcxjzSEPGWitjt"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/hzp7zxh1q4f177z"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/rL3eDYYBmTa3iYQ"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/zvxtjzv0d1ftotz"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/wfnhtqMAeAwdtUH"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "06",
+     "label": "Episode: 06",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/trhcxpp0r031rdz"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/sHTKvtd8b1fpnRE"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/udrqyqk6rku0u9j"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/pHODKQEPZuMe301"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/73ezhf5hcgpicr3"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/4lVxWoOLp4KAtAU"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/dtdxncyatrgvba9"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/x75DMmdPljodhd3"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "07",
+     "label": "Episode: 07",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vcc5xhx7qf5mqgw"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/yTdL8Ijn3BaOyFL"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/e12m11wz1tleuao"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/6uR6RcSw5rBtfuk"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/lzgbtb4t3pgtaht"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/dxfEhSTziWGd6yH"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ttjb4qnn11fmx6i"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/ED2EYoQ3tHwRfZc"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "08",
+     "label": "Episode: 08",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/vzkitxgrwkw7xrl"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/007tOAMd5wPOVp0"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/uclt5gbk9xlt4vf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/nDqCAtXKKHuzY4j"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/0wxlr0ugiedayrx"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/PKwC43quY1Mw869"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/uzvfanyz1elajp3"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/GrubgR0R1MGHjua"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "09",
+     "label": "Episode: 09",
+     "qualities": {
+      "480P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/fel3dyyje3fpznf"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/LgvQ8i46VWjFy2T"
+       }
+      ],
+      "720P x264": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/bg1eze18r8fxspz"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/eHkd4m9gmTd3J9V"
+       }
+      ],
+      "1080P x265 10bit": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/bn5izjjirl1l5oq"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/eMmtDmfUbpT2EXA"
+       }
+      ],
+      "1080P x264 HQ": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/ilr6twkf8buak6r"
+       },
+       {
+        "host": "GDF",
+        "url": "https://gdflix.vip/file/QOtnt0C8vq8Cz10"
+       }
+      ]
+     }
+    },
+    {
+     "episode": "10",
+     "label": "Episode: 10 [New]",
+     "qualities": {
+      "1080p": [
+       {
+        "host": "Hcloud",
+        "url": "https://hubcloud.mov/drive/u2adruv1hyfj181"
+       }
+      ]
+     }
+    }
+   ],
+   "updated_at": "2027-01-01 13:18:15"
+  },
   {
    "id": 3939,
    "unique_id": "TheISSRTWS02_3939",
@@ -9069,1342 +10417,6 @@
        {
         "host": "GDF",
         "url": "https://gdflix.vip/file/SvWskCYYw5LBHLr"
-       }
-      ]
-     }
-    }
-   ],
-   "updated_at": "2026-12-29 04:52:06"
-  },
-  {
-   "id": 3932,
-   "unique_id": "FireflyWS01_3932",
-   "db": 5,
-   "mal_id": "63293",
-   "ani_id": "205909",
-   "slug": "firefly-wedding-season-01-hindi-multi-audio",
-   "adh_slugs": [
-    "firefly-wedding"
-   ],
-   "title": "Firefly Wedding Season 01",
-   "multi_audio": 9,
-   "episodes": [
-    {
-     "episode": "01",
-     "label": "Episode: 01",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/1nzurunn6tlzuve"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/aJQYoi0Uk9eBOCm"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/pxo1lx6pohzoxmc"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/CpLoPlfVoMs2SDO"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/vjmjc2aiccjoig2"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/TWPGkh5tGN6TAQ3"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/cnaddzjoxnhnxgd"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/XveCZAoWGazHKuH"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "02",
-     "label": "Episode: 02",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/55viuadwk5zaoa9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/y6knasDQzRoP3zn"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/4nrlys50zegtmel"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/VqjmS0fTHVRT3Oo"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/soaahkkgu8mdoz8"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/iEcEzdFWaNV7lTu"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/fhlejgstoiaffw7"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/o5ezr9iPzsMwQnU"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "03",
-     "label": "Episode: 03",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/5vevkwwpwmsded1"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Bz6poiyqinMk1MK"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/oewtdmvuqotwu9d"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/N6WHccXSO4HiqET"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zb3papaq3wjyzwv"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/2tWs2nKEfX4YEnE"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/mah4mhmlgmmmwmu"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/aKAfhvkIgFTHlFe"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "04",
-     "label": "Episode: 04",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zhnqyfhtffgn1hs"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Bor0E5lUDBsOcgq"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ae1eahpe4hihfqr"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/52Dl6hpI4Ltp55a"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/f6pfid8rko8shi8"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/riCVazWq4Umq8Mf"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/nmvm2iyvmymmoz9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/GL1yH6ZBqPd6YrH"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "05",
-     "label": "Episode: 05",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/1jmj929orrpyyvm"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/dGG3xiSRZWdOnnC"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/gwybtnhw51ngvw1"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/jJZHDtEDjGSXsgx"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/rcklcffyp8u4z0y"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/0Mz01P7IwxBjoGB"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zc2is1ahrzwitbx"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/LS8CL4ImofqgiKt"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "06",
-     "label": "Episode: 06",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ixs7wsaxttw2at3"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/N8ZFMT104FToSwA"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/wp8yl1o12jqwlw8"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/9VVcRK7bMwqqXco"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/k2mmqigko5ibddf"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/INYZaR0kZpqEiWr"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/f2lytqmklydmzsq"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Bv188Hd2ZcRP303"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "07",
-     "label": "Episode: 07",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/jjj2mgjusgbgze0"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/2OVfKEsQktacMaZ"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/jhopkkprnfqi1p0"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Zf3DaV2Q7YNHm39"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/tlrjojjtpr3gk2y"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/yxyGFPNbo6Yyxi4"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/7y6odf1xdl731or"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/EPcGKBjsSJvmEtS"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "08",
-     "label": "Episode: 08",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/gp8r9ug33clctc0"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/WmMwcwnOte6tZFs"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/glm2dk2yegey2jt"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/NFjN0ZamlFpFtvZ"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ipoznzuxzpnnzj9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/rVNAQvC2z96wJhz"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/k23egg14gpg1qkj"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/YSQXolWcEe244zD"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "09",
-     "label": "Episode: 09 [New]",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/8zngquvh8x3heek"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/eJbK4mKw5lB2GwY"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/kjrm67gz1hzrfhx"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/QcAFZrATmDYmN9Q"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/xrirf1lnfcxflnt"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/ozIRHLkahM3g5VK"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/aj9t1osyaoox3tk"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/ePJ3aOpRB2Da7IO"
-       }
-      ]
-     }
-    }
-   ],
-   "updated_at": "2026-12-29 04:52:06"
-  },
-  {
-   "id": 3923,
-   "unique_id": "TheADS03_3923",
-   "db": 5,
-   "mal_id": "61987",
-   "ani_id": "195516",
-   "slug": "the-apothecary-diaries-season-3-hindi-multi-audio",
-   "adh_slugs": [
-    "the-apothecary-diaries-season-3"
-   ],
-   "title": "The Apothecary Diaries Season 03",
-   "multi_audio": 10,
-   "episodes": [
-    {
-     "episode": "01",
-     "label": "Episode: 01",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zqwrzrlplpw5paw"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/QZMCrraR9totImf"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/nzr3s8vvmzsrzqm"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/bBvOV6yIGW4faZy"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/eoh7t7tl1zr7r1t"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/E56y5FBIVnIu3fQ"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/5s07nu6a1ajusdd"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/5A3tEmGn3fYrQuk"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "02",
-     "label": "Episode: 02",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/6vikovl0xidfraf"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/giPSAixRglRNnUE"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/m7pzx1xs7pxoiys"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/iwFCFiT3symYsOs"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/x6nkz5mkz6x64ti"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/vLUTCxdtBRD3iNR"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/3bcghbrrcoaamki"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/5uZiV4gEcBZoxak"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "03",
-     "label": "Episode: 03",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/iky5sakourhl4gx"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/etKYI9AaU59KLUU"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/sjrfxfcvthgdnrs"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Q0STchV8W6V75vs"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/l1f9x1lwiwbbw9f"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/XdLQ9RAtRopgYhF"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/3yxjiiv0ajhvime"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/29xWTztgAOKAHx6"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "04",
-     "label": "Episode: 04",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ahz4dqd68nq6666"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/OHXK8MTw9acCPt7"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/cquaes6vegmhqtm"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/rHKZ2nxM8cvVqVS"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/7wspojpva8plyoo"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/ByoOtQplHUykMpR"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/54o2yywmswoq4ox"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/4BdpGgUTpl8sQvv"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "05",
-     "label": "Episode: 05",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/yeebxecdtetqqkx"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/XjHupbSADC5rPKY"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zx5zcuxthjxjco4"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/LaIFrhxhOQjw9CD"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/mvspsepvo1vtpb7"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/HK1DHXAIzVctmBB"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/fzkwrzsoef0ufsh"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/KMblQ4WA9joUjn2"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "06",
-     "label": "Episode: 06",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/1hi22abhwqat118"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/EgSqE3WVhn3s1Q7"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/oiqaddrqxkrr1u9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/6no4MgS2l5hEXAA"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/af01qd0e1ewkadg"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/9yfv5RIFojCjxov"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ymfrj7ff1fxtzgg"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/KlEmczvM2nXRWAc"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "07",
-     "label": "Episode: 07",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/9g5vedua85k1d1h"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/SILloK0csaQhClP"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/2qw3xx3zjdjf3fy"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/zFH4JewHwqS5BcI"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ozmjy1avhsahhsa"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/vFMdhgyAYXEZBNZ"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/tza1qbhrtrtyunn"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/qrZVQf4puVnSeI1"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "08",
-     "label": "Episode: 08",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/sioqfixii3sxsia"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/ueCyDu7INyZLkcX"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/gil1jjurpq1mfij"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/HAJJaatesMKNJHs"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/31jawp424vv1kvj"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/VYL1n7DbHQdQAJu"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/vqwzzjkjggqgk1k"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/GA5QE0oPJONr28V"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "09",
-     "label": "Episode: 09",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/99nqqdjnsno1rnk"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/3QZRaGI7v7nAlXe"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/0ostxho9bsbm160"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/IjZ7t8sxUWlQodv"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/u88s891we4oh1fy"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/uTXof99GpY3vLHD"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zk9w4ciueu2xz9y"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/gNKQG7rcbHLqb7j"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "10",
-     "label": "Episode: 10 [New]",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/3xitppxxtex0coh"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/xNODdfKIc08u3Ab"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/eqgre3151157t36"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/eiPR6JawvJFPc2Q"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/keknki2ekn1kxx9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Mex8ESzfIBv1v99"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zlmfgli0n5in1x9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/nn3ubbI1FoOti8A"
-       }
-      ]
-     }
-    }
-   ],
-   "updated_at": "2026-12-29 04:52:06"
-  },
-  {
-   "id": 3989,
-   "unique_id": "DevilsCS01_3989",
-   "db": 5,
-   "mal_id": "63045",
-   "ani_id": "203275",
-   "slug": "devils-crest-season-01-hindi-multi-audio",
-   "adh_slugs": [
-    "devils-crest"
-   ],
-   "title": "Devils' Crest Season 01",
-   "multi_audio": 9,
-   "episodes": [
-    {
-     "episode": "01",
-     "label": "Episode: 01",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ammkydzmngrb3ng"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/VDAmtsh5repz8NE"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/bzqvqx18noqb8pq"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/gkDS5Gkg9wx3xaQ"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zq1mtxtzozxonoz"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/zFu6SJxDUpvJUxd"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/sltvqbws7sq7yys"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/XMPHQ0iDRpV1TPR"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "02",
-     "label": "Episode: 02",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/viggsty0lji4lnv"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/J06MnZBdHtkjNHO"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/i1l18c58pq55ivp"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Txbn0nFXuVEJIei"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/xt22ajhl21jbmah"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/2pCGl3UeAF7nMOA"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/kkcwb8lktlftukf"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/2qpIPnDCFv9z05w"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "03",
-     "label": "Episode: 03",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/mmnmk8imggg5cqo"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/FZZyqCDKJ958Gxd"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/vdr9vp8rz8dul38"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/LxTNhfTCSyBLSEH"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/9wp7glpf1wwqc1k"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/Q6WIDKE0i0481cB"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/kmgmawf0fqqmt52"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/1kqnEFWqvbOINe1"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "04",
-     "label": "Episode: 04",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ckc0arr05rpcett"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/2EVy5ORPUZ6DuLq"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/0avcc3v8utvau8j"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/WSy3ni2EqPoKQAW"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ktvpv8qcq9aacqj"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/cC22GjpDtmbQdha"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/yqusxynp3wwgz3f"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/zpZowPLEPCHU5Uc"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "05",
-     "label": "Episode: 05",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/laqgzgcnoo5wcoc"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/O9x8NZ04dWzCHUh"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/j4xxdjqnk11ookn"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/sUcxjzSEPGWitjt"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/hzp7zxh1q4f177z"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/rL3eDYYBmTa3iYQ"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/zvxtjzv0d1ftotz"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/wfnhtqMAeAwdtUH"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "06",
-     "label": "Episode: 06",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/trhcxpp0r031rdz"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/sHTKvtd8b1fpnRE"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/udrqyqk6rku0u9j"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/pHODKQEPZuMe301"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/73ezhf5hcgpicr3"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/4lVxWoOLp4KAtAU"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/dtdxncyatrgvba9"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/x75DMmdPljodhd3"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "07",
-     "label": "Episode: 07",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/vcc5xhx7qf5mqgw"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/yTdL8Ijn3BaOyFL"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/e12m11wz1tleuao"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/6uR6RcSw5rBtfuk"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/lzgbtb4t3pgtaht"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/dxfEhSTziWGd6yH"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ttjb4qnn11fmx6i"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/ED2EYoQ3tHwRfZc"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "08",
-     "label": "Episode: 08",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/vzkitxgrwkw7xrl"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/007tOAMd5wPOVp0"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/uclt5gbk9xlt4vf"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/nDqCAtXKKHuzY4j"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/0wxlr0ugiedayrx"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/PKwC43quY1Mw869"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/uzvfanyz1elajp3"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/GrubgR0R1MGHjua"
-       }
-      ]
-     }
-    },
-    {
-     "episode": "09",
-     "label": "Episode: 09 [New]",
-     "qualities": {
-      "480P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/fel3dyyje3fpznf"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/LgvQ8i46VWjFy2T"
-       }
-      ],
-      "720P x264": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/bg1eze18r8fxspz"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/eHkd4m9gmTd3J9V"
-       }
-      ],
-      "1080P x265 10bit": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/bn5izjjirl1l5oq"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/eMmtDmfUbpT2EXA"
-       }
-      ],
-      "1080P x264 HQ": [
-       {
-        "host": "Hcloud",
-        "url": "https://hubcloud.mov/drive/ilr6twkf8buak6r"
-       },
-       {
-        "host": "GDF",
-        "url": "https://gdflix.vip/file/QOtnt0C8vq8Cz10"
        }
       ]
      }

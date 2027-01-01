@@ -2,8 +2,210 @@
  "ok": true,
  "total": 547,
  "source": "https://helloanime.in",
- "updated_at": "2026-12-31 18:51:28",
+ "updated_at": "2027-01-01 13:19:31",
  "data": [
+  {
+   "id": 3932,
+   "unique_id": "FireflyWS01_3932",
+   "db": 5,
+   "title": "Firefly Wedding Season 01",
+   "anime_title": "Firefly Wedding",
+   "season_no": 1,
+   "alternative": "Hotaru no Yomeiri",
+   "titles": "Hotaru no Yomeiri, Firefly Wedding, ホタルの嫁入り, Les Noces des Lucioles, วิวาห์แห่งหิ่งห้อย, ホタ嫁, HotaYome",
+   "native": "ホタルの嫁入り",
+   "slug": "firefly-wedding-season-01-hindi-multi-audio",
+   "rating": "7.9/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAmd8RpPaiOI25Vou1lXKqPOQtssMs3aQWUcQD-RLawC_eZ3hkJEovcrrGJPq5jEC5dgzMy2kAxmG8s_ECCIKF1U6om0oc9L2dkA84qqvkbhdUUODnwQnGkYtzgYu5zT80HMlxEoyhmFZ9CP5qj2VxZvXil4LtoifbqsWhx4Csirm1YQ/s1600/Firefly%20Wedding.webp",
+   "description": "Satoko, the eldest daughter of the honorable Kirigaya family, has received many marriage proposals from men captivated by her beauty and grace. However, she has turned them all down due to her secret heart defect. Despite her condition, Satoko is still willing to find a husband to ease her beloved father's concerns.",
+   "aired": "Oct 9, 2026 to Dec 25, 2026",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "23 min. per ep.",
+   "status": "Airing",
+   "score": "7.70",
+   "mal_id": "63293",
+   "multi_audio": 9,
+   "episodes": "12",
+   "ani_id": "205909",
+   "source": "Manga",
+   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
+   "updated_at": "2026-12-29 04:52:06",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Historical"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit",
+    "1080p AVC HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Crunchyroll",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Drama",
+     "Romance",
+     "Historical"
+    ],
+    "producers": [
+     "Fuji TV",
+     "Dentsu",
+     "Aniplex",
+     "Shogakukan",
+     "Shogakukan-Shueisha Productions"
+    ],
+    "studios": [
+     "david production"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
+  {
+   "id": 3923,
+   "unique_id": "TheADS03_3923",
+   "db": 5,
+   "title": "The Apothecary Diaries Season 03",
+   "anime_title": "The Apothecary Diaries",
+   "season_no": 3,
+   "alternative": "The Apothecary Diaries Season 3",
+   "titles": "Kusuriya no Hitorigoto 3rd Season, The Apothecary Diaries Season 3, 薬屋のひとりごと 第3期, Les Carnets de l'Apothicaire Saison 3, Die Tagebücher der Apothekerin Season 3, Diários de uma Apotecária 3ª Temporada, Монолог фармацевта 3, Los diarios de la boticaria temporada 3, สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3",
+   "native": "薬屋のひとりごと 第3期",
+   "slug": "the-apothecary-diaries-season-3-hindi-multi-audio",
+   "rating": "8.9/10",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ2GVbO3E9ZXs0zIIh3wr_rQqTjbcoqBcPEa51R_zOUelPpp0F9AUNzt8J_WWkr86Z9_nslqA2f-hVlMVzQXtRM5uiRZ3B47oKjubZhMItk1MX6pXXnFDqNQX8WNsAxzS4ZPNTtji2DNZo1DkfZhcm3LFO1ofJF2p2jMfySQhX-mmxhQ/s1600/The%20Apothecary%20Diaries%20S3.webp",
+   "description": "In the aftermath of the Shi Clan's rebellion, things have finally settled down, and Maomao has returned to her old life as a pharmacist in the pleasure district. One day, triggered by a breakfast served at the Verdigris House, Maomao senses an anomaly and begins investigating its true nature. Meanwhile, Jinshi, who has revealed his true identity as the Imperial brother and begun to face his heavy responsibilities, is deeply troubled by the final message left by Loulan: a warning of an impending \"disaster that will strike the nation.\" To make matters worse, rumors of a mysterious shrine maiden who deceives the people begin to spread, casting a dark shadow over the country of Li once again. From the depths of the inner court to the city streets, and across foreign borders—the world grows wider, and the stakes even higher for Maomao and Jinshi.",
+   "aired": "Oct 2, 2026 to Dec 18, 2026",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "24 min. per ep.",
+   "status": "Airing",
+   "score": "8.40",
+   "mal_id": "61987",
+   "multi_audio": 10,
+   "episodes": "24",
+   "ani_id": "195516",
+   "source": "Light novel",
+   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
+   "updated_at": "2026-12-29 04:52:06",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit",
+    "1080p AVC HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English",
+   "official_dub_by": "Crunchyroll",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Comedy",
+     "Drama",
+     "Mystery"
+    ],
+    "producers": [
+     "Toho",
+     "Nippon Television Network",
+     "Imagica Infos",
+     "Dentsu",
+     "Shogakukan",
+     "Square Enix"
+    ],
+    "studios": [
+     "OLM"
+    ],
+    "type": [
+     "TV"
+    ]
+   }
+  },
+  {
+   "id": 3989,
+   "unique_id": "DevilsCS01_3989",
+   "db": 5,
+   "title": "Devils' Crest Season 01",
+   "anime_title": "Devils' Crest",
+   "season_no": 1,
+   "alternative": "Demons' Crest",
+   "titles": "Demons' Crest, Devils' Crest, デモンズ・クレスト, デモクレ, DemoKure, Diabelska pieczęć, ปริศนาตราปีศาจ",
+   "native": "デモンズ・クレスト",
+   "slug": "devils-crest-season-01-hindi-multi-audio",
+   "rating": "",
+   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2I9xcIcIeMZ29cQbYScA3Hn4CNQLdZNc2xBM13QB2CQUqMec_Kk2eyK10RZz_-rLHePMAKCnDZye6JM14KM_-yDNroDbyj1wTCubYD64rfXHsmEPhxL869Gl20gXFUqi_0JTKaQorcfudDrUbECbBTmNzp0PrYdECOgYEM5-Ff7TlRQ/s1600/Devils%27%20Crest.webp",
+   "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she's since undergone a terrible metamorphosis—into one of the game's horrifying monsters!",
+   "aired": "Nov 6, 2026 to ?",
+   "season": "Fall",
+   "year": 2026,
+   "duration": "",
+   "status": "Airing",
+   "score": "5.20",
+   "mal_id": "63045",
+   "multi_audio": 10,
+   "episodes": "",
+   "ani_id": "203275",
+   "source": "Light novel",
+   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+   "updated_at": "2027-01-01 13:18:15",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "quality": [
+    "480p AVC",
+    "720p AVC",
+    "1080p HEVC 10bit",
+    "1080p AVC HQ"
+   ],
+   "audio_tracks": [
+    "Hindi",
+    "English",
+    "Japanese"
+   ],
+   "subtitle": "English | Hindi",
+   "official_dub_by": "Prime Video",
+   "encoder": "Anime Dub Hindi",
+   "terms_by_type": {
+    "genre": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "producers": [
+     "Warner Bros. Japan"
+    ],
+    "studios": [
+     "Production I.G"
+    ],
+    "type": [
+     "ONA"
+    ]
+   }
+  },
   {
    "id": 3939,
    "unique_id": "TheISSRTWS02_3939",
@@ -790,208 +992,6 @@
     ],
     "type": [
      "TV"
-    ]
-   }
-  },
-  {
-   "id": 3932,
-   "unique_id": "FireflyWS01_3932",
-   "db": 5,
-   "title": "Firefly Wedding Season 01",
-   "anime_title": "Firefly Wedding",
-   "season_no": 1,
-   "alternative": "Hotaru no Yomeiri",
-   "titles": "Hotaru no Yomeiri, Firefly Wedding, ホタルの嫁入り, Les Noces des Lucioles, วิวาห์แห่งหิ่งห้อย, ホタ嫁, HotaYome",
-   "native": "ホタルの嫁入り",
-   "slug": "firefly-wedding-season-01-hindi-multi-audio",
-   "rating": "7.9/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAmd8RpPaiOI25Vou1lXKqPOQtssMs3aQWUcQD-RLawC_eZ3hkJEovcrrGJPq5jEC5dgzMy2kAxmG8s_ECCIKF1U6om0oc9L2dkA84qqvkbhdUUODnwQnGkYtzgYu5zT80HMlxEoyhmFZ9CP5qj2VxZvXil4LtoifbqsWhx4Csirm1YQ/s1600/Firefly%20Wedding.webp",
-   "description": "Satoko, the eldest daughter of the honorable Kirigaya family, has received many marriage proposals from men captivated by her beauty and grace. However, she has turned them all down due to her secret heart defect. Despite her condition, Satoko is still willing to find a husband to ease her beloved father's concerns.",
-   "aired": "Oct 9, 2026 to Dec 25, 2026",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "23 min. per ep.",
-   "status": "Airing",
-   "score": "7.70",
-   "mal_id": "63293",
-   "multi_audio": 9,
-   "episodes": "12",
-   "ani_id": "205909",
-   "source": "Manga",
-   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Historical"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p AVC HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "Tamil",
-    "Telugu",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Crunchyroll",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Drama",
-     "Romance",
-     "Historical"
-    ],
-    "producers": [
-     "Fuji TV",
-     "Dentsu",
-     "Aniplex",
-     "Shogakukan",
-     "Shogakukan-Shueisha Productions"
-    ],
-    "studios": [
-     "david production"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
-   "id": 3923,
-   "unique_id": "TheADS03_3923",
-   "db": 5,
-   "title": "The Apothecary Diaries Season 03",
-   "anime_title": "The Apothecary Diaries",
-   "season_no": 3,
-   "alternative": "The Apothecary Diaries Season 3",
-   "titles": "Kusuriya no Hitorigoto 3rd Season, The Apothecary Diaries Season 3, 薬屋のひとりごと 第3期, Les Carnets de l'Apothicaire Saison 3, Die Tagebücher der Apothekerin Season 3, Diários de uma Apotecária 3ª Temporada, Монолог фармацевта 3, Los diarios de la boticaria temporada 3, สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3",
-   "native": "薬屋のひとりごと 第3期",
-   "slug": "the-apothecary-diaries-season-3-hindi-multi-audio",
-   "rating": "8.9/10",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ2GVbO3E9ZXs0zIIh3wr_rQqTjbcoqBcPEa51R_zOUelPpp0F9AUNzt8J_WWkr86Z9_nslqA2f-hVlMVzQXtRM5uiRZ3B47oKjubZhMItk1MX6pXXnFDqNQX8WNsAxzS4ZPNTtji2DNZo1DkfZhcm3LFO1ofJF2p2jMfySQhX-mmxhQ/s1600/The%20Apothecary%20Diaries%20S3.webp",
-   "description": "In the aftermath of the Shi Clan's rebellion, things have finally settled down, and Maomao has returned to her old life as a pharmacist in the pleasure district. One day, triggered by a breakfast served at the Verdigris House, Maomao senses an anomaly and begins investigating its true nature. Meanwhile, Jinshi, who has revealed his true identity as the Imperial brother and begun to face his heavy responsibilities, is deeply troubled by the final message left by Loulan: a warning of an impending \"disaster that will strike the nation.\" To make matters worse, rumors of a mysterious shrine maiden who deceives the people begin to spread, casting a dark shadow over the country of Li once again. From the depths of the inner court to the city streets, and across foreign borders—the world grows wider, and the stakes even higher for Maomao and Jinshi.",
-   "aired": "Oct 2, 2026 to Dec 18, 2026",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "24 min. per ep.",
-   "status": "Airing",
-   "score": "8.40",
-   "mal_id": "61987",
-   "multi_audio": 10,
-   "episodes": "24",
-   "ani_id": "195516",
-   "source": "Light novel",
-   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p AVC HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "Tamil",
-    "Telugu",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English",
-   "official_dub_by": "Crunchyroll",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Comedy",
-     "Drama",
-     "Mystery"
-    ],
-    "producers": [
-     "Toho",
-     "Nippon Television Network",
-     "Imagica Infos",
-     "Dentsu",
-     "Shogakukan",
-     "Square Enix"
-    ],
-    "studios": [
-     "OLM"
-    ],
-    "type": [
-     "TV"
-    ]
-   }
-  },
-  {
-   "id": 3989,
-   "unique_id": "DevilsCS01_3989",
-   "db": 5,
-   "title": "Devils' Crest Season 01",
-   "anime_title": "Devils' Crest",
-   "season_no": 1,
-   "alternative": "Demons' Crest",
-   "titles": "Demons' Crest, Devils' Crest, デモンズ・クレスト, デモクレ, DemoKure, Diabelska pieczęć, ปริศนาตราปีศาจ",
-   "native": "デモンズ・クレスト",
-   "slug": "devils-crest-season-01-hindi-multi-audio",
-   "rating": "",
-   "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2I9xcIcIeMZ29cQbYScA3Hn4CNQLdZNc2xBM13QB2CQUqMec_Kk2eyK10RZz_-rLHePMAKCnDZye6JM14KM_-yDNroDbyj1wTCubYD64rfXHsmEPhxL869Gl20gXFUqi_0JTKaQorcfudDrUbECbBTmNzp0PrYdECOgYEM5-Ff7TlRQ/s1600/Devils%27%20Crest.webp",
-   "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she's since undergone a terrible metamorphosis—into one of the game's horrifying monsters!",
-   "aired": "Nov 6, 2026 to ?",
-   "season": "Fall",
-   "year": 2026,
-   "duration": "",
-   "status": "Airing",
-   "score": "5.20",
-   "mal_id": "63045",
-   "multi_audio": 9,
-   "episodes": "",
-   "ani_id": "203275",
-   "source": "Light novel",
-   "background_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-   "updated_at": "2026-12-29 04:52:06",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "quality": [
-    "480p AVC",
-    "720p AVC",
-    "1080p HEVC 10bit",
-    "1080p AVC HQ"
-   ],
-   "audio_tracks": [
-    "Hindi",
-    "English",
-    "Japanese"
-   ],
-   "subtitle": "English | Hindi",
-   "official_dub_by": "Prime Video",
-   "encoder": "Anime Dub Hindi",
-   "terms_by_type": {
-    "genre": [
-     "Action",
-     "Adventure",
-     "Fantasy"
-    ],
-    "producers": [
-     "Warner Bros. Japan"
-    ],
-    "studios": [
-     "Production I.G"
-    ],
-    "type": [
-     "ONA"
     ]
    }
   },
