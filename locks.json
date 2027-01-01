@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:49:45",
+  "updated_at": "2027-01-01 03:53:57",
   "active_count": 1,
   "locks": {
     "CinderellaCS02_3616": {
@@ -9,8 +9,8 @@
       "title": "Cinderella Chef Season 02",
       "db": 5,
       "claimed_at": "2027-01-01 03:49:45",
-      "heartbeat_at": "2027-01-01 03:49:45",
-      "expires_at": 1798776285.484726
+      "heartbeat_at": "2027-01-01 03:53:57",
+      "expires_at": 1798776537.7914932
     }
   }
 }
