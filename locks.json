@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:56:06",
+  "updated_at": "2027-01-01 08:59:12",
   "active_count": 1,
   "locks": {
     "SentencedTBAHS01_2512": {
@@ -9,8 +9,8 @@
       "title": "Sentenced to Be a Hero Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 08:39:18",
-      "heartbeat_at": "2027-01-01 08:56:06",
-      "expires_at": 1798794666.2454739
+      "heartbeat_at": "2027-01-01 08:59:12",
+      "expires_at": 1798794852.1109521
     }
   }
 }
