@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 11:10:47",
+  "updated_at": "2027-01-01 11:11:05",
   "total_anime": 56,
   "data": [
     {
@@ -603,7 +603,7 @@
       "unique_id": "DonTTWMMNS02_2897",
       "title": "Don't Toy with Me, Miss Nagatoro Season 02",
       "db": 5,
-      "episodes_uploaded": 5,
+      "episodes_uploaded": 6,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -611,10 +611,11 @@
         "EP02",
         "EP03",
         "EP04",
-        "EP05"
+        "EP05",
+        "EP06"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 11:10:47"
+      "updated_at": "2027-01-01 11:11:05"
     },
     {
       "unique_id": "DorohedoroS01_3034",
