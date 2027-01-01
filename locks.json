@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:31:07",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 08:31:08",
+  "active_count": 1,
+  "locks": {
+    "StrangerTTFS01_3062": {
+      "worker_id": "ip-10-40-14-141-0ad424",
+      "host": "ip-10-40-14-141",
+      "title": "Stranger Things: Tales from '85 Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-01 08:31:08",
+      "heartbeat_at": "2027-01-01 08:31:08",
+      "expires_at": 1798793168.3982844
+    }
+  }
 }
