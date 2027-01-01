@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:15:53",
+  "updated_at": "2027-01-01 12:16:39",
   "total_anime": 59,
   "data": [
     {
@@ -1711,7 +1711,7 @@
         "EP12"
       ],
       "status": "complete",
-      "updated_at": "2027-01-01 12:15:53"
+      "updated_at": "2027-01-01 12:16:39"
     }
   ]
 }
