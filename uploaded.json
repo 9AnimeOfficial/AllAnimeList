@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:11:44",
-  "total_anime": 38,
+  "updated_at": "2027-01-01 05:12:59",
+  "total_anime": 39,
   "data": [
     {
       "unique_id": "AWLBAS02_3898",
@@ -1044,6 +1044,19 @@
       ],
       "status": "partial",
       "updated_at": "2026-12-30 10:25:46"
+    },
+    {
+      "unique_id": "TheWPATBKS01_3102",
+      "title": "The Warrior Princess and the Barbaric King Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP01"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 05:12:59"
     },
     {
       "unique_id": "TokyoGJS_3093",
