@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 10:21:20",
+  "updated_at": "2027-01-01 10:21:23",
   "total_anime": 55,
   "data": [
     {
@@ -506,14 +506,15 @@
       "unique_id": "ClassroomOTES03_2905",
       "title": "Classroom of the Elite Season 03",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 13,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 10:21:20"
+      "updated_at": "2027-01-01 10:21:23"
     },
     {
       "unique_id": "ClassroomOTES04_3269",
