@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:11:11",
+  "updated_at": "2027-01-01 04:11:22",
   "total_anime": 35,
   "data": [
     {
@@ -613,7 +613,7 @@
       "unique_id": "KarnaTGS01_3124",
       "title": "Karna the Guardian Season 01",
       "db": 5,
-      "episodes_uploaded": 10,
+      "episodes_uploaded": 11,
       "total_episodes_download": 13,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
@@ -626,10 +626,11 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 04:11:11"
+      "updated_at": "2027-01-01 04:11:22"
     },
     {
       "unique_id": "LegoOPS01_3827",
