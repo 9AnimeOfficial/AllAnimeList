@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 10:32:47",
+  "updated_at": "2027-01-01 11:09:00",
   "active_count": 1,
   "locks": {
-    "DonTTWMMNS02_2897": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Don't Toy with Me, Miss Nagatoro Season 02",
+    "OnePEAS22_2954": {
+      "worker_id": "ip-10-40-5-88-a92842",
+      "host": "ip-10-40-5-88",
+      "title": "One Piece: Egghead Arc Season 22",
       "db": 5,
-      "claimed_at": "2027-01-01 10:32:47",
-      "heartbeat_at": "2027-01-01 10:32:47",
-      "expires_at": 1798800467.051247
+      "claimed_at": "2027-01-01 11:09:00",
+      "heartbeat_at": "2027-01-01 11:09:00",
+      "expires_at": 1798802640.5373566
     }
   }
 }
