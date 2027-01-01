@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:42:56",
+  "updated_at": "2027-01-01 05:46:12",
   "active_count": 1,
   "locks": {
     "TheROTSHS04_3334": {
@@ -9,8 +9,8 @@
       "title": "The Rising of the Shield Hero Season 04",
       "db": 5,
       "claimed_at": "2027-01-01 05:42:56",
-      "heartbeat_at": "2027-01-01 05:42:56",
-      "expires_at": 1798783076.2338753
+      "heartbeat_at": "2027-01-01 05:46:12",
+      "expires_at": 1798783272.1955333
     }
   }
 }
