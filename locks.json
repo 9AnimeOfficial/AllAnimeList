@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 04:03:07",
-  "active_count": 1,
-  "locks": {
-    "BakiHS01_3539": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "Baki Hanma Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 03:56:45",
-      "heartbeat_at": "2027-01-01 04:03:07",
-      "expires_at": 1798777087.0143123
-    }
-  }
+  "updated_at": "2027-01-01 04:04:36",
+  "active_count": 0,
+  "locks": {}
 }
