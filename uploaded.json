@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:36:30",
+  "updated_at": "2027-01-01 12:38:36",
   "total_anime": 62,
   "data": [
     {
@@ -179,14 +179,15 @@
       "unique_id": "BOFURIIDTWTGHSILMOMDS01_2429",
       "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense Season 01",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
+        "EP02",
         "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 12:36:30"
+      "updated_at": "2027-01-01 12:38:36"
     },
     {
       "unique_id": "BakiHS01_3539",
