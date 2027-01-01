@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:30:24",
+  "updated_at": "2027-01-01 03:33:35",
   "active_count": 1,
   "locks": {
     "SparksOTS01_3393": {
@@ -9,8 +9,8 @@
       "title": "Sparks of Tomorrow Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 03:30:24",
-      "heartbeat_at": "2027-01-01 03:30:24",
-      "expires_at": 1798775124.513169
+      "heartbeat_at": "2027-01-01 03:33:35",
+      "expires_at": 1798775315.3681152
     }
   }
 }
