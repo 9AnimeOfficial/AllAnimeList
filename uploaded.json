@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:04:23",
+  "updated_at": "2027-01-01 05:04:38",
   "total_anime": 38,
   "data": [
     {
@@ -788,15 +788,16 @@
       "unique_id": "RebornAAVMINWTDS03_3019",
       "title": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 03",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
+        "EP02",
         "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 05:04:23"
+      "updated_at": "2027-01-01 05:04:38"
     },
     {
       "unique_id": "SparksOTS01_3393",
