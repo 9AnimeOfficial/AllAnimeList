@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 06:38:25",
+  "updated_at": "2027-01-01 07:12:11",
   "total_anime": 45,
   "data": [
     {
@@ -689,14 +689,15 @@
       "unique_id": "LegoOPS01_3827",
       "title": "Lego One Piece Season 01",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 2,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
+        "EP01",
         "EP02"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-01 03:30:21"
+      "status": "complete",
+      "updated_at": "2027-01-01 07:12:11"
     },
     {
       "unique_id": "LoveUBTCNSS01_4039",
