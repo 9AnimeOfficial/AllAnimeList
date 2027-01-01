@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:10:54",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-01 12:10:55",
+  "active_count": 1,
+  "locks": {
+    "TonikawaOTMFYS02_2812": {
+      "worker_id": "ip-10-40-5-88-a92842",
+      "host": "ip-10-40-5-88",
+      "title": "Tonikawa: Over The Moon For You Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-01 12:10:55",
+      "heartbeat_at": "2027-01-01 12:10:55",
+      "expires_at": 1798806355.4864483
+    }
+  }
 }
