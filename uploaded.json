@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:16:39",
-  "total_anime": 59,
+  "updated_at": "2027-01-01 12:17:29",
+  "total_anime": 60,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
@@ -1688,6 +1688,19 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 04:32:46"
+    },
+    {
+      "unique_id": "TonikawaOTMFYS01_2809",
+      "title": "Tonikawa: Over The Moon For You Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 14,
+      "total_episodes_list": 14,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 12:17:29"
     },
     {
       "unique_id": "TonikawaOTMFYS02_2812",
