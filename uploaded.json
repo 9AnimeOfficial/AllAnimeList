@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 06:01:51",
+  "updated_at": "2027-01-01 06:01:54",
   "total_anime": 44,
   "data": [
     {
@@ -1051,15 +1051,16 @@
       "unique_id": "TheLOVMS01_3312",
       "title": "The Legend of Vox Machina Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 06:01:51"
+      "updated_at": "2027-01-01 06:01:54"
     },
     {
       "unique_id": "TheLOVMS04_3221",
