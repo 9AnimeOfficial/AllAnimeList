@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 09:13:05",
+  "updated_at": "2027-01-01 09:16:21",
   "active_count": 1,
   "locks": {
     "DetectiveCS04_2938": {
@@ -9,8 +9,8 @@
       "title": "Detective Conan Season 04",
       "db": 5,
       "claimed_at": "2027-01-01 09:08:49",
-      "heartbeat_at": "2027-01-01 09:13:05",
-      "expires_at": 1798795685.829504
+      "heartbeat_at": "2027-01-01 09:16:21",
+      "expires_at": 1798795881.8752582
     }
   }
 }
