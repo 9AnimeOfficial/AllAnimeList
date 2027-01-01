@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:57:13",
+  "updated_at": "2027-01-01 14:05:50",
   "total_anime": 62,
   "data": [
     {
@@ -644,8 +644,8 @@
       "unique_id": "DevilsCS01_3989",
       "title": "Devils' Crest Season 01",
       "db": 5,
-      "episodes_uploaded": 9,
-      "total_episodes_download": 9,
+      "episodes_uploaded": 10,
+      "total_episodes_download": 10,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
         "EP01",
@@ -656,10 +656,11 @@
         "EP06",
         "EP07",
         "EP08",
-        "EP09"
+        "EP09",
+        "EP10"
       ],
       "status": "complete",
-      "updated_at": "2026-12-31 06:16:08"
+      "updated_at": "2027-01-01 14:05:50"
     },
     {
       "unique_id": "DonTTWMMNS02_2897",
