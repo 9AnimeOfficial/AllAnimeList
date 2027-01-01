@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:29:40",
+  "updated_at": "2027-01-01 12:30:32",
   "total_anime": 61,
   "data": [
     {
@@ -928,7 +928,7 @@
       "unique_id": "KomiCTCS01_2761",
       "title": "Komi Can't Communicate Season 01",
       "db": 5,
-      "episodes_uploaded": 7,
+      "episodes_uploaded": 8,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -938,10 +938,11 @@
         "EP04",
         "EP05",
         "EP06",
+        "EP07",
         "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 12:29:40"
+      "updated_at": "2027-01-01 12:30:32"
     },
     {
       "unique_id": "KurokoSBS01_3428",
