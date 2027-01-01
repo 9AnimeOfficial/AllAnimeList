@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 03:19:27",
-  "active_count": 1,
-  "locks": {
-    "BleachS01_2569": {
-      "worker_id": "ip-10-40-14-43-99acfb",
-      "host": "ip-10-40-14-43",
-      "title": "Bleach Season 01-05",
-      "db": 5,
-      "claimed_at": "2027-01-01 02:56:25",
-      "heartbeat_at": "2027-01-01 03:19:27",
-      "expires_at": 1798774467.7928672
-    }
-  }
+  "updated_at": "2027-01-01 03:21:21",
+  "active_count": 0,
+  "locks": {}
 }
