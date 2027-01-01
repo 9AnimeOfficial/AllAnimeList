@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:31:04",
+  "updated_at": "2027-01-01 05:34:49",
   "active_count": 1,
   "locks": {
     "KurokoSBS01_3428": {
@@ -9,8 +9,8 @@
       "title": "Kuroko's Basketball Season 01",
       "db": 5,
       "claimed_at": "2027-01-01 05:22:59",
-      "heartbeat_at": "2027-01-01 05:31:04",
-      "expires_at": 1798782364.7941434
+      "heartbeat_at": "2027-01-01 05:34:49",
+      "expires_at": 1798782589.7970233
     }
   }
 }
