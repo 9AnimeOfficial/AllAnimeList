@@ -1,25 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:39:16",
-  "active_count": 2,
+  "updated_at": "2027-01-01 07:42:53",
+  "active_count": 1,
   "locks": {
-    "DorohedoroS01_3034": {
-      "worker_id": "df35c9e5e3f9-8fe78b",
-      "host": "df35c9e5e3f9",
-      "title": "Dorohedoro Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 07:25:51",
-      "heartbeat_at": "2027-01-01 07:25:51",
-      "expires_at": 1798789251.1966228
-    },
     "OnePEAS22_2954": {
       "worker_id": "ip-10-40-14-141-0ad424",
       "host": "ip-10-40-14-141",
       "title": "One Piece: Egghead Arc Season 22",
       "db": 5,
       "claimed_at": "2027-01-01 07:32:25",
-      "heartbeat_at": "2027-01-01 07:39:16",
-      "expires_at": 1798790056.7841694
+      "heartbeat_at": "2027-01-01 07:42:53",
+      "expires_at": 1798790273.3894558
     }
   }
 }
