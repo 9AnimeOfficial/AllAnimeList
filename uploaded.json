@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 05:42:53",
-  "total_anime": 41,
+  "updated_at": "2027-01-01 05:44:28",
+  "total_anime": 42,
   "data": [
     {
       "unique_id": "AML_3401",
@@ -1071,6 +1071,19 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 07:59:20"
+    },
+    {
+      "unique_id": "TheROTSHS04_3334",
+      "title": "The Rising of the Shield Hero Season 04",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP03"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 05:44:28"
     },
     {
       "unique_id": "TheSKOTMKS01_3847",
