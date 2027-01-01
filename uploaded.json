@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 08:39:15",
-  "total_anime": 50,
+  "updated_at": "2027-01-01 08:45:11",
+  "total_anime": 51,
   "data": [
     {
       "unique_id": "AML_3401",
@@ -1011,6 +1011,19 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 08:12:41"
+    },
+    {
+      "unique_id": "SentencedTBAHS01_2512",
+      "title": "Sentenced to Be a Hero Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-01 08:45:11"
     },
     {
       "unique_id": "SparksOTS01_3393",
