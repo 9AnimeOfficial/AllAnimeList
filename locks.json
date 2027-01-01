@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 07:52:47",
-  "active_count": 1,
-  "locks": {
-    "DorohedoroS01_3034": {
-      "worker_id": "ip-10-40-14-141-0ad424",
-      "host": "ip-10-40-14-141",
-      "title": "Dorohedoro Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-01 07:46:25",
-      "heartbeat_at": "2027-01-01 07:52:47",
-      "expires_at": 1798790867.408964
-    }
-  }
+  "updated_at": "2027-01-01 07:53:53",
+  "active_count": 0,
+  "locks": {}
 }
