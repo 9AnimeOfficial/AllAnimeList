@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-01 12:57:16",
+  "updated_at": "2027-01-01 14:03:24",
   "active_count": 1,
   "locks": {
-    "TokyoGAS02_2622": {
-      "worker_id": "ip-10-40-5-88-a92842",
-      "host": "ip-10-40-5-88",
-      "title": "Tokyo Ghoul √A Season 02",
+    "DevilsCS01_3989": {
+      "worker_id": "ip-10-40-7-169-220f80",
+      "host": "ip-10-40-7-169",
+      "title": "Devils' Crest Season 01",
       "db": 5,
-      "claimed_at": "2027-01-01 12:57:16",
-      "heartbeat_at": "2027-01-01 12:57:16",
-      "expires_at": 1798809136.4559379
+      "claimed_at": "2027-01-01 14:03:24",
+      "heartbeat_at": "2027-01-01 14:03:24",
+      "expires_at": 1798813104.7736418
     }
   }
 }
