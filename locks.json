@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:18:59",
+  "updated_at": "2027-01-02 10:22:06",
   "active_count": 1,
   "locks": {
     "TheESS02_3565": {
@@ -9,8 +9,8 @@
       "title": "The Elusive Samurai Season 02",
       "db": 4,
       "claimed_at": "2027-01-02 10:08:56",
-      "heartbeat_at": "2027-01-02 10:18:59",
-      "expires_at": 1798886039.8008733
+      "heartbeat_at": "2027-01-02 10:22:06",
+      "expires_at": 1798886226.3337202
     }
   }
 }
