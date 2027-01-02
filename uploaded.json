@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:10:28",
+  "updated_at": "2027-01-02 09:10:32",
   "total_anime": 121,
   "data": [
     {
@@ -2740,7 +2740,7 @@
       "unique_id": "TheSTSLRATWARRSGKFTHSPS01_320",
       "title": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party Season 01",
       "db": 5,
-      "episodes_uploaded": 7,
+      "episodes_uploaded": 8,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -2750,10 +2750,11 @@
         "EP04",
         "EP05",
         "EP06",
-        "EP07"
+        "EP07",
+        "EP08"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 09:10:28"
+      "updated_at": "2027-01-02 09:10:32"
     },
     {
       "unique_id": "TheWPATBKS01_3102",
