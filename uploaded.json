@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:53:52",
+  "updated_at": "2027-01-02 07:53:57",
   "total_anime": 104,
   "data": [
     {
@@ -2697,14 +2697,15 @@
       "unique_id": "WhyDNRMITWS01_220",
       "title": "Why Does Nobody Remember Me in This World? Season 01",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
+        "EP01",
         "EP02"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 07:53:52"
+      "updated_at": "2027-01-02 07:53:57"
     },
     {
       "unique_id": "ZENSHUS01_1243",
