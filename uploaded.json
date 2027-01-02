@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:52:34",
-  "total_anime": 99,
+  "updated_at": "2027-01-02 07:52:38",
+  "total_anime": 100,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
@@ -1190,6 +1190,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-02 05:51:29"
+    },
+    {
+      "unique_id": "ILBAVWGDIHS01_212",
+      "title": "I'll Become a Villainess Who Goes Down in History Season 01",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 13,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 07:52:38"
     },
     {
       "unique_id": "IMGMTAGIHIMCS01_1328",
