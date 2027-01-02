@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 12:58:07",
+  "updated_at": "2027-01-02 12:59:00",
   "total_anime": 130,
   "data": [
     {
@@ -1316,12 +1316,13 @@
       "unique_id": "IBALAMYLLSS01_3501",
       "title": "I Became a Legend After My 10 Year-Long Last Stand Season 01",
       "db": 4,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
+        "EP03",
         "EP04",
         "EP05",
         "EP06",
@@ -1332,8 +1333,8 @@
         "EP11",
         "EP12"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-02 10:47:14"
+      "status": "complete",
+      "updated_at": "2027-01-02 12:59:00"
     },
     {
       "unique_id": "IGACSIAWABUITRWS01_360",
