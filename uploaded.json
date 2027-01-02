@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:17:17",
-  "total_anime": 109,
+  "updated_at": "2027-01-02 08:17:21",
+  "total_anime": 110,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -775,6 +775,17 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 14:41:36"
+    },
+    {
+      "unique_id": "CrayonSC_251",
+      "title": "Crayon Shin-Chan",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 22,
+      "total_episodes_list": null,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:17:21"
     },
     {
       "unique_id": "DemonSKNYS03_243",
