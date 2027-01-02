@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:00:05",
+  "updated_at": "2027-01-02 05:03:37",
   "active_count": 1,
   "locks": {
     "FoodWSNSS04_2317": {
@@ -9,8 +9,8 @@
       "title": "Food Wars! Shokugeki no Soma Season 04",
       "db": 5,
       "claimed_at": "2027-01-02 04:56:10",
-      "heartbeat_at": "2027-01-02 05:00:05",
-      "expires_at": 1798866905.0237038
+      "heartbeat_at": "2027-01-02 05:03:37",
+      "expires_at": 1798867117.7777936
     }
   }
 }
