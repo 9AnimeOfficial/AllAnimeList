@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:03:33",
+  "updated_at": "2027-01-02 03:03:39",
   "total_anime": 66,
   "data": [
     {
@@ -1549,7 +1549,7 @@
       "unique_id": "TheGOHSS01_2649",
       "title": "The God of High School Season 01",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -1560,10 +1560,11 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 03:03:33"
+      "updated_at": "2027-01-02 03:03:39"
     },
     {
       "unique_id": "TheISSRTWS02_3939",
