@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:35:17",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 05:35:18",
+  "active_count": 1,
+  "locks": {
+    "ClassroomOTES02_2162": {
+      "worker_id": "ip-10-40-5-2-bf03b4",
+      "host": "ip-10-40-5-2",
+      "title": "Classroom of the Elite Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-02 05:35:18",
+      "heartbeat_at": "2027-01-02 05:35:18",
+      "expires_at": 1798869018.3508022
+    }
+  }
 }
