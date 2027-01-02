@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:53:25",
-  "active_count": 1,
-  "locks": {
-    "AkudamaDS01_1955": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Akudama Drive Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 06:50:02",
-      "heartbeat_at": "2027-01-02 06:53:25",
-      "expires_at": 1798873705.9550967
-    }
-  }
+  "updated_at": "2027-01-02 06:56:13",
+  "active_count": 0,
+  "locks": {}
 }
