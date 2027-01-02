@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:45:43",
+  "updated_at": "2027-01-02 06:49:13",
   "active_count": 1,
   "locks": {
     "NarutoSS11_1933": {
@@ -9,8 +9,8 @@
       "title": "Naruto Shippuden Season 11",
       "db": 5,
       "claimed_at": "2027-01-02 06:36:08",
-      "heartbeat_at": "2027-01-02 06:45:43",
-      "expires_at": 1798873243.9314308
+      "heartbeat_at": "2027-01-02 06:49:13",
+      "expires_at": 1798873453.4962847
     }
   }
 }
