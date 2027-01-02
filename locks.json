@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:25:28",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 05:25:29",
+  "active_count": 1,
+  "locks": {
+    "ReMS01_2243": {
+      "worker_id": "ip-10-40-5-2-bf03b4",
+      "host": "ip-10-40-5-2",
+      "title": "Re:Monster Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 05:25:29",
+      "heartbeat_at": "2027-01-02 05:25:29",
+      "expires_at": 1798868429.2836678
+    }
+  }
 }
