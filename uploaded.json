@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 04:33:50",
+  "updated_at": "2027-01-02 04:35:49",
   "total_anime": 72,
   "data": [
     {
@@ -1316,7 +1316,7 @@
       "unique_id": "OnePWCAS20_304",
       "title": "One Piece Wano Country Arc Season 20",
       "db": 5,
-      "episodes_uploaded": 57,
+      "episodes_uploaded": 58,
       "total_episodes_download": 85,
       "total_episodes_list": null,
       "uploaded_episode_ids": [
@@ -1376,10 +1376,11 @@
         "EP54",
         "EP55",
         "EP56",
-        "EP57"
+        "EP57",
+        "EP58"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 04:33:50"
+      "updated_at": "2027-01-02 04:35:49"
     },
     {
       "unique_id": "OverlordS04_2588",
