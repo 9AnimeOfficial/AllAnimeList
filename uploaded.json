@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:19:54",
-  "total_anime": 122,
+  "updated_at": "2027-01-02 09:21:05",
+  "total_anime": 123,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -1292,6 +1292,19 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-02 05:51:29"
+    },
+    {
+      "unique_id": "IGACSIAWABUITRWS01_360",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 13,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-02 09:21:05"
     },
     {
       "unique_id": "ILBAVWGDIHS01_212",
