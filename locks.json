@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:57:50",
+  "updated_at": "2027-01-02 10:01:21",
   "active_count": 1,
   "locks": {
     "TheLOCGMEASLOLS01_3869": {
@@ -9,8 +9,8 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Season 01",
       "db": 4,
       "claimed_at": "2027-01-02 09:54:01",
-      "heartbeat_at": "2027-01-02 09:57:50",
-      "expires_at": 1798884770.5818067
+      "heartbeat_at": "2027-01-02 10:01:21",
+      "expires_at": 1798884981.4097438
     }
   }
 }
