@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:52:26",
-  "total_anime": 97,
+  "updated_at": "2027-01-02 07:52:30",
+  "total_anime": 98,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
@@ -2231,6 +2231,17 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 15:44:11"
+    },
+    {
+      "unique_id": "TheGOHSS01_1440",
+      "title": "The God of High School Season 01",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 13,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 07:52:30"
     },
     {
       "unique_id": "TheGOHSS01_2649",
