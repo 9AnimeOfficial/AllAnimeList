@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:52:31",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 02:52:32",
+  "active_count": 1,
+  "locks": {
+    "IMSOAMLS02_2672": {
+      "worker_id": "ip-10-40-5-2-bf03b4",
+      "host": "ip-10-40-5-2",
+      "title": "I'm Standing on a Million Lives Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-02 02:52:32",
+      "heartbeat_at": "2027-01-02 02:52:32",
+      "expires_at": 1798859252.4783206
+    }
+  }
 }
