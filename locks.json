@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:24:01",
+  "updated_at": "2027-01-02 09:27:15",
   "active_count": 1,
   "locks": {
     "IGACSIAWABUITRWS01_360": {
@@ -9,8 +9,8 @@
       "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 09:19:57",
-      "heartbeat_at": "2027-01-02 09:24:01",
-      "expires_at": 1798882741.5366626
+      "heartbeat_at": "2027-01-02 09:27:15",
+      "expires_at": 1798882935.425325
     }
   }
 }
