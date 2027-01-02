@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:19:16",
+  "updated_at": "2027-01-02 08:19:34",
   "total_anime": 111,
   "data": [
     {
@@ -2770,15 +2770,16 @@
       "unique_id": "WINDBS01_269",
       "title": "WIND BREAKER Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
         "EP01",
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:19:16"
+      "updated_at": "2027-01-02 08:19:34"
     },
     {
       "unique_id": "WelcomeTTOSRS01_1810",
