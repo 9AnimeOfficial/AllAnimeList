@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:10:41",
+  "updated_at": "2027-01-02 06:13:51",
   "active_count": 1,
   "locks": {
     "ACOCS02_1891": {
@@ -9,8 +9,8 @@
       "title": "A Couple of Cuckoos Season 02",
       "db": 5,
       "claimed_at": "2027-01-02 06:10:41",
-      "heartbeat_at": "2027-01-02 06:10:41",
-      "expires_at": 1798871141.4950936
+      "heartbeat_at": "2027-01-02 06:13:51",
+      "expires_at": 1798871331.9617627
     }
   }
 }
