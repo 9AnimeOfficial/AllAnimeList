@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:10:17",
+  "updated_at": "2027-01-02 03:14:10",
   "active_count": 1,
   "locks": {
     "MFGS01_2573": {
@@ -9,8 +9,8 @@
       "title": "MF Ghost Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 03:07:08",
-      "heartbeat_at": "2027-01-02 03:10:17",
-      "expires_at": 1798860317.6304195
+      "heartbeat_at": "2027-01-02 03:14:10",
+      "expires_at": 1798860550.4356446
     }
   }
 }
