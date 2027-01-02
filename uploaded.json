@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:55:22",
+  "updated_at": "2027-01-02 06:55:27",
   "total_anime": 85,
   "data": [
     {
@@ -105,7 +105,7 @@
       "unique_id": "AkudamaDS01_1955",
       "title": "Akudama Drive Season 01",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -119,10 +119,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-02 06:55:22"
+      "status": "complete",
+      "updated_at": "2027-01-02 06:55:27"
     },
     {
       "unique_id": "AladdinTAS_4125",
