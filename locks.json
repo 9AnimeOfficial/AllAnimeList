@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:23:07",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 03:23:08",
+  "active_count": 1,
+  "locks": {
+    "DetectiveCS02_2336": {
+      "worker_id": "ip-10-40-5-2-bf03b4",
+      "host": "ip-10-40-5-2",
+      "title": "Detective Conan Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-02 03:23:08",
+      "heartbeat_at": "2027-01-02 03:23:08",
+      "expires_at": 1798861088.726584
+    }
+  }
 }
