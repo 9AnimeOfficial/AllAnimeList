@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:17:13",
-  "total_anime": 108,
+  "updated_at": "2027-01-02 08:17:17",
+  "total_anime": 109,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -2097,6 +2097,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 09:08:46"
+    },
+    {
+      "unique_id": "ShinchanS17_250",
+      "title": "Shinchan Season 17",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 5,
+      "total_episodes_list": null,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:17:17"
     },
     {
       "unique_id": "SparksOTS01_3393",
