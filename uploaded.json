@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:17:36",
+  "updated_at": "2027-01-02 06:18:20",
   "total_anime": 80,
   "data": [
     {
@@ -63,7 +63,7 @@
         "EP12"
       ],
       "status": "complete",
-      "updated_at": "2027-01-02 06:17:36"
+      "updated_at": "2027-01-02 06:18:20"
     },
     {
       "unique_id": "AML_3401",
