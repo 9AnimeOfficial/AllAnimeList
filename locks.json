@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:04:52",
+  "updated_at": "2027-01-02 05:08:27",
   "active_count": 1,
   "locks": {
     "HazbinHS02_2226": {
@@ -9,8 +9,8 @@
       "title": "Hazbin Hotel Season 02",
       "db": 5,
       "claimed_at": "2027-01-02 05:04:52",
-      "heartbeat_at": "2027-01-02 05:04:52",
-      "expires_at": 1798867192.8112013
+      "heartbeat_at": "2027-01-02 05:08:27",
+      "expires_at": 1798867407.5306885
     }
   }
 }
