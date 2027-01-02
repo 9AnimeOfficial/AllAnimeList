@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:08:52",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 10:08:53",
+  "active_count": 1,
+  "locks": {
+    "BlackBPSA_306": {
+      "worker_id": "ip-10-40-4-198-76684e",
+      "host": "ip-10-40-4-198",
+      "title": "Black Butler: Public School Arc",
+      "db": 5,
+      "claimed_at": "2027-01-02 10:08:53",
+      "heartbeat_at": "2027-01-02 10:08:53",
+      "expires_at": 1798885433.7554524
+    }
+  }
 }
