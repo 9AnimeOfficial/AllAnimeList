@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:53:57",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 09:53:58",
+  "active_count": 1,
+  "locks": {
+    "WelcomeTTOSRS01_1810": {
+      "worker_id": "ip-10-40-4-198-76684e",
+      "host": "ip-10-40-4-198",
+      "title": "Welcome to the Outcast's Restaurant! Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 09:53:58",
+      "heartbeat_at": "2027-01-02 09:53:58",
+      "expires_at": 1798884538.335633
+    }
+  }
 }
