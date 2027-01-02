@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:11:41",
-  "active_count": 1,
-  "locks": {
-    "CatchMATBS01_1555": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Catch Me at the Ballpark! Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:11:41",
-      "heartbeat_at": "2027-01-02 07:11:41",
-      "expires_at": 1798874801.235851
-    }
-  }
+  "updated_at": "2027-01-02 07:11:44",
+  "active_count": 0,
+  "locks": {}
 }
