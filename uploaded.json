@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:32:20",
+  "updated_at": "2027-01-02 07:32:22",
   "total_anime": 93,
   "data": [
     {
@@ -1614,17 +1614,18 @@
       "unique_id": "OnePMS01_1595",
       "title": "One Punch Man Season 01",
       "db": 5,
-      "episodes_uploaded": 4,
+      "episodes_uploaded": 5,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP05"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 07:32:20"
+      "updated_at": "2027-01-02 07:32:22"
     },
     {
       "unique_id": "OnePWCAS20_304",
