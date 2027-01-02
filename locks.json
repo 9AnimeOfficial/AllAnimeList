@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:22:06",
-  "active_count": 1,
-  "locks": {
-    "TheESS02_3565": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "The Elusive Samurai Season 02",
-      "db": 4,
-      "claimed_at": "2027-01-02 10:08:56",
-      "heartbeat_at": "2027-01-02 10:22:06",
-      "expires_at": 1798886226.3337202
-    }
-  }
+  "updated_at": "2027-01-02 10:24:37",
+  "active_count": 0,
+  "locks": {}
 }
