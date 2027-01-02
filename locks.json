@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:55:20",
-  "active_count": 1,
-  "locks": {
-    "ViralHS01_308": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Viral Hit Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:49:11",
-      "heartbeat_at": "2027-01-02 08:55:20",
-      "expires_at": 1798881020.5042028
-    }
-  }
+  "updated_at": "2027-01-02 08:56:07",
+  "active_count": 0,
+  "locks": {}
 }
