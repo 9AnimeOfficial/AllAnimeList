@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:18:47",
+  "updated_at": "2027-01-02 07:22:17",
   "active_count": 1,
   "locks": {
     "ReZSLIAWS01_1594": {
@@ -9,8 +9,8 @@
       "title": "Re: Zero – Starting Life in Another World Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 07:18:47",
-      "heartbeat_at": "2027-01-02 07:18:47",
-      "expires_at": 1798875227.7287765
+      "heartbeat_at": "2027-01-02 07:22:17",
+      "expires_at": 1798875437.317664
     }
   }
 }
