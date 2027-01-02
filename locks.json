@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:27:47",
+  "updated_at": "2027-01-02 08:30:53",
   "active_count": 1,
   "locks": {
     "ACCLS01_272": {
@@ -9,8 +9,8 @@
       "title": "A Condition Called Love Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 08:27:47",
-      "heartbeat_at": "2027-01-02 08:27:47",
-      "expires_at": 1798879367.4138057
+      "heartbeat_at": "2027-01-02 08:30:53",
+      "expires_at": 1798879553.4788084
     }
   }
 }
