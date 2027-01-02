@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:41:39",
+  "updated_at": "2027-01-02 08:44:40",
   "active_count": 1,
   "locks": {
     "NarutoSS04_299": {
@@ -9,8 +9,8 @@
       "title": "Naruto Shippuden Season 04",
       "db": 5,
       "claimed_at": "2027-01-02 08:37:45",
-      "heartbeat_at": "2027-01-02 08:41:39",
-      "expires_at": 1798880199.7031202
+      "heartbeat_at": "2027-01-02 08:44:40",
+      "expires_at": 1798880380.8553746
     }
   }
 }
