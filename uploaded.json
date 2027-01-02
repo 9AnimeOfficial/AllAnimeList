@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:58:43",
+  "updated_at": "2027-01-02 06:58:52",
   "total_anime": 86,
   "data": [
     {
@@ -275,7 +275,7 @@
       "unique_id": "BakiS02_1942",
       "title": "Baki Season 02",
       "db": 5,
-      "episodes_uploaded": 5,
+      "episodes_uploaded": 6,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -283,10 +283,11 @@
         "EP02",
         "EP03",
         "EP04",
-        "EP05"
+        "EP05",
+        "EP06"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:58:43"
+      "updated_at": "2027-01-02 06:58:52"
     },
     {
       "unique_id": "BassXMS01_3982",
