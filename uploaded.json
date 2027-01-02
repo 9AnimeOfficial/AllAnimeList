@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:35:08",
-  "total_anime": 114,
+  "updated_at": "2027-01-02 08:36:54",
+  "total_anime": 115,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -2435,6 +2435,19 @@
       ],
       "status": "partial",
       "updated_at": "2027-01-01 02:51:34"
+    },
+    {
+      "unique_id": "TheI_276",
+      "title": "The Imaginary (2023)",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 1,
+      "total_episodes_list": 1,
+      "uploaded_episode_ids": [
+        "EPMovie"
+      ],
+      "status": "complete",
+      "updated_at": "2027-01-02 08:36:54"
     },
     {
       "unique_id": "TheLOVMS01_3312",
