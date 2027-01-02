@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:25:00",
-  "active_count": 1,
-  "locks": {
-    "WINDBS01_269": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "WIND BREAKER Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:17:24",
-      "heartbeat_at": "2027-01-02 08:25:00",
-      "expires_at": 1798879200.281758
-    }
-  }
+  "updated_at": "2027-01-02 08:27:42",
+  "active_count": 0,
+  "locks": {}
 }
