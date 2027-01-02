@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:32:17",
+  "updated_at": "2027-01-02 08:32:22",
   "total_anime": 113,
   "data": [
     {
@@ -56,7 +56,7 @@
       "unique_id": "ACCLS01_272",
       "title": "A Condition Called Love Season 01",
       "db": 5,
-      "episodes_uploaded": 7,
+      "episodes_uploaded": 8,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -66,10 +66,11 @@
         "EP04",
         "EP05",
         "EP06",
-        "EP08"
+        "EP08",
+        "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:32:17"
+      "updated_at": "2027-01-02 08:32:22"
     },
     {
       "unique_id": "ACOCS02_1891",
