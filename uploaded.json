@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:17:46",
+  "updated_at": "2027-01-02 09:18:15",
   "total_anime": 122,
   "data": [
     {
@@ -2381,7 +2381,7 @@
       "unique_id": "TheDIADS01_351",
       "title": "The Detective is Already Dead Season 01",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -2392,10 +2392,11 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 09:17:46"
+      "updated_at": "2027-01-02 09:18:15"
     },
     {
       "unique_id": "TheDIADS02_3940",
