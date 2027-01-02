@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:37:38",
-  "total_anime": 115,
+  "updated_at": "2027-01-02 08:37:42",
+  "total_anime": 116,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -1212,6 +1212,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-02 07:18:44"
+    },
+    {
+      "unique_id": "GodsGWPS01_279",
+      "title": "Gods' Games We Play Season 01",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 3,
+      "total_episodes_list": 13,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:37:42"
     },
     {
       "unique_id": "HaikyuOS_3434",
