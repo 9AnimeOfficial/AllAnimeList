@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:56:53",
+  "updated_at": "2027-01-02 14:01:25",
   "active_count": 1,
   "locks": {
     "FullmetalABS01_3341": {
@@ -9,8 +9,8 @@
       "title": "Fullmetal Alchemist: Brotherhood Season 01",
       "db": 4,
       "claimed_at": "2027-01-02 13:20:53",
-      "heartbeat_at": "2027-01-02 13:56:53",
-      "expires_at": 1798899113.9205403
+      "heartbeat_at": "2027-01-02 14:01:25",
+      "expires_at": 1798899385.6846008
     }
   }
 }
