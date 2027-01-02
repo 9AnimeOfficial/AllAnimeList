@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:04:30",
-  "active_count": 1,
-  "locks": {
-    "TheSMITDLSAWAHS01_234": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "The Strongest Magician in the Demon Lord's Army Was a Human Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:00:08",
-      "heartbeat_at": "2027-01-02 08:04:30",
-      "expires_at": 1798877970.9391792
-    }
-  }
+  "updated_at": "2027-01-02 08:07:20",
+  "active_count": 0,
+  "locks": {}
 }
