@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 12:58:09",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 12:58:10",
+  "active_count": 1,
+  "locks": {
+    "RebornAAVMINWTDS02_1860": {
+      "worker_id": "ip-10-40-4-203-c651ab",
+      "host": "ip-10-40-4-203",
+      "title": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 02",
+      "db": 5,
+      "claimed_at": "2027-01-02 12:58:10",
+      "heartbeat_at": "2027-01-02 12:58:10",
+      "expires_at": 1798895590.5789602
+    }
+  }
 }
