@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:49:11",
+  "updated_at": "2027-01-02 08:52:14",
   "active_count": 1,
   "locks": {
     "ViralHS01_308": {
@@ -9,8 +9,8 @@
       "title": "Viral Hit Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 08:49:11",
-      "heartbeat_at": "2027-01-02 08:49:11",
-      "expires_at": 1798880651.4866254
+      "heartbeat_at": "2027-01-02 08:52:14",
+      "expires_at": 1798880834.9993775
     }
   }
 }
