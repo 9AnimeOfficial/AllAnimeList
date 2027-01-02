@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:11:54",
+  "updated_at": "2027-01-02 07:16:06",
   "active_count": 1,
   "locks": {
     "GoblinSS01_1643": {
@@ -9,8 +9,8 @@
       "title": "Goblin Slayer Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 07:11:54",
-      "heartbeat_at": "2027-01-02 07:11:54",
-      "expires_at": 1798874814.554016
+      "heartbeat_at": "2027-01-02 07:16:06",
+      "expires_at": 1798875066.0776591
     }
   }
 }
