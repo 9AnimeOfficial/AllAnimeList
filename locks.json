@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:43:25",
+  "updated_at": "2027-01-02 10:46:29",
   "active_count": 1,
   "locks": {
     "IBALAMYLLSS01_3501": {
@@ -9,8 +9,8 @@
       "title": "I Became a Legend After My 10 Year-Long Last Stand Season 01",
       "db": 4,
       "claimed_at": "2027-01-02 10:39:36",
-      "heartbeat_at": "2027-01-02 10:43:25",
-      "expires_at": 1798887505.1971667
+      "heartbeat_at": "2027-01-02 10:46:29",
+      "expires_at": 1798887689.440653
     }
   }
 }
