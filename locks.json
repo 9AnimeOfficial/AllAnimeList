@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:35:40",
-  "active_count": 1,
-  "locks": {
-    "OnePMS01_1595": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "One Punch Man Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:29:01",
-      "heartbeat_at": "2027-01-02 07:35:40",
-      "expires_at": 1798876240.7593544
-    }
-  }
+  "updated_at": "2027-01-02 07:36:45",
+  "active_count": 0,
+  "locks": {}
 }
