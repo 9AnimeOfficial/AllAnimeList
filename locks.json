@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:19:56",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 09:19:57",
+  "active_count": 1,
+  "locks": {
+    "IGACSIAWABUITRWS01_360": {
+      "worker_id": "ip-10-40-10-205-18b21b",
+      "host": "ip-10-40-10-205",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 09:19:57",
+      "heartbeat_at": "2027-01-02 09:19:57",
+      "expires_at": 1798882497.5958612
+    }
+  }
 }
