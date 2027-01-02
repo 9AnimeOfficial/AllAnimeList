@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:44:58",
+  "updated_at": "2027-01-02 03:45:03",
   "total_anime": 70,
   "data": [
     {
@@ -1357,7 +1357,7 @@
       "unique_id": "RanmaS02_2099",
       "title": "Ranma ½ (2024) Season 02",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -1371,10 +1371,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-02 03:44:58"
+      "status": "complete",
+      "updated_at": "2027-01-02 03:45:03"
     },
     {
       "unique_id": "RebornAAVMINWTDS03_3019",
