@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:31:16",
+  "updated_at": "2027-01-02 09:32:08",
   "total_anime": 124,
   "data": [
     {
@@ -2583,14 +2583,15 @@
       "unique_id": "TheLOCGMEASLOLS01_3869",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Season 01",
       "db": 4,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
-        "EP01"
+        "EP01",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 09:31:16"
+      "updated_at": "2027-01-02 09:32:08"
     },
     {
       "unique_id": "TheLOVMS01_3312",
