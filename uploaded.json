@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:02:29",
+  "updated_at": "2027-01-02 09:02:36",
   "total_anime": 120,
   "data": [
     {
@@ -1617,7 +1617,7 @@
       "unique_id": "NarutoSS03_312",
       "title": "Naruto Shippuden Season 03",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 17,
       "total_episodes_list": 18,
       "uploaded_episode_ids": [
@@ -1631,10 +1631,11 @@
         "EP61",
         "EP62",
         "EP63",
+        "EP64",
         "EP65"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 09:02:29"
+      "updated_at": "2027-01-02 09:02:36"
     },
     {
       "unique_id": "NarutoSS04_299",
