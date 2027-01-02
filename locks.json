@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 11:01:26",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 11:01:27",
+  "active_count": 1,
+  "locks": {
+    "ThunderS01_3414": {
+      "worker_id": "ip-10-40-4-198-76684e",
+      "host": "ip-10-40-4-198",
+      "title": "Thunder 3 Season 01",
+      "db": 4,
+      "claimed_at": "2027-01-02 11:01:27",
+      "heartbeat_at": "2027-01-02 11:01:27",
+      "expires_at": 1798888587.4025092
+    }
+  }
 }
