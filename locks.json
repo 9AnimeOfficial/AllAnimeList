@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:13:44",
-  "active_count": 1,
-  "locks": {
-    "DemonSKNYS03_243": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Demon Slayer: Kimetsu no Yaiba Season 03",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:07:29",
-      "heartbeat_at": "2027-01-02 08:13:44",
-      "expires_at": 1798878524.4102535
-    }
-  }
+  "updated_at": "2027-01-02 08:17:15",
+  "active_count": 0,
+  "locks": {}
 }
