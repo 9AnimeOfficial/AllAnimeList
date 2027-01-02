@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:07:54",
-  "total_anime": 124,
+  "updated_at": "2027-01-02 10:11:14",
+  "total_anime": 125,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -2487,6 +2487,19 @@
       ],
       "status": "partial",
       "updated_at": "2027-01-01 02:56:22"
+    },
+    {
+      "unique_id": "TheESS02_3565",
+      "title": "The Elusive Samurai Season 02",
+      "db": 4,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP01"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-02 10:11:14"
     },
     {
       "unique_id": "TheFLBWZSS01_3763",
