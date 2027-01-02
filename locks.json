@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:08",
-  "active_count": 1,
-  "locks": {
-    "TheGOHSS01_1440": {
-      "worker_id": "ip-10-40-4-203-c651ab",
-      "host": "ip-10-40-4-203",
-      "title": "The God of High School Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 13:20:08",
-      "heartbeat_at": "2027-01-02 13:20:08",
-      "expires_at": 1798896908.976229
-    }
-  }
+  "updated_at": "2027-01-02 13:20:11",
+  "active_count": 0,
+  "locks": {}
 }
