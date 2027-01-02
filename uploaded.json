@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:32:59",
+  "updated_at": "2027-01-02 06:33:05",
   "total_anime": 83,
   "data": [
     {
@@ -1705,7 +1705,7 @@
       "unique_id": "ReignOTSSS01_1978",
       "title": "Reign of the Seven Spellblades Season 01",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 15,
       "total_episodes_list": 15,
       "uploaded_episode_ids": [
@@ -1719,10 +1719,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:32:59"
+      "updated_at": "2027-01-02 06:33:05"
     },
     {
       "unique_id": "ReleaseTWS01_2913",
