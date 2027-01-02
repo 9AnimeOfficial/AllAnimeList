@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:48:56",
-  "active_count": 1,
-  "locks": {
-    "TerrorIRS01_2694": {
-      "worker_id": "ip-10-40-5-2-bf03b4",
-      "host": "ip-10-40-5-2",
-      "title": "Terror in Resonance Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 02:45:52",
-      "heartbeat_at": "2027-01-02 02:48:56",
-      "expires_at": 1798859036.611516
-    }
-  }
+  "updated_at": "2027-01-02 02:52:31",
+  "active_count": 0,
+  "locks": {}
 }
