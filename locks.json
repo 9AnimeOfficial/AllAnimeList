@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:27:05",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 06:27:08",
+  "active_count": 1,
+  "locks": {
+    "ReignOTSSS01_1978": {
+      "worker_id": "ip-10-40-10-205-18b21b",
+      "host": "ip-10-40-10-205",
+      "title": "Reign of the Seven Spellblades Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 06:27:08",
+      "heartbeat_at": "2027-01-02 06:27:08",
+      "expires_at": 1798872128.0005476
+    }
+  }
 }
