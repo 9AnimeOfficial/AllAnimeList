@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:08:41",
-  "active_count": 1,
-  "locks": {
-    "CrayonSC_251": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "Crayon Shin-Chan",
-      "db": 5,
-      "claimed_at": "2027-01-02 10:08:41",
-      "heartbeat_at": "2027-01-02 10:08:41",
-      "expires_at": 1798885421.7494686
-    }
-  }
+  "updated_at": "2027-01-02 10:08:43",
+  "active_count": 0,
+  "locks": {}
 }
