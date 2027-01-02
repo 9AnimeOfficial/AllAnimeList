@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:11:37",
+  "updated_at": "2027-01-02 05:15:03",
   "active_count": 1,
   "locks": {
     "BatFS01_2298": {
@@ -9,8 +9,8 @@
       "title": "Bat-Fam Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 05:11:37",
-      "heartbeat_at": "2027-01-02 05:11:37",
-      "expires_at": 1798867597.5326996
+      "heartbeat_at": "2027-01-02 05:15:03",
+      "expires_at": 1798867803.7576993
     }
   }
 }
