@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:52",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 13:20:53",
+  "active_count": 1,
+  "locks": {
+    "FullmetalABS01_3341": {
+      "worker_id": "ip-10-40-4-203-c651ab",
+      "host": "ip-10-40-4-203",
+      "title": "Fullmetal Alchemist: Brotherhood Season 01",
+      "db": 4,
+      "claimed_at": "2027-01-02 13:20:53",
+      "heartbeat_at": "2027-01-02 13:20:53",
+      "expires_at": 1798896953.5032697
+    }
+  }
 }
