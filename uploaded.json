@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:08:55",
+  "updated_at": "2027-01-02 08:09:05",
   "total_anime": 108,
   "data": [
     {
@@ -780,14 +780,15 @@
       "unique_id": "DemonSKNYS03_243",
       "title": "Demon Slayer: Kimetsu no Yaiba Season 03",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 11,
       "total_episodes_list": 11,
       "uploaded_episode_ids": [
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:08:55"
+      "updated_at": "2027-01-02 08:09:05"
     },
     {
       "unique_id": "DetectiveCS02_2336",
