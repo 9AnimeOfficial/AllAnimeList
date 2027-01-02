@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:07:22",
-  "total_anime": 106,
+  "updated_at": "2027-01-02 08:07:27",
+  "total_anime": 107,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -1834,6 +1834,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-02 03:23:05"
+    },
+    {
+      "unique_id": "PokemonSMS20_240",
+      "title": "Pokémon: Sun & Moon Season 20",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 38,
+      "total_episodes_list": 43,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:07:27"
     },
     {
       "unique_id": "PsyrenS01_3931",
