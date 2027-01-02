@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:27:40",
-  "total_anime": 111,
+  "updated_at": "2027-01-02 08:27:44",
+  "total_anime": 112,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -1353,6 +1353,17 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 15:36:03"
+    },
+    {
+      "unique_id": "KaijuNS01_270",
+      "title": "Kaiju No. 8 Season 01",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 3,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:27:44"
     },
     {
       "unique_id": "KarnaTGS01_3124",
