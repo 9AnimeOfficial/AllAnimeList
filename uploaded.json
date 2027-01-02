@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:41:22",
+  "updated_at": "2027-01-02 02:42:10",
   "total_anime": 63,
   "data": [
     {
@@ -1397,8 +1397,8 @@
       "unique_id": "TheADS03_3923",
       "title": "The Apothecary Diaries Season 03",
       "db": 5,
-      "episodes_uploaded": 10,
-      "total_episodes_download": 10,
+      "episodes_uploaded": 11,
+      "total_episodes_download": 11,
       "total_episodes_list": 24,
       "uploaded_episode_ids": [
         "EP01",
@@ -1410,10 +1410,11 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2026-12-31 05:52:32"
+      "updated_at": "2027-01-02 02:42:10"
     },
     {
       "unique_id": "TheDIADS02_3940",
