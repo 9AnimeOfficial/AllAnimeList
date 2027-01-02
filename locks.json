@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:41",
-  "active_count": 1,
-  "locks": {
-    "KaijuNS01_270": {
-      "worker_id": "ip-10-40-4-203-c651ab",
-      "host": "ip-10-40-4-203",
-      "title": "Kaiju No. 8 Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 13:20:41",
-      "heartbeat_at": "2027-01-02 13:20:41",
-      "expires_at": 1798896941.166495
-    }
-  }
+  "updated_at": "2027-01-02 13:20:43",
+  "active_count": 0,
+  "locks": {}
 }
