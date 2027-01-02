@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:00:15",
+  "updated_at": "2027-01-02 07:03:17",
   "active_count": 1,
   "locks": {
     "BakiS02_1942": {
@@ -9,8 +9,8 @@
       "title": "Baki Season 02",
       "db": 5,
       "claimed_at": "2027-01-02 06:56:14",
-      "heartbeat_at": "2027-01-02 07:00:15",
-      "expires_at": 1798874115.6953952
+      "heartbeat_at": "2027-01-02 07:03:17",
+      "expires_at": 1798874297.6318026
     }
   }
 }
