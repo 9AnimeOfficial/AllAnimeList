@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:45:00",
+  "updated_at": "2027-01-02 07:48:57",
   "active_count": 1,
   "locks": {
     "ZENSHUS01_1243": {
@@ -9,8 +9,8 @@
       "title": "ZENSHU Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 07:45:00",
-      "heartbeat_at": "2027-01-02 07:45:00",
-      "expires_at": 1798876800.1252239
+      "heartbeat_at": "2027-01-02 07:48:57",
+      "expires_at": 1798877037.4364743
     }
   }
 }
