@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:49:04",
-  "total_anime": 117,
+  "updated_at": "2027-01-02 08:49:08",
+  "total_anime": 118,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -485,6 +485,17 @@
       ],
       "status": "complete",
       "updated_at": "2026-12-31 15:27:11"
+    },
+    {
+      "unique_id": "BlackBPSA_306",
+      "title": "Black Butler: Public School Arc",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 5,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:49:08"
     },
     {
       "unique_id": "BleachS01_2569",
