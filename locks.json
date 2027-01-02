@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:59:01",
+  "updated_at": "2027-01-02 03:03:19",
   "active_count": 1,
   "locks": {
     "TheGOHSS01_2649": {
@@ -9,8 +9,8 @@
       "title": "The God of High School Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 02:59:01",
-      "heartbeat_at": "2027-01-02 02:59:01",
-      "expires_at": 1798859641.891441
+      "heartbeat_at": "2027-01-02 03:03:19",
+      "expires_at": 1798859899.7573671
     }
   }
 }
