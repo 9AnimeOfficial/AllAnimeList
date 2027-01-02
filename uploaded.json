@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:33:58",
+  "updated_at": "2027-01-02 03:35:28",
   "total_anime": 69,
   "data": [
     {
@@ -621,7 +621,7 @@
       "unique_id": "DetectiveCS02_2336",
       "title": "Detective Conan Season 02",
       "db": 5,
-      "episodes_uploaded": 21,
+      "episodes_uploaded": 22,
       "total_episodes_download": 27,
       "total_episodes_list": 26,
       "uploaded_episode_ids": [
@@ -645,10 +645,11 @@
         "EP17",
         "EP18",
         "EP19",
-        "EP20"
+        "EP20",
+        "EP21"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 03:33:58"
+      "updated_at": "2027-01-02 03:35:28"
     },
     {
       "unique_id": "DetectiveCS04_2938",
