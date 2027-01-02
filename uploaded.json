@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:07:18",
-  "total_anime": 105,
+  "updated_at": "2027-01-02 08:07:22",
+  "total_anime": 106,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -2698,6 +2698,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 12:16:39"
+    },
+    {
+      "unique_id": "VTuberLHIWVAFTTOMSS01_238",
+      "title": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream Season 01",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 11,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 08:07:22"
     },
     {
       "unique_id": "WelcomeTTOSRS01_1810",
