@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 04:58:12",
+  "updated_at": "2027-01-02 04:58:23",
   "total_anime": 73,
   "data": [
     {
@@ -855,14 +855,15 @@
       "unique_id": "FoodWSNSS04_2317",
       "title": "Food Wars! Shokugeki no Soma Season 04",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 04:58:12"
+      "updated_at": "2027-01-02 04:58:23"
     },
     {
       "unique_id": "GintamaS01_2822",
