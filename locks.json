@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:35:07",
-  "active_count": 1,
-  "locks": {
-    "QualityAIAW_275": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Quality Assurance in Another World",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:35:07",
-      "heartbeat_at": "2027-01-02 08:35:07",
-      "expires_at": 1798879807.5699842
-    }
-  }
+  "updated_at": "2027-01-02 08:35:10",
+  "active_count": 0,
+  "locks": {}
 }
