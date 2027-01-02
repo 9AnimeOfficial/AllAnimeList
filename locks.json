@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:46:29",
-  "active_count": 1,
-  "locks": {
-    "IBALAMYLLSS01_3501": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "I Became a Legend After My 10 Year-Long Last Stand Season 01",
-      "db": 4,
-      "claimed_at": "2027-01-02 10:39:36",
-      "heartbeat_at": "2027-01-02 10:46:29",
-      "expires_at": 1798887689.440653
-    }
-  }
+  "updated_at": "2027-01-02 10:47:16",
+  "active_count": 0,
+  "locks": {}
 }
