@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:28",
-  "active_count": 1,
-  "locks": {
-    "VTuberLHIWVAFTTOMSS01_238": {
-      "worker_id": "ip-10-40-4-203-c651ab",
-      "host": "ip-10-40-4-203",
-      "title": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 13:20:28",
-      "heartbeat_at": "2027-01-02 13:20:28",
-      "expires_at": 1798896928.1336234
-    }
-  }
+  "updated_at": "2027-01-02 13:20:30",
+  "active_count": 0,
+  "locks": {}
 }
