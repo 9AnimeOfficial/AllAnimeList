@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:26:08",
+  "updated_at": "2027-01-02 10:27:22",
   "total_anime": 126,
   "data": [
     {
@@ -1545,16 +1545,17 @@
       "unique_id": "LiarGS01_3077",
       "title": "Liar Game Season 01",
       "db": 4,
-      "episodes_uploaded": 3,
+      "episodes_uploaded": 4,
       "total_episodes_download": 26,
       "total_episodes_list": 26,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
-        "EP03"
+        "EP03",
+        "EP04"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 10:26:08"
+      "updated_at": "2027-01-02 10:27:22"
     },
     {
       "unique_id": "LookismS01_1777",
