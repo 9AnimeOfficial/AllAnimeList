@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:50:41",
+  "updated_at": "2027-01-02 05:50:44",
   "total_anime": 79,
   "data": [
     {
@@ -1029,7 +1029,7 @@
       "unique_id": "HeroinesRTSS01_2153",
       "title": "Heroines Run the Show Season 01",
       "db": 5,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -1043,10 +1043,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-02 05:50:41"
+      "status": "complete",
+      "updated_at": "2027-01-02 05:50:44"
     },
     {
       "unique_id": "IMSOAMLS02_2672",
