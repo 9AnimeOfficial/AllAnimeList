@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:16:14",
-  "active_count": 1,
-  "locks": {
-    "TheDIADS01_351": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "The Detective is Already Dead Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 09:13:09",
-      "heartbeat_at": "2027-01-02 09:16:14",
-      "expires_at": 1798882274.3169398
-    }
-  }
+  "updated_at": "2027-01-02 09:19:56",
+  "active_count": 0,
+  "locks": {}
 }
