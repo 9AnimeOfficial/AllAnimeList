@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:26:46",
+  "updated_at": "2027-01-02 07:28:13",
   "total_anime": 92,
   "data": [
     {
@@ -1825,7 +1825,7 @@
       "unique_id": "ReZSLIAWS01_1594",
       "title": "Re: Zero – Starting Life in Another World Season 01",
       "db": 5,
-      "episodes_uploaded": 12,
+      "episodes_uploaded": 13,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -1840,10 +1840,11 @@
         "EP09",
         "EP10",
         "EP11",
-        "EP12"
+        "EP12",
+        "EP13"
       ],
-      "status": "partial",
-      "updated_at": "2027-01-02 07:26:46"
+      "status": "complete",
+      "updated_at": "2027-01-02 07:28:13"
     },
     {
       "unique_id": "RebornAAVMINWTDS02_1860",
