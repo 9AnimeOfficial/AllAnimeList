@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:55:17",
+  "updated_at": "2027-01-02 13:55:59",
   "total_anime": 131,
   "data": [
     {
@@ -1159,7 +1159,7 @@
       "unique_id": "FullmetalABS01_3341",
       "title": "Fullmetal Alchemist: Brotherhood Season 01",
       "db": 4,
-      "episodes_uploaded": 28,
+      "episodes_uploaded": 29,
       "total_episodes_download": 64,
       "total_episodes_list": 64,
       "uploaded_episode_ids": [
@@ -1190,10 +1190,11 @@
         "EP25",
         "EP26",
         "EP27",
-        "EP29"
+        "EP29",
+        "EP30"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 13:55:17"
+      "updated_at": "2027-01-02 13:55:59"
     },
     {
       "unique_id": "GintamaS01_2822",
