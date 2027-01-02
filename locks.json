@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:50:02",
+  "updated_at": "2027-01-02 06:53:25",
   "active_count": 1,
   "locks": {
     "AkudamaDS01_1955": {
@@ -9,8 +9,8 @@
       "title": "Akudama Drive Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 06:50:02",
-      "heartbeat_at": "2027-01-02 06:50:02",
-      "expires_at": 1798873502.2563934
+      "heartbeat_at": "2027-01-02 06:53:25",
+      "expires_at": 1798873705.9550967
     }
   }
 }
