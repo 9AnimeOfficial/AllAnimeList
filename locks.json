@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:21",
-  "active_count": 1,
-  "locks": {
-    "TheWR_192": {
-      "worker_id": "ip-10-40-4-203-c651ab",
-      "host": "ip-10-40-4-203",
-      "title": "The Wild Robot (2024)",
-      "db": 5,
-      "claimed_at": "2027-01-02 13:20:21",
-      "heartbeat_at": "2027-01-02 13:20:21",
-      "expires_at": 1798896921.722601
-    }
-  }
+  "updated_at": "2027-01-02 13:20:23",
+  "active_count": 0,
+  "locks": {}
 }
