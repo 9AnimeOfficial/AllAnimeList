@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:16:02",
+  "updated_at": "2027-01-02 03:16:08",
   "total_anime": 68,
   "data": [
     {
@@ -1252,14 +1252,15 @@
       "unique_id": "OverlordS04_2588",
       "title": "Overlord Season 04",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
+        "EP02",
         "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 03:16:02"
+      "updated_at": "2027-01-02 03:16:08"
     },
     {
       "unique_id": "PsyrenS01_3931",
