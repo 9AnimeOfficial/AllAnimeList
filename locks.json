@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:52:41",
-  "active_count": 1,
-  "locks": {
-    "365DTTWS01_207": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "365 Days To The Wedding Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:52:41",
-      "heartbeat_at": "2027-01-02 07:52:41",
-      "expires_at": 1798877261.6982687
-    }
-  }
+  "updated_at": "2027-01-02 07:52:44",
+  "active_count": 0,
+  "locks": {}
 }
