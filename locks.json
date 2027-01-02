@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:19:34",
-  "active_count": 1,
-  "locks": {
-    "OverlordS04_2588": {
-      "worker_id": "ip-10-40-5-2-bf03b4",
-      "host": "ip-10-40-5-2",
-      "title": "Overlord Season 04",
-      "db": 5,
-      "claimed_at": "2027-01-02 03:15:09",
-      "heartbeat_at": "2027-01-02 03:19:34",
-      "expires_at": 1798860874.095368
-    }
-  }
+  "updated_at": "2027-01-02 03:23:07",
+  "active_count": 0,
+  "locks": {}
 }
