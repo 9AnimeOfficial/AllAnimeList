@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:52:48",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 07:52:49",
+  "active_count": 1,
+  "locks": {
+    "DragonB_217": {
+      "worker_id": "ip-10-40-10-205-18b21b",
+      "host": "ip-10-40-10-205",
+      "title": "Dragon Ball (1986-1989)",
+      "db": 5,
+      "claimed_at": "2027-01-02 07:52:49",
+      "heartbeat_at": "2027-01-02 07:52:49",
+      "expires_at": 1798877269.8253527
+    }
+  }
 }
