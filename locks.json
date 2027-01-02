@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:38:49",
-  "active_count": 1,
-  "locks": {
-    "FireflyWS01_3932": {
-      "worker_id": "ip-10-40-5-2-bf03b4",
-      "host": "ip-10-40-5-2",
-      "title": "Firefly Wedding Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 02:38:49",
-      "heartbeat_at": "2027-01-02 02:38:49",
-      "expires_at": 1798858429.5048304
-    }
-  }
+  "updated_at": "2027-01-02 02:41:23",
+  "active_count": 0,
+  "locks": {}
 }
