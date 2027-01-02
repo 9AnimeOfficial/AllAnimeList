@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:55:02",
+  "updated_at": "2027-01-02 08:55:12",
   "total_anime": 119,
   "data": [
     {
@@ -2881,7 +2881,7 @@
       "unique_id": "ViralHS01_308",
       "title": "Viral Hit Season 01",
       "db": 5,
-      "episodes_uploaded": 10,
+      "episodes_uploaded": 11,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -2894,10 +2894,11 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:55:02"
+      "updated_at": "2027-01-02 08:55:12"
     },
     {
       "unique_id": "WINDBS01_269",
