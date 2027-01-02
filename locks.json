@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:41:24",
-  "active_count": 1,
-  "locks": {
-    "TheADS03_3923": {
-      "worker_id": "ip-10-40-5-2-bf03b4",
-      "host": "ip-10-40-5-2",
-      "title": "The Apothecary Diaries Season 03",
-      "db": 5,
-      "claimed_at": "2027-01-02 02:41:24",
-      "heartbeat_at": "2027-01-02 02:41:24",
-      "expires_at": 1798858584.9520967
-    }
-  }
+  "updated_at": "2027-01-02 02:42:57",
+  "active_count": 0,
+  "locks": {}
 }
