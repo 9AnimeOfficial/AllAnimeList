@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:22:02",
+  "updated_at": "2027-01-02 06:22:11",
   "total_anime": 81,
   "data": [
     {
@@ -1661,7 +1661,7 @@
       "unique_id": "RebornAAVMINWTDS02_1860",
       "title": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 02",
       "db": 5,
-      "episodes_uploaded": 6,
+      "episodes_uploaded": 7,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -1670,10 +1670,11 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:22:02"
+      "updated_at": "2027-01-02 06:22:11"
     },
     {
       "unique_id": "RebornAAVMINWTDS03_3019",
