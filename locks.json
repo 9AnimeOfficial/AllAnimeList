@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:59:03",
-  "active_count": 1,
-  "locks": {
-    "TheROIS01_2964": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "The Ramparts of Ice Season 01",
-      "db": 4,
-      "claimed_at": "2027-01-02 10:47:17",
-      "heartbeat_at": "2027-01-02 10:59:03",
-      "expires_at": 1798888443.8943002
-    }
-  }
+  "updated_at": "2027-01-02 11:01:26",
+  "active_count": 0,
+  "locks": {}
 }
