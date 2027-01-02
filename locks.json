@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:25:29",
+  "updated_at": "2027-01-02 05:29:12",
   "active_count": 1,
   "locks": {
     "ReMS01_2243": {
@@ -9,8 +9,8 @@
       "title": "Re:Monster Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 05:25:29",
-      "heartbeat_at": "2027-01-02 05:25:29",
-      "expires_at": 1798868429.2836678
+      "heartbeat_at": "2027-01-02 05:29:12",
+      "expires_at": 1798868652.7616322
     }
   }
 }
