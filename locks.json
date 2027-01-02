@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:08:20",
-  "active_count": 1,
-  "locks": {
-    "ILBAVWGDIHS01_212": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "I'll Become a Villainess Who Goes Down in History Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 10:08:20",
-      "heartbeat_at": "2027-01-02 10:08:20",
-      "expires_at": 1798885400.272108
-    }
-  }
+  "updated_at": "2027-01-02 10:08:22",
+  "active_count": 0,
+  "locks": {}
 }
