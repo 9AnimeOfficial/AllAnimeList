@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:19:54",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 13:19:56",
+  "active_count": 1,
+  "locks": {
+    "LookismS01_1777": {
+      "worker_id": "ip-10-40-4-203-c651ab",
+      "host": "ip-10-40-4-203",
+      "title": "Lookism Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 13:19:56",
+      "heartbeat_at": "2027-01-02 13:19:56",
+      "expires_at": 1798896896.0727582
+    }
+  }
 }
