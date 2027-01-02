@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:36:45",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 07:36:46",
+  "active_count": 1,
+  "locks": {
+    "IMGMTAGIHIMCS01_1328": {
+      "worker_id": "ip-10-40-10-205-18b21b",
+      "host": "ip-10-40-10-205",
+      "title": "I'm Getting Married to a Girl I Hate in My Class Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 07:36:46",
+      "heartbeat_at": "2027-01-02 07:36:46",
+      "expires_at": 1798876306.5823452
+    }
+  }
 }
