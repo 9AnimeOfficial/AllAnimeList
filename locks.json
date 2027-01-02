@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:25:55",
-  "active_count": 1,
-  "locks": {
-    "ReZSLIAWS01_1594": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Re: Zero – Starting Life in Another World Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:18:47",
-      "heartbeat_at": "2027-01-02 07:25:55",
-      "expires_at": 1798875655.3752134
-    }
-  }
+  "updated_at": "2027-01-02 07:29:00",
+  "active_count": 0,
+  "locks": {}
 }
