@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:27:46",
+  "updated_at": "2027-01-02 10:30:48",
   "active_count": 1,
   "locks": {
     "LiarGS01_3077": {
@@ -9,8 +9,8 @@
       "title": "Liar Game Season 01",
       "db": 4,
       "claimed_at": "2027-01-02 10:24:38",
-      "heartbeat_at": "2027-01-02 10:27:46",
-      "expires_at": 1798886566.040752
+      "heartbeat_at": "2027-01-02 10:30:48",
+      "expires_at": 1798886748.5939243
     }
   }
 }
