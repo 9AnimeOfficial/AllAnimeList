@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:35:11",
-  "active_count": 1,
-  "locks": {
-    "TheI_276": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "The Imaginary (2023)",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:35:11",
-      "heartbeat_at": "2027-01-02 08:35:11",
-      "expires_at": 1798879811.7192063
-    }
-  }
+  "updated_at": "2027-01-02 08:37:40",
+  "active_count": 0,
+  "locks": {}
 }
