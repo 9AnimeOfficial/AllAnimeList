@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:15:09",
+  "updated_at": "2027-01-02 03:19:34",
   "active_count": 1,
   "locks": {
     "OverlordS04_2588": {
@@ -9,8 +9,8 @@
       "title": "Overlord Season 04",
       "db": 5,
       "claimed_at": "2027-01-02 03:15:09",
-      "heartbeat_at": "2027-01-02 03:15:09",
-      "expires_at": 1798860609.9675384
+      "heartbeat_at": "2027-01-02 03:19:34",
+      "expires_at": 1798860874.095368
     }
   }
 }
