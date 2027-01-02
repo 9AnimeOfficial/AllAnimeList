@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:41:45",
+  "updated_at": "2027-01-02 08:43:05",
   "total_anime": 117,
   "data": [
     {
@@ -1606,7 +1606,7 @@
       "unique_id": "NarutoSS04_299",
       "title": "Naruto Shippuden Season 04",
       "db": 5,
-      "episodes_uploaded": 9,
+      "episodes_uploaded": 10,
       "total_episodes_download": 18,
       "total_episodes_list": 17,
       "uploaded_episode_ids": [
@@ -1618,10 +1618,11 @@
         "EP76",
         "EP77",
         "EP78",
-        "EP79"
+        "EP79",
+        "EP80"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:41:45"
+      "updated_at": "2027-01-02 08:43:05"
     },
     {
       "unique_id": "NarutoSS11_1933",
