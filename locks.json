@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:38:18",
+  "updated_at": "2027-01-02 03:41:33",
   "active_count": 1,
   "locks": {
     "RanmaS02_2099": {
@@ -9,8 +9,8 @@
       "title": "Ranma ½ (2024) Season 02",
       "db": 5,
       "claimed_at": "2027-01-02 03:38:18",
-      "heartbeat_at": "2027-01-02 03:38:18",
-      "expires_at": 1798861998.011343
+      "heartbeat_at": "2027-01-02 03:41:33",
+      "expires_at": 1798862193.5248144
     }
   }
 }
