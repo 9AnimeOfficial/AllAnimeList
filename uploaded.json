@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:10:18",
+  "updated_at": "2027-01-02 03:10:30",
   "total_anime": 67,
   "data": [
     {
@@ -1071,17 +1071,18 @@
       "unique_id": "MFGS01_2573",
       "title": "MF Ghost Season 01",
       "db": 5,
-      "episodes_uploaded": 4,
+      "episodes_uploaded": 5,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 03:10:18"
+      "updated_at": "2027-01-02 03:10:30"
     },
     {
       "unique_id": "MyHAS08_2195",
