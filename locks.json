@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:17:16",
-  "active_count": 1,
-  "locks": {
-    "ShinchanS17_250": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Shinchan Season 17",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:17:16",
-      "heartbeat_at": "2027-01-02 08:17:16",
-      "expires_at": 1798878736.5873606
-    }
-  }
+  "updated_at": "2027-01-02 08:17:19",
+  "active_count": 0,
+  "locks": {}
 }
