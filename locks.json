@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 04:27:16",
+  "updated_at": "2027-01-02 04:31:41",
   "active_count": 1,
   "locks": {
     "OnePWCAS20_304": {
@@ -9,8 +9,8 @@
       "title": "One Piece Wano Country Arc Season 20",
       "db": 5,
       "claimed_at": "2027-01-02 03:54:35",
-      "heartbeat_at": "2027-01-02 04:27:16",
-      "expires_at": 1798864936.020581
+      "heartbeat_at": "2027-01-02 04:31:41",
+      "expires_at": 1798865201.0119638
     }
   }
 }
