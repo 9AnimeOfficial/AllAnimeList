@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:15:03",
-  "active_count": 1,
-  "locks": {
-    "BatFS01_2298": {
-      "worker_id": "ip-10-40-5-2-bf03b4",
-      "host": "ip-10-40-5-2",
-      "title": "Bat-Fam Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 05:11:37",
-      "heartbeat_at": "2027-01-02 05:15:03",
-      "expires_at": 1798867803.7576993
-    }
-  }
+  "updated_at": "2027-01-02 05:16:16",
+  "active_count": 0,
+  "locks": {}
 }
