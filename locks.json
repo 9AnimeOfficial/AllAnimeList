@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:47:15",
+  "updated_at": "2027-01-02 05:50:31",
   "active_count": 1,
   "locks": {
     "HeroinesRTSS01_2153": {
@@ -9,8 +9,8 @@
       "title": "Heroines Run the Show Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 05:43:51",
-      "heartbeat_at": "2027-01-02 05:47:15",
-      "expires_at": 1798869735.5470452
+      "heartbeat_at": "2027-01-02 05:50:31",
+      "expires_at": 1798869931.4644582
     }
   }
 }
