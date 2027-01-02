@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:07:00",
+  "updated_at": "2027-01-02 09:10:27",
   "active_count": 1,
   "locks": {
     "TheSTSLRATWARRSGKFTHSPS01_320": {
@@ -9,8 +9,8 @@
       "title": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 09:07:00",
-      "heartbeat_at": "2027-01-02 09:07:00",
-      "expires_at": 1798881720.3900063
+      "heartbeat_at": "2027-01-02 09:10:27",
+      "expires_at": 1798881927.9193823
     }
   }
 }
