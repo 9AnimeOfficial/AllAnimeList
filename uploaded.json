@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:16:34",
+  "updated_at": "2027-01-02 13:18:45",
   "total_anime": 130,
   "data": [
     {
@@ -820,7 +820,7 @@
       "unique_id": "ClevatessS02_3409",
       "title": "Clevatess Season 02",
       "db": 4,
-      "episodes_uploaded": 11,
+      "episodes_uploaded": 12,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -834,10 +834,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 13:16:34"
+      "updated_at": "2027-01-02 13:18:45"
     },
     {
       "unique_id": "CrayonSC_251",
