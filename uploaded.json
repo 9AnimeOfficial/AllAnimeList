@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:18:09",
+  "updated_at": "2027-01-02 05:18:15",
   "total_anime": 76,
   "data": [
     {
@@ -1963,14 +1963,15 @@
       "unique_id": "TheROTSEIAWS01_2294",
       "title": "The Reincarnation of the Strongest Exorcist in Another World Season 01",
       "db": 5,
-      "episodes_uploaded": 1,
+      "episodes_uploaded": 2,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
-        "EP01"
+        "EP01",
+        "EP02"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 05:18:09"
+      "updated_at": "2027-01-02 05:18:15"
     },
     {
       "unique_id": "TheROTSHS02_2917",
