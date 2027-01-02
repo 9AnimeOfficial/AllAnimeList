@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:08:46",
+  "updated_at": "2027-01-02 06:10:38",
   "total_anime": 80,
   "data": [
     {
@@ -267,7 +267,7 @@
         "EP07"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:08:46"
+      "updated_at": "2027-01-02 06:10:38"
     },
     {
       "unique_id": "BenAFS01_4065",
