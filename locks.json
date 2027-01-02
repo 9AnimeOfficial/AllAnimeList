@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:11:49",
-  "active_count": 1,
-  "locks": {
-    "DoraemonS21_1163": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Doraemon Season 21",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:11:49",
-      "heartbeat_at": "2027-01-02 07:11:49",
-      "expires_at": 1798874809.6958616
-    }
-  }
+  "updated_at": "2027-01-02 07:11:52",
+  "active_count": 0,
+  "locks": {}
 }
