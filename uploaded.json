@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:26:45",
+  "updated_at": "2027-01-02 05:26:46",
   "total_anime": 77,
   "data": [
     {
@@ -1563,15 +1563,16 @@
       "unique_id": "ReMS01_2243",
       "title": "Re:Monster Season 01",
       "db": 5,
-      "episodes_uploaded": 2,
+      "episodes_uploaded": 3,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
-        "EP02"
+        "EP02",
+        "EP03"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 05:26:45"
+      "updated_at": "2027-01-02 05:26:46"
     },
     {
       "unique_id": "RebornAAVMINWTDS03_3019",
