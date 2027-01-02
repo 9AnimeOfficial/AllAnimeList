@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 13:20:12",
-  "active_count": 1,
-  "locks": {
-    "CastlevaniaNS01_1303": {
-      "worker_id": "ip-10-40-4-203-c651ab",
-      "host": "ip-10-40-4-203",
-      "title": "Castlevania: Nocturne Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 13:20:12",
-      "heartbeat_at": "2027-01-02 13:20:12",
-      "expires_at": 1798896912.4073787
-    }
-  }
+  "updated_at": "2027-01-02 13:20:14",
+  "active_count": 0,
+  "locks": {}
 }
