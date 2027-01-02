@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:08:35",
-  "active_count": 1,
-  "locks": {
-    "PokemonSMS20_240": {
-      "worker_id": "ip-10-40-4-198-76684e",
-      "host": "ip-10-40-4-198",
-      "title": "Pokémon: Sun & Moon Season 20",
-      "db": 5,
-      "claimed_at": "2027-01-02 10:08:35",
-      "heartbeat_at": "2027-01-02 10:08:35",
-      "expires_at": 1798885415.5840075
-    }
-  }
+  "updated_at": "2027-01-02 10:08:37",
+  "active_count": 0,
+  "locks": {}
 }
