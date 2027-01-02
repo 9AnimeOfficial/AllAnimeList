@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:21:22",
+  "updated_at": "2027-01-02 08:25:00",
   "active_count": 1,
   "locks": {
     "WINDBS01_269": {
@@ -9,8 +9,8 @@
       "title": "WIND BREAKER Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 08:17:24",
-      "heartbeat_at": "2027-01-02 08:21:22",
-      "expires_at": 1798878982.9036353
+      "heartbeat_at": "2027-01-02 08:25:00",
+      "expires_at": 1798879200.281758
     }
   }
 }
