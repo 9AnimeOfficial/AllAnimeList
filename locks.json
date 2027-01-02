@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:47:48",
-  "active_count": 1,
-  "locks": {
-    "NarutoSS04_299": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Naruto Shippuden Season 04",
-      "db": 5,
-      "claimed_at": "2027-01-02 08:37:45",
-      "heartbeat_at": "2027-01-02 08:47:48",
-      "expires_at": 1798880568.8573568
-    }
-  }
+  "updated_at": "2027-01-02 08:49:06",
+  "active_count": 0,
+  "locks": {}
 }
