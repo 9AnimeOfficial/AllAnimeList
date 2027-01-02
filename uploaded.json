@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:14:47",
+  "updated_at": "2027-01-02 07:16:07",
   "total_anime": 91,
   "data": [
     {
@@ -1091,7 +1091,7 @@
       "unique_id": "GoblinSS01_1643",
       "title": "Goblin Slayer Season 01",
       "db": 5,
-      "episodes_uploaded": 6,
+      "episodes_uploaded": 7,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -1100,10 +1100,11 @@
         "EP03",
         "EP04",
         "EP05",
-        "EP06"
+        "EP06",
+        "EP07"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 07:14:47"
+      "updated_at": "2027-01-02 07:16:07"
     },
     {
       "unique_id": "HaikyuOS_3434",
