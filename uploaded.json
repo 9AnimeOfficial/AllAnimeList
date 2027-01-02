@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:42:56",
+  "updated_at": "2027-01-02 02:43:46",
   "total_anime": 63,
   "data": [
     {
@@ -1694,7 +1694,7 @@
       "unique_id": "TokyoGAS02_2622",
       "title": "Tokyo Ghoul √A Season 02",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -1705,10 +1705,11 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP11"
       ],
       "status": "partial",
-      "updated_at": "2027-01-01 14:16:41"
+      "updated_at": "2027-01-02 02:43:46"
     },
     {
       "unique_id": "TokyoGJS_3093",
