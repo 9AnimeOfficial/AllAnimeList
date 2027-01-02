@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 10:51:30",
+  "updated_at": "2027-01-02 10:52:41",
   "total_anime": 128,
   "data": [
     {
@@ -2755,7 +2755,7 @@
       "unique_id": "TheROIS01_2964",
       "title": "The Ramparts of Ice Season 01",
       "db": 4,
-      "episodes_uploaded": 6,
+      "episodes_uploaded": 7,
       "total_episodes_download": 14,
       "total_episodes_list": 14,
       "uploaded_episode_ids": [
@@ -2764,10 +2764,11 @@
         "EP03",
         "EP04",
         "EP05",
-        "EP06"
+        "EP06",
+        "EP07"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 10:51:30"
+      "updated_at": "2027-01-02 10:52:41"
     },
     {
       "unique_id": "TheROIS02_3837",
