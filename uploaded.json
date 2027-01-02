@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:06:56",
+  "updated_at": "2027-01-02 05:08:28",
   "total_anime": 74,
   "data": [
     {
@@ -968,16 +968,17 @@
       "unique_id": "HazbinHS02_2226",
       "title": "Hazbin Hotel Season 02",
       "db": 5,
-      "episodes_uploaded": 3,
+      "episodes_uploaded": 4,
       "total_episodes_download": 8,
       "total_episodes_list": 8,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
-        "EP03"
+        "EP03",
+        "EP04"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 05:06:56"
+      "updated_at": "2027-01-02 05:08:28"
     },
     {
       "unique_id": "IMSOAMLS02_2672",
