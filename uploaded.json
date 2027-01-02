@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:52:46",
-  "total_anime": 102,
+  "updated_at": "2027-01-02 07:52:51",
+  "total_anime": 103,
   "data": [
     {
       "unique_id": "365DTTWS01_207",
@@ -939,6 +939,17 @@
       ],
       "status": "partial",
       "updated_at": "2027-01-01 02:53:43"
+    },
+    {
+      "unique_id": "DragonB_217",
+      "title": "Dragon Ball (1986-1989)",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 53,
+      "total_episodes_list": 153,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 07:52:51"
     },
     {
       "unique_id": "EvenTIMASTNGS01_3930",
