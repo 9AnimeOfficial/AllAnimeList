@@ -1,6 +1,16 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:45:50",
-  "active_count": 0,
-  "locks": {}
+  "updated_at": "2027-01-02 03:45:51",
+  "active_count": 1,
+  "locks": {
+    "MayIAFOFTS01_2091": {
+      "worker_id": "ip-10-40-5-2-bf03b4",
+      "host": "ip-10-40-5-2",
+      "title": "May I Ask for One Final Thing? Season 01",
+      "db": 5,
+      "claimed_at": "2027-01-02 03:45:51",
+      "heartbeat_at": "2027-01-02 03:45:51",
+      "expires_at": 1798862451.2960784
+    }
+  }
 }
