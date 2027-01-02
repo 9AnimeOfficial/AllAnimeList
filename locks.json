@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:49:13",
-  "active_count": 1,
-  "locks": {
-    "NarutoSS11_1933": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "Naruto Shippuden Season 11",
-      "db": 5,
-      "claimed_at": "2027-01-02 06:36:08",
-      "heartbeat_at": "2027-01-02 06:49:13",
-      "expires_at": 1798873453.4962847
-    }
-  }
+  "updated_at": "2027-01-02 06:50:01",
+  "active_count": 0,
+  "locks": {}
 }
