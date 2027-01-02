@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 02:53:39",
+  "updated_at": "2027-01-02 02:54:57",
   "total_anime": 65,
   "data": [
     {
@@ -905,16 +905,17 @@
       "unique_id": "IMSOAMLS02_2672",
       "title": "I'm Standing on a Million Lives Season 02",
       "db": 5,
-      "episodes_uploaded": 3,
+      "episodes_uploaded": 4,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
-        "EP03"
+        "EP03",
+        "EP04"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 02:53:39"
+      "updated_at": "2027-01-02 02:54:57"
     },
     {
       "unique_id": "JoJoSBAS06_2902",
