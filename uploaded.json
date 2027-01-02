@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 09:36:25",
+  "updated_at": "2027-01-02 09:51:45",
   "total_anime": 124,
   "data": [
     {
@@ -364,18 +364,19 @@
       "unique_id": "BatFS01_2298",
       "title": "Bat-Fam Season 01",
       "db": 5,
-      "episodes_uploaded": 5,
+      "episodes_uploaded": 6,
       "total_episodes_download": 10,
       "total_episodes_list": 10,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
         "EP03",
+        "EP05",
         "EP06",
         "EP07"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:10:38"
+      "updated_at": "2027-01-02 09:51:45"
     },
     {
       "unique_id": "BenAFS01_4065",
