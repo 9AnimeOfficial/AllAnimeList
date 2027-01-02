@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:20:17",
+  "updated_at": "2027-01-02 05:23:24",
   "active_count": 1,
   "locks": {
     "TheROTSEIAWS01_2294": {
@@ -9,8 +9,8 @@
       "title": "The Reincarnation of the Strongest Exorcist in Another World Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 05:16:17",
-      "heartbeat_at": "2027-01-02 05:20:17",
-      "expires_at": 1798868117.1429121
+      "heartbeat_at": "2027-01-02 05:23:24",
+      "expires_at": 1798868304.4893653
     }
   }
 }
