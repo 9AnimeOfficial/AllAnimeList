@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 05:40:17",
+  "updated_at": "2027-01-02 05:40:20",
   "total_anime": 78,
   "data": [
     {
@@ -584,7 +584,7 @@
       "unique_id": "ClassroomOTES02_2162",
       "title": "Classroom of the Elite Season 02",
       "db": 5,
-      "episodes_uploaded": 8,
+      "episodes_uploaded": 9,
       "total_episodes_download": 13,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -595,10 +595,11 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP09"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 05:40:17"
+      "updated_at": "2027-01-02 05:40:20"
     },
     {
       "unique_id": "ClassroomOTES03_2905",
