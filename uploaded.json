@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:44:47",
-  "total_anime": 94,
+  "updated_at": "2027-01-02 07:44:53",
+  "total_anime": 95,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
@@ -222,6 +222,17 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-01 02:49:32"
+    },
+    {
+      "unique_id": "AttackOTS04_1457",
+      "title": "Attack on Titan Season 04",
+      "db": 5,
+      "episodes_uploaded": 0,
+      "total_episodes_download": 30,
+      "total_episodes_list": 28,
+      "uploaded_episode_ids": [],
+      "status": "pending",
+      "updated_at": "2027-01-02 07:44:53"
     },
     {
       "unique_id": "BOFURIIDTWTGHSILMOMDS01_2429",
