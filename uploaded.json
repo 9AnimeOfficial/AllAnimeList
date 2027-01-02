@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:10:38",
+  "updated_at": "2027-01-02 06:11:53",
   "total_anime": 80,
   "data": [
     {
@@ -45,12 +45,14 @@
       "unique_id": "ACOCS02_1891",
       "title": "A Couple of Cuckoos Season 02",
       "db": 5,
-      "episodes_uploaded": 0,
+      "episodes_uploaded": 1,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
-      "uploaded_episode_ids": [],
-      "status": "pending",
-      "updated_at": "2027-01-02 05:52:09"
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-02 06:11:53"
     },
     {
       "unique_id": "AML_3401",
