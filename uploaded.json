@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:46:06",
+  "updated_at": "2027-01-02 06:46:29",
   "total_anime": 84,
   "data": [
     {
@@ -1317,7 +1317,7 @@
       "unique_id": "NarutoSS11_1933",
       "title": "Naruto Shippuden Season 11",
       "db": 5,
-      "episodes_uploaded": 17,
+      "episodes_uploaded": 18,
       "total_episodes_download": 22,
       "total_episodes_list": 21,
       "uploaded_episode_ids": [
@@ -1337,10 +1337,11 @@
         "EP13",
         "EP14",
         "EP15",
+        "EP16",
         "EP17"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:46:06"
+      "updated_at": "2027-01-02 06:46:29"
     },
     {
       "unique_id": "NarutoSS17_3910",
