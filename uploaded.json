@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 08:02:51",
+  "updated_at": "2027-01-02 08:03:03",
   "total_anime": 105,
   "data": [
     {
@@ -2520,17 +2520,18 @@
       "unique_id": "TheSMITDLSAWAHS01_234",
       "title": "The Strongest Magician in the Demon Lord's Army Was a Human Season 01",
       "db": 5,
-      "episodes_uploaded": 4,
+      "episodes_uploaded": 5,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP05"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 08:02:51"
+      "updated_at": "2027-01-02 08:03:03"
     },
     {
       "unique_id": "TheWPATBKS01_3102",
