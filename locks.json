@@ -1,16 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:08:22",
-  "active_count": 1,
-  "locks": {
-    "IVBKSFYAMOMLS01_1742": {
-      "worker_id": "ip-10-40-10-205-18b21b",
-      "host": "ip-10-40-10-205",
-      "title": "I've Been Killing Slimes for 300 Years and Maxed Out My Level Season 01",
-      "db": 5,
-      "claimed_at": "2027-01-02 07:04:06",
-      "heartbeat_at": "2027-01-02 07:08:22",
-      "expires_at": 1798874602.2387118
-    }
-  }
+  "updated_at": "2027-01-02 07:11:40",
+  "active_count": 0,
+  "locks": {}
 }
