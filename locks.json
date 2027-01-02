@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:23:01",
+  "updated_at": "2027-01-02 06:26:18",
   "active_count": 1,
   "locks": {
     "WelcomeTTOSRS01_1810": {
@@ -9,8 +9,8 @@
       "title": "Welcome to the Outcast's Restaurant! Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 06:23:01",
-      "heartbeat_at": "2027-01-02 06:23:01",
-      "expires_at": 1798871881.8538542
+      "heartbeat_at": "2027-01-02 06:26:18",
+      "expires_at": 1798872078.4026535
     }
   }
 }
