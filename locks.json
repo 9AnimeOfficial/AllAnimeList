@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:29:01",
+  "updated_at": "2027-01-02 07:32:19",
   "active_count": 1,
   "locks": {
     "OnePMS01_1595": {
@@ -9,8 +9,8 @@
       "title": "One Punch Man Season 01",
       "db": 5,
       "claimed_at": "2027-01-02 07:29:01",
-      "heartbeat_at": "2027-01-02 07:29:01",
-      "expires_at": 1798875841.3540428
+      "heartbeat_at": "2027-01-02 07:32:19",
+      "expires_at": 1798876039.5642421
     }
   }
 }
