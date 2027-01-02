@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 07:04:04",
-  "total_anime": 86,
+  "updated_at": "2027-01-02 07:05:09",
+  "total_anime": 87,
   "data": [
     {
       "unique_id": "86ESSP01P1_2833",
@@ -1146,6 +1146,19 @@
       ],
       "status": "complete",
       "updated_at": "2027-01-02 02:58:59"
+    },
+    {
+      "unique_id": "IVBKSFYAMOMLS01_1742",
+      "title": "I've Been Killing Slimes for 300 Years and Maxed Out My Level Season 01",
+      "db": 5,
+      "episodes_uploaded": 1,
+      "total_episodes_download": 12,
+      "total_episodes_list": 12,
+      "uploaded_episode_ids": [
+        "EP02"
+      ],
+      "status": "partial",
+      "updated_at": "2027-01-02 07:05:09"
     },
     {
       "unique_id": "JoJoSBAS06_2902",
