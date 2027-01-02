@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 06:25:38",
+  "updated_at": "2027-01-02 06:26:19",
   "total_anime": 82,
   "data": [
     {
@@ -2327,7 +2327,7 @@
       "unique_id": "WelcomeTTOSRS01_1810",
       "title": "Welcome to the Outcast's Restaurant! Season 01",
       "db": 5,
-      "episodes_uploaded": 5,
+      "episodes_uploaded": 6,
       "total_episodes_download": 12,
       "total_episodes_list": 12,
       "uploaded_episode_ids": [
@@ -2335,10 +2335,11 @@
         "EP08",
         "EP09",
         "EP10",
-        "EP11"
+        "EP11",
+        "EP12"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 06:25:38"
+      "updated_at": "2027-01-02 06:26:19"
     }
   ]
 }
