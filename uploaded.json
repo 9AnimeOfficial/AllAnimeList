@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2027-01-02 03:49:10",
+  "updated_at": "2027-01-02 03:49:15",
   "total_anime": 71,
   "data": [
     {
@@ -1134,7 +1134,7 @@
       "unique_id": "MayIAFOFTS01_2091",
       "title": "May I Ask for One Final Thing? Season 01",
       "db": 5,
-      "episodes_uploaded": 5,
+      "episodes_uploaded": 6,
       "total_episodes_download": 13,
       "total_episodes_list": 13,
       "uploaded_episode_ids": [
@@ -1142,10 +1142,11 @@
         "EP02",
         "EP03",
         "EP04",
+        "EP05",
         "EP06"
       ],
       "status": "partial",
-      "updated_at": "2027-01-02 03:49:10"
+      "updated_at": "2027-01-02 03:49:15"
     },
     {
       "unique_id": "MyHAS08_2195",
